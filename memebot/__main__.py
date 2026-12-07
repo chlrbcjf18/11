@@ -40,6 +40,7 @@ def main(argv=None):
     ap.add_argument("--quiet", action="store_true")
     ap.add_argument("--serve", type=int, metavar="PORT", help="실시간 화면 포트 (예: 8080)")
     ap.add_argument("--host", default="127.0.0.1", help="화면 접속 허용 주소 (기본: 본인 PC만)")
+    ap.add_argument("--until", metavar="HH:MM", help="이 시각(PC 현지 시각, 다음에 오는 것)까지 실행. --hours 대신 사용")
     ap.add_argument("--carry", help="이전 실행 결과(JSON)를 이어받아 시작한다: 현금, 청산 거래, 집계")
     ap.add_argument("--state", help="체크포인트 파일. 있으면 이어서 실행한다 (paper 모드)")
     a = ap.parse_args(argv)
@@ -83,8 +84,24 @@ def main(argv=None):
         if server:
             server.update(dict(bot.snapshot(now), mode=a.mode, hours=a.hours, elapsed=elapsed, running=running))
 
+    until_ts = None
+    if a.until and not sim:
+        hh, mm = (int(x) for x in a.until.split(":"))
+        lt = time.localtime(now)
+        until_ts = time.mktime((lt.tm_year, lt.tm_mon, lt.tm_mday, hh, mm, 0, 0, 0, -1))
+        if until_ts <= now:
+            until_ts += 86400
+        a.hours = round((elapsed + until_ts - now) / 3600, 2)
+        audit.log(now, "PLAN", "", "run until " + time.strftime("%Y-%m-%d %H:%M", time.localtime(until_ts)))
+    if os.name == "nt":  # Windows: 실행 중 절전 진입 방지 (노트북 덮개를 닫으면 막지 못한다)
+        try:
+            import ctypes
+            ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
+        except Exception:
+            pass
+
     try:
-        while elapsed < a.hours * 3600:
+        while (now < until_ts) if until_ts else (elapsed < a.hours * 3600):
             bot.tick(now)
             publish(True)
             if a.state:
