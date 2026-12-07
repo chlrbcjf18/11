@@ -40,6 +40,7 @@ def main(argv=None):
     ap.add_argument("--quiet", action="store_true")
     ap.add_argument("--serve", type=int, metavar="PORT", help="실시간 화면 포트 (예: 8080)")
     ap.add_argument("--host", default="127.0.0.1", help="화면 접속 허용 주소 (기본: 본인 PC만)")
+    ap.add_argument("--carry", help="이전 실행 결과(JSON)를 이어받아 시작한다: 현금, 청산 거래, 집계")
     ap.add_argument("--state", help="체크포인트 파일. 있으면 이어서 실행한다 (paper 모드)")
     a = ap.parse_args(argv)
 
@@ -61,6 +62,17 @@ def main(argv=None):
                   f"{elapsed / 3600:.2f}h of {a.hours}h done")
     else:
         audit.log(now, "START", "", f"mode={a.mode} equity=${a.equity:.2f} hours={a.hours}")
+        if a.carry:
+            with open(a.carry, encoding="utf-8") as f:
+                seed = json.load(f)
+            bot.start_equity = seed["start_equity"]
+            bot.cash = seed["cash"]
+            bot.closed = list(seed.get("closed", []))
+            bot.stats.update(seed.get("stats", {}))
+            bot.equity_curve = [(None, bot.start_equity), (now, bot.cash)]
+            wins = sum(1 for t in bot.closed if t["pnl"] > 0)
+            audit.log(now, "SEED", "", f"{seed.get('note', a.carry)} 이어받음: 자산 ${bot.cash:.2f}, "
+                      f"청산 {len(bot.closed)}건 ({wins}승 {len(bot.closed) - wins}패)")
     server = None
     if a.serve:
         from .web import LiveServer

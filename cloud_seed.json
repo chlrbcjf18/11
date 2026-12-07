@@ -1,0 +1,24 @@
+{
+ "note": "클라우드 모의매매(2026-12-07 15:59~16:22 KST) 결과",
+ "start_equity": 126.9,
+ "cash": 125.06,
+ "closed": [
+  {
+   "symbol": "LAURA",
+   "token": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+   "entry_ts": 1796626951.3,
+   "exit_ts": 1796627094.9,
+   "entry_price": 9.787242038208659e-05,
+   "exit_price": 7.70961620695662e-05,
+   "allocated": 8.47,
+   "pnl": -1.84,
+   "reason": "stop loss (-21.2%)"
+  }
+ ],
+ "stats": {
+  "analyzed": 5,
+  "filtered": 4,
+  "passed": 0,
+  "executed": 1
+ }
+}
