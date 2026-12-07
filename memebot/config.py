@@ -5,10 +5,12 @@ from dataclasses import dataclass, fields
 @dataclass
 class Config:
     chain: str = "solana"
-    poll_sec: int = 20
+    poll_sec: int = 5                  # 시세 확인 주기(초)
+    discover_sec: int = 20             # 신규 토큰 목록 조회 주기(초)
 
     # Scanner: 신규 페어 / 거래량 급증 감지 (매수는 하지 않음)
     new_pair_max_age_min: float = 60.0
+    min_pair_age_min: float = 5.0      # 생성 직후 이 시간 동안은 후보로 잡지 않음
     surge_mult: float = 3.0            # 5분 거래량 >= 직전 1시간 5분평균 x 배수
     min_vol_m5_usd: float = 3000.0
     max_watch: int = 90
@@ -24,6 +26,9 @@ class Config:
     min_liquidity_usd: float = 15000.0
     min_lp_locked_pct: float = 80.0
     max_rug_score: float = 30.0        # rugcheck score_normalised 상한
+    max_top_holder_pct: float = 10.0   # 최대 보유 지갑 1개 비중 상한 (풀·락커 제외)
+    max_top10_pct: float = 35.0        # 상위 10개 지갑 합계 상한 (풀·락커 제외)
+    max_insider_pct: float = 10.0      # 내부자로 표시된 지갑 합계 상한
 
     # Position sizing: 계좌 자산 비례
     risk_frac: float = 0.12            # 자산 대비 1회 최대 배분
@@ -36,7 +41,9 @@ class Config:
     fee_pct: float = 0.003             # DEX 수수료 가정 (편도)
 
     # Exit
-    take_profit_pct: float = 0.35
+    take_profit_pct: float = 0.0       # 고정 익절. 0이면 사용 안 함 (추적 손절로 대체)
+    trail_arm_pct: float = 0.15        # 이익이 이만큼 나면 추적 손절 가동
+    trail_pct: float = 0.12            # 진입 후 최고가 대비 이만큼 내리면 청산
     stop_loss_pct: float = 0.15
     volume_drop_exit: float = 0.60     # 진입 후 최대 5분 거래량 대비 60% 감소 시 청산
     min_hold_min: float = 3.0

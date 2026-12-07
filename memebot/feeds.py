@@ -80,11 +80,32 @@ class LiveFeed:
                 reasons.append(f"rug score {score} > {self.cfg.max_rug_score}")
             if lp is None or lp < self.cfg.min_lp_locked_pct:
                 reasons.append(f"LP lock {lp if lp is None else round(lp, 1)}% < {self.cfg.min_lp_locked_pct}%")
+            if not reasons:  # 보유자 집중도 (상세 보고서, 풀·락커 계정 제외)
+                reasons += self._holder_reasons(_get(f"https://api.rugcheck.xyz/v1/tokens/{token}/report"))
             rep = RugReport(ok=not reasons, reasons=reasons, lp_locked_pct=lp, score=score)
         except Exception as e:  # 확인 불가 시 진입 거부 (fail-closed)
             rep = RugReport(ok=False, reasons=[f"rug check unavailable ({type(e).__name__})"])
         self._rug_cache[token] = (now, rep)
         return rep
+
+    def _holder_reasons(self, d):
+        cfg = self.cfg
+        known = d.get("knownAccounts") or {}
+        infra = {a for a, v in known.items() if (v or {}).get("type") in ("AMM", "LOCKER")}
+        holders = [h for h in d.get("topHolders") or []
+                   if h.get("owner") not in infra and h.get("address") not in infra]
+        if not holders:
+            return ["holder data unavailable"]
+        pcts = sorted((float(h.get("pct") or 0) for h in holders), reverse=True)
+        insider = sum(float(h.get("pct") or 0) for h in holders if h.get("insider"))
+        out = []
+        if pcts[0] > cfg.max_top_holder_pct:
+            out.append(f"top holder {pcts[0]:.1f}% > {cfg.max_top_holder_pct:.0f}%")
+        if sum(pcts[:10]) > cfg.max_top10_pct:
+            out.append(f"top10 holders {sum(pcts[:10]):.1f}% > {cfg.max_top10_pct:.0f}%")
+        if insider > cfg.max_insider_pct:
+            out.append(f"insider holders {insider:.1f}% > {cfg.max_insider_pct:.0f}%")
+        return out
 
     def hour_high(self, snap, now):
         """직전 1시간 고가(현재 1분봉 제외). GeckoTerminal 무료 한도 초과 시 None."""
@@ -126,7 +147,7 @@ class SimFeed:
             pump_at=now + r.uniform(5, 150) * 60, pump_len=r.uniform(5, 40) * 60,
             drift=r.uniform(-0.008, 0.008),
             rug=rug, rug_flagged=rug and r.random() < 0.7,
-            lp=r.choice([0, 40, 95, 100, 100, 100]), hist=[])
+            lp=r.choice([0, 40, 95, 100, 100, 100]), top1=r.choice([3, 4, 6, 8, 14, 30]), hist=[])
         return addr
 
     def discover(self, now):
@@ -164,6 +185,8 @@ class SimFeed:
             reasons.append("danger: mint authority enabled")
         if t["lp"] < self.cfg.min_lp_locked_pct:
             reasons.append(f"LP lock {t['lp']}% < {self.cfg.min_lp_locked_pct}%")
+        if t["top1"] > self.cfg.max_top_holder_pct:
+            reasons.append(f"top holder {t['top1']:.1f}% > {self.cfg.max_top_holder_pct:.0f}%")
         return RugReport(ok=not reasons, reasons=reasons, lp_locked_pct=t["lp"])
 
     def hour_high(self, snap, now):

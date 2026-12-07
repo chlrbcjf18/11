@@ -22,6 +22,7 @@ class Bot:
         self.closed = []
         self.stats = dict(analyzed=0, filtered=0, passed=0, executed=0)
         self.equity_curve = [(None, start_equity)]
+        self.last_discover = 0.0
         self.mtm = []                  # (ts, 평가 포함 자산) 실시간 화면용
 
     # ---------- helpers ----------
@@ -46,9 +47,11 @@ class Bot:
     # ---------- main loop ----------
     def tick(self, now):
         cfg = self.cfg
-        for a in self.feed.discover(now):
-            if a not in self.watch and len(self.watch) < cfg.max_watch:
-                self.watch[a] = now
+        if now - self.last_discover >= cfg.discover_sec:
+            self.last_discover = now
+            for a in self.feed.discover(now):
+                if a not in self.watch and len(self.watch) < cfg.max_watch:
+                    self.watch[a] = now
         addrs = list(dict.fromkeys(list(self.positions) + list(self.watch)))
         snaps = self.feed.snapshots(addrs, now) if addrs else {}
         for a, s in snaps.items():
@@ -92,6 +95,8 @@ class Bot:
         cfg = self.cfg
         if s.vol_m5 < cfg.min_vol_m5_usd:
             return None
+        if s.age_min is not None and s.age_min < cfg.min_pair_age_min:
+            return None  # 생성 직후 구간은 건너뛰고, 나이가 차면 다시 본다
         why = []
         if s.age_min is not None and s.age_min <= cfg.new_pair_max_age_min:
             why.append(f"new pair (age {s.age_min:.0f}m)")
@@ -136,7 +141,7 @@ class Bot:
         tokens = size * (1 - cfg.fee_pct) / fill
         self.cash -= size
         self.positions[s.token] = Position(s.token, s.symbol, s.pair, now, fill, size, tokens,
-                                           s.liq_usd, s.vol_m5, s.price, s.liq_usd)
+                                           s.liq_usd, s.vol_m5, s.price, s.liq_usd, 0, fill)
         self._resolve(s.token, "executed", now, s.symbol,
                       f"BUY ${size:.2f} @ {fill:.6g} (breakout {s.price:.6g} > 1h high {high:.6g} [{src}], "
                       f"slip {slip:.2%}, {size / equity:.1%} of equity)",
@@ -156,13 +161,18 @@ class Bot:
             p.missing = 0
             p.last_price, p.last_liq = s.price, s.liq_usd
             p.peak_vol_m5 = max(p.peak_vol_m5, s.vol_m5)
+            p.peak_price = max(p.peak_price or p.entry_price, s.price)
+            peak_gain = p.peak_price / p.entry_price - 1
+            off_peak = s.price / p.peak_price - 1
             held = (now - p.entry_ts) / 60
             chg = s.price / p.entry_price - 1
             reason = None
             if s.liq_usd < p.entry_liq * (1 - cfg.liq_drop_exit):
                 reason = f"liquidity pulled ({s.liq_usd / p.entry_liq - 1:+.0%})"
-            elif chg >= cfg.take_profit_pct:
+            elif cfg.take_profit_pct > 0 and chg >= cfg.take_profit_pct:
                 reason = f"take profit ({chg:+.1%})"
+            elif peak_gain >= cfg.trail_arm_pct and off_peak <= -cfg.trail_pct:
+                reason = f"trailing stop ({off_peak:+.1%} from high, peak {peak_gain:+.1%})"
             elif chg <= -cfg.stop_loss_pct:
                 reason = f"stop loss ({chg:+.1%})"
             elif held >= cfg.min_hold_min and s.vol_m5 <= p.peak_vol_m5 * (1 - cfg.volume_drop_exit):

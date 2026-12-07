@@ -44,3 +44,4 @@ class Position:
     last_price: float
     last_liq: float
     missing: int = 0
+    peak_price: float = 0.0   # 진입 후 최고가 (추적 손절용)

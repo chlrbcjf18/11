@@ -11,7 +11,7 @@ from .engine import Bot
 from .feeds import LiveFeed, SimFeed
 
 
-STATE_KEYS = ("cash", "positions", "watch", "history", "setups", "cooldown", "closed", "stats", "equity_curve", "mtm")
+STATE_KEYS = ("cash", "positions", "watch", "history", "setups", "cooldown", "closed", "stats", "equity_curve", "mtm", "last_discover")
 
 
 def report(bot):

@@ -54,6 +54,38 @@ class BotInvariants(unittest.TestCase):
         self.assertEqual(kinds.count("PASS"), bot.stats["passed"])
         self.assertEqual(kinds.count("EXIT"), len(bot.closed))
 
+    def test_holder_filter_and_min_age(self):
+        bot, audit, cfg = run(3)
+        for e in audit.entries:
+            if e["kind"] == "ENTRY":
+                self.assertLessEqual(bot.feed.tokens[e["token"]]["top1"], cfg.max_top_holder_pct)
+        self.assertTrue(any("top holder" in e["msg"] for e in audit.entries if e["kind"] == "FILTER"))
+        from memebot.models import Snapshot
+        young = Snapshot("x", "X", "x", 1.0, 50000, 9000, 12000, cfg.min_pair_age_min - 1, 0)
+        old = Snapshot("x", "X", "x", 1.0, 50000, 9000, 12000, cfg.min_pair_age_min + 1, 0)
+        self.assertIsNone(bot._scan(young))
+        self.assertTrue(bot._scan(old))
+
+    def test_trailing_stop(self):
+        from memebot.models import Position, Snapshot
+        cfg = Config()
+        audit = Audit(None, echo=False)
+        bot = Bot(cfg, SimFeed(cfg, 1), audit, 100.0)
+        bot.cash = 90.0
+        bot.positions["x"] = Position("x", "X", "x", 0, 1.0, 10.0, 10.0, 50000, 5000, 1.0, 50000, 0, 1.0)
+        snap = lambda price, t: {"x": Snapshot("x", "X", "x", price, 50000, 5000, 12000, 30, t)}
+        bot._manage_positions(snap(1.10, 10), 10)      # +10%: 아직 가동 전
+        bot._manage_positions(snap(1.00, 20), 20)      # 고점 대비 -9%지만 가동 전이라 보유
+        self.assertIn("x", bot.positions)
+        bot._manage_positions(snap(1.50, 30), 30)      # +50%: 고정 익절 없이 계속 보유
+        self.assertIn("x", bot.positions)
+        bot._manage_positions(snap(1.40, 40), 40)      # 고점 대비 -6.7%: 보유
+        self.assertIn("x", bot.positions)
+        bot._manage_positions(snap(1.30, 50), 50)      # 고점 대비 -13.3%: 청산
+        self.assertNotIn("x", bot.positions)
+        self.assertIn("trailing stop", bot.closed[-1]["reason"])
+        self.assertGreater(bot.closed[-1]["pnl"], 0)
+
     def test_slip_model(self):
         self.assertAlmostEqual(slip_for(100, 20000), 100 / 10100)
         self.assertEqual(slip_for(100, 0), 1.0)
