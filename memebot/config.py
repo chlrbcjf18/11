@@ -1,0 +1,58 @@
+import json
+from dataclasses import dataclass, fields
+
+
+@dataclass
+class Config:
+    chain: str = "solana"
+    poll_sec: int = 20
+
+    # Scanner: 신규 페어 / 거래량 급증 감지 (매수는 하지 않음)
+    new_pair_max_age_min: float = 60.0
+    surge_mult: float = 3.0            # 5분 거래량 >= 직전 1시간 5분평균 x 배수
+    min_vol_m5_usd: float = 3000.0
+    max_watch: int = 90
+    watch_ttl_min: float = 180.0
+
+    # Signal: 1시간 고가 돌파
+    breakout_buffer: float = 0.003     # 고가 대비 +0.3% 이상
+    min_history_min: float = 60.0      # 자체 관측 이력이 이만큼 쌓여야 자체 고가 사용
+    setup_ttl_min: float = 30.0        # 이 시간 내 돌파 없으면 PASS
+    cooldown_min: float = 60.0
+
+    # Rug check / 유동성 락
+    min_liquidity_usd: float = 15000.0
+    min_lp_locked_pct: float = 80.0
+    max_rug_score: float = 30.0        # rugcheck score_normalised 상한
+
+    # Position sizing: 계좌 자산 비례
+    risk_frac: float = 0.12            # 자산 대비 1회 최대 배분
+    max_pool_frac: float = 0.02        # 풀 유동성 대비 상한
+    max_positions: int = 5
+    min_order_usd: float = 5.0
+
+    # Execution
+    max_slippage: float = 0.019        # 1.9% 상한
+    fee_pct: float = 0.003             # DEX 수수료 가정 (편도)
+
+    # Exit
+    take_profit_pct: float = 0.35
+    stop_loss_pct: float = 0.15
+    volume_drop_exit: float = 0.60     # 진입 후 최대 5분 거래량 대비 60% 감소 시 청산
+    min_hold_min: float = 3.0
+    max_hold_min: float = 45.0
+    liq_drop_exit: float = 0.50        # 유동성 50% 이탈 시 긴급 청산
+    max_missing_ticks: int = 5         # 시세 연속 누락 시 전손 처리
+
+    @classmethod
+    def load(cls, path=None):
+        cfg = cls()
+        if path:
+            with open(path, encoding="utf-8") as f:
+                data = json.load(f)
+            known = {f.name for f in fields(cls)}
+            for k, v in data.items():
+                if k not in known:
+                    raise ValueError(f"unknown config key: {k}")
+                setattr(cfg, k, v)
+        return cfg
