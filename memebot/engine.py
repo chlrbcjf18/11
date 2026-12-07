@@ -22,6 +22,7 @@ class Bot:
         self.closed = []
         self.stats = dict(analyzed=0, filtered=0, passed=0, executed=0)
         self.equity_curve = [(None, start_equity)]
+        self.mtm = []                  # (ts, 평가 포함 자산) 실시간 화면용
 
     # ---------- helpers ----------
     def equity(self):
@@ -74,6 +75,10 @@ class Bot:
                     self._resolve(a, "filtered", now, s.symbol, "; ".join(fail))
                     continue
             self._evaluate(self.setups[a], s, now)
+
+        self.mtm.append((round(now), round(self.equity(), 2)))
+        if len(self.mtm) > 1500:
+            self.mtm = self.mtm[::2]
 
         for a, t0 in list(self.watch.items()):
             if now - t0 > cfg.watch_ttl_min * 60 and a not in self.positions:
@@ -188,6 +193,20 @@ class Bot:
                        equity=round(eq, 2))
 
     # ---------- report ----------
+    def snapshot(self, now):
+        """실시간 화면에 넘기는 현재 상태."""
+        return dict(
+            now=now, cash=round(self.cash, 2), summary=self.summary(), curve=self.mtm,
+            positions=[dict(symbol=p.symbol, cost=round(p.cost, 2), value=round(p.tokens * p.last_price, 2),
+                            chg_pct=round((p.last_price / p.entry_price - 1) * 100, 1),
+                            held_min=(now - p.entry_ts) / 60) for p in self.positions.values()],
+            pending=[dict(symbol=s.symbol, age_min=(now - s.ts) / 60, rationale=s.rationale)
+                     for s in self.setups.values()],
+            closed=self.closed[-300:],
+            log=[dict(ts=e["ts"], kind=e["kind"], symbol=e["symbol"], msg=e["msg"])
+                 for e in self.audit.entries[-300:]])
+
+
     def summary(self):
         st = self.stats
         wins = sum(1 for t in self.closed if t["pnl"] > 0)

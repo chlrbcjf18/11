@@ -11,7 +11,7 @@ from .engine import Bot
 from .feeds import LiveFeed, SimFeed
 
 
-STATE_KEYS = ("cash", "positions", "watch", "history", "setups", "cooldown", "closed", "stats", "equity_curve")
+STATE_KEYS = ("cash", "positions", "watch", "history", "setups", "cooldown", "closed", "stats", "equity_curve", "mtm")
 
 
 def report(bot):
@@ -38,6 +38,8 @@ def main(argv=None):
     ap.add_argument("--log", default="audit.jsonl")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--quiet", action="store_true")
+    ap.add_argument("--serve", type=int, metavar="PORT", help="실시간 화면 포트 (예: 8080)")
+    ap.add_argument("--host", default="127.0.0.1", help="화면 접속 허용 주소 (기본: 본인 PC만)")
     ap.add_argument("--state", help="체크포인트 파일. 있으면 이어서 실행한다 (paper 모드)")
     a = ap.parse_args(argv)
 
@@ -52,15 +54,27 @@ def main(argv=None):
         with open(a.state, "rb") as f:
             st = pickle.load(f)
         for k in STATE_KEYS:
-            setattr(bot, k, st[k])
+            if k in st:
+                setattr(bot, k, st[k])
         elapsed, audit.seq = st["elapsed"], st["seq"]
         audit.log(now, "RESUME", "", f"resumed after {(now - st['saved_at']) / 60:.0f}m pause; "
                   f"{elapsed / 3600:.2f}h of {a.hours}h done")
     else:
         audit.log(now, "START", "", f"mode={a.mode} equity=${a.equity:.2f} hours={a.hours}")
+    server = None
+    if a.serve:
+        from .web import LiveServer
+        server = LiveServer(a.host, a.serve)
+        print(f"실시간 화면: http://localhost:{a.serve}  (끄려면 Ctrl+C)")
+
+    def publish(running):
+        if server:
+            server.update(dict(bot.snapshot(now), mode=a.mode, hours=a.hours, elapsed=elapsed, running=running))
+
     try:
         while elapsed < a.hours * 3600:
             bot.tick(now)
+            publish(True)
             if a.state:
                 st = {k: getattr(bot, k) for k in STATE_KEYS}
                 st.update(elapsed=elapsed, seq=audit.seq, saved_at=now)
@@ -80,6 +94,14 @@ def main(argv=None):
     s = report(bot)
     audit.log(now, "SUMMARY", "", json.dumps(s))
     audit.close()
+    publish(False)
+    if server and not sim:
+        print("실행이 끝났다. 화면은 계속 열려 있다. 닫으려면 Ctrl+C.")
+        try:
+            while True:
+                time.sleep(3600)
+        except KeyboardInterrupt:
+            pass
     return 0
 
 

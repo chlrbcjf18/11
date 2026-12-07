@@ -24,6 +24,16 @@ python3 -m memebot --mode sim --seed 1                      # 가상 시장으�
 python3 -m unittest                                         # 테스트
 ```
 
+### 내 PC에서 실시간 화면으로 보기
+
+1. [python.org](https://www.python.org/downloads/)에서 Python 3.10 이상 설치 (설치 창에서 "Add python.exe to PATH" 체크)
+2. 이 저장소를 내려받아 압축 해제
+3. Windows: `run_windows.bat` 더블클릭. 그 외: `python3 -m memebot --mode paper --serve 8080`
+4. 브라우저에서 http://localhost:8080 (2초마다 자동 갱신)
+
+화면은 기본적으로 본인 PC에서만 열린다. `--state 파일` 을 주면 껐다 켜도 이어서 실행한다.
+PC가 절전에 들어가면 봇도 멈춘다.
+
 설정 변경은 JSON 파일로: `--config my.json` (항목은 `memebot/config.py` 참고).
 
 ## 한계 (반드시 읽을 것)
