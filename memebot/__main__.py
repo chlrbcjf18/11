@@ -1,5 +1,7 @@
 import argparse
 import json
+import os
+import pickle
 import sys
 import time
 
@@ -7,6 +9,9 @@ from .audit import Audit
 from .config import Config
 from .engine import Bot
 from .feeds import LiveFeed, SimFeed
+
+
+STATE_KEYS = ("cash", "positions", "watch", "history", "setups", "cooldown", "closed", "stats", "equity_curve")
 
 
 def report(bot):
@@ -33,6 +38,7 @@ def main(argv=None):
     ap.add_argument("--log", default="audit.jsonl")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--quiet", action="store_true")
+    ap.add_argument("--state", help="체크포인트 파일. 있으면 이어서 실행한다 (paper 모드)")
     a = ap.parse_args(argv)
 
     cfg = Config.load(a.config)
@@ -41,16 +47,34 @@ def main(argv=None):
     feed = SimFeed(cfg, a.seed) if sim else LiveFeed(cfg)
     bot = Bot(cfg, feed, audit, a.equity)
     now = 1_700_000_000.0 if sim else time.time()
-    end = now + a.hours * 3600
-    audit.log(now, "START", "", f"mode={a.mode} equity=${a.equity:.2f} hours={a.hours}")
+    elapsed = 0.0
+    if a.state and os.path.exists(a.state):
+        with open(a.state, "rb") as f:
+            st = pickle.load(f)
+        for k in STATE_KEYS:
+            setattr(bot, k, st[k])
+        elapsed, audit.seq = st["elapsed"], st["seq"]
+        audit.log(now, "RESUME", "", f"resumed after {(now - st['saved_at']) / 60:.0f}m pause; "
+                  f"{elapsed / 3600:.2f}h of {a.hours}h done")
+    else:
+        audit.log(now, "START", "", f"mode={a.mode} equity=${a.equity:.2f} hours={a.hours}")
     try:
-        while now < end:
+        while elapsed < a.hours * 3600:
             bot.tick(now)
+            if a.state:
+                st = {k: getattr(bot, k) for k in STATE_KEYS}
+                st.update(elapsed=elapsed, seq=audit.seq, saved_at=now)
+                with open(a.state + ".tmp", "wb") as f:
+                    pickle.dump(st, f)
+                os.replace(a.state + ".tmp", a.state)
             if sim:
                 now += cfg.poll_sec
+                elapsed += cfg.poll_sec
             else:
                 time.sleep(cfg.poll_sec)
-                now = time.time()
+                step = time.time() - now
+                now += step
+                elapsed += min(step, 3 * cfg.poll_sec)  # 일시정지된 시간은 실행 시간에서 제외
     except KeyboardInterrupt:
         print("\ninterrupted")
     s = report(bot)
