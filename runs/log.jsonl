@@ -76,3 +76,5 @@
 {"seq": 64, "ts": 1796706973.4, "time": "05:16:13", "kind": "FILTER", "symbol": "CRYPTO", "msg": "liquidity $0 < $15,000", "token": "ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5"}
 {"seq": 65, "ts": 1796707453.8, "time": "05:24:13", "kind": "SETUP", "symbol": "bizcoin", "msg": "new pair (age 8m); volume surge x6.0 (m5 $23,384)", "token": "5NDoyx4qy5dVyTXWerdc18utraVvE9HVCEMamduepump", "price": 7.937e-06, "liq_usd": 0}
 {"seq": 66, "ts": 1796707453.8, "time": "05:24:13", "kind": "FILTER", "symbol": "bizcoin", "msg": "liquidity $0 < $15,000", "token": "5NDoyx4qy5dVyTXWerdc18utraVvE9HVCEMamduepump"}
+{"seq": 67, "ts": 1796707967.4, "time": "05:32:47", "kind": "SETUP", "symbol": "NOMANS", "msg": "new pair (age 5m); volume surge x12.0 (m5 $5,478)", "token": "JCcFn1VbjhzPqG49YJcQnLnY7XiggcvBdwrRP3pjpump", "price": 2.236e-06, "liq_usd": 0}
+{"seq": 68, "ts": 1796707967.4, "time": "05:32:47", "kind": "FILTER", "symbol": "NOMANS", "msg": "liquidity $0 < $15,000", "token": "JCcFn1VbjhzPqG49YJcQnLnY7XiggcvBdwrRP3pjpump"}
