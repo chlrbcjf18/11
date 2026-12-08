@@ -156,3 +156,5 @@
 {"seq": 144, "ts": 1796734238.5, "time": "12:50:38", "kind": "EXIT", "symbol": "MonkeyPox", "msg": "SELL @ 5.58778e-05 pnl $-1.04 (-8.4%) | volume dropped 67% from peak | slip 0.15% | equity $120.66", "token": "GsLs4v9GQcncjjrWgfqgS7jmZUHfdpvq4MH8dNGupump", "entry_price": 6.064364172948303e-05, "exit_price": 5.5877769046939914e-05, "allocated": 12.37, "pnl": -1.04, "slippage": 0.00147, "equity": 120.66}
 {"seq": 145, "ts": 1796735382.9, "time": "13:09:42", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 11.34h of 7.0h done"}
 {"seq": 146, "ts": 1796735382.9, "time": "13:09:42", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-08 23:59"}
+{"seq": 147, "ts": 1796735820.3, "time": "13:17:00", "kind": "SETUP", "symbol": "REMIX", "msg": "new pair (age 5m); volume surge x12.0 (m5 $13,674)", "token": "JD96QWVWs53RtS2V3Cdn4X2BFrC4KU8LuVAbVDRppump", "price": 2.111e-06, "liq_usd": 0}
+{"seq": 148, "ts": 1796735820.3, "time": "13:17:00", "kind": "FILTER", "symbol": "REMIX", "msg": "liquidity $0 < $15,000", "token": "JD96QWVWs53RtS2V3Cdn4X2BFrC4KU8LuVAbVDRppump"}
