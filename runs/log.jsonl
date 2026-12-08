@@ -46,3 +46,4 @@
 {"seq": 34, "ts": 1796700578.2, "time": "03:29:38", "kind": "FILTER", "symbol": "Samantha", "msg": "liquidity $0 < $15,000", "token": "BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump"}
 {"seq": 35, "ts": 1796701103.8, "time": "03:38:23", "kind": "SETUP", "symbol": "(.)(.)", "msg": "new pair (age 5m); volume surge x12.0 (m5 $82,690)", "token": "F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump", "price": 4.708e-05, "liq_usd": 13202}
 {"seq": 36, "ts": 1796701103.8, "time": "03:38:23", "kind": "FILTER", "symbol": "(.)(.)", "msg": "liquidity $13,202 < $15,000", "token": "F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump"}
+{"seq": 37, "ts": 1796701606.6, "time": "03:46:46", "kind": "SETUP", "symbol": "PumpMas", "msg": "volume surge x11.2 (m5 $3,256)", "token": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "price": 6.632e-05, "liq_usd": 17387}
