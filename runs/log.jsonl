@@ -115,3 +115,5 @@
 {"seq": 103, "ts": 1796719783.8, "time": "08:49:43", "kind": "SETUP", "symbol": "ALM", "msg": "new pair (age 28m)", "token": "GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump", "price": 1.222e-05, "liq_usd": 0}
 {"seq": 104, "ts": 1796719783.8, "time": "08:49:43", "kind": "FILTER", "symbol": "ALM", "msg": "liquidity $0 < $15,000", "token": "GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump"}
 {"seq": 105, "ts": 1796720355.1, "time": "08:59:15", "kind": "SETUP", "symbol": "GRINDOOR", "msg": "volume surge x3.7 (m5 $21,429)", "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump", "price": 0.0004361, "liq_usd": 44483}
+{"seq": 106, "ts": 1796720503.2, "time": "09:01:43", "kind": "SETUP", "symbol": "WAJ", "msg": "new pair (age 15m)", "token": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump", "price": 4.794e-05, "liq_usd": 13866}
+{"seq": 107, "ts": 1796720503.2, "time": "09:01:43", "kind": "FILTER", "symbol": "WAJ", "msg": "liquidity $13,866 < $15,000", "token": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump"}
