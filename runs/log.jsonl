@@ -98,3 +98,7 @@
 {"seq": 86, "ts": 1796714960.8, "time": "07:29:20", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-08 23:59"}
 {"seq": 87, "ts": 1796715515.6, "time": "07:38:35", "kind": "SETUP", "symbol": "GRINDOOR", "msg": "volume surge x4.0 (m5 $13,072)", "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump", "price": 0.0004617, "liq_usd": 45365}
 {"seq": 88, "ts": 1796715515.6, "time": "07:38:35", "kind": "FILTER", "symbol": "GRINDOOR", "msg": "rug score 31 > 30.0", "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump"}
+{"seq": 89, "ts": 1796717104.5, "time": "08:05:04", "kind": "SETUP", "symbol": "ALM", "msg": "new pair (age 55m)", "token": "D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ", "price": 8.61e-06, "liq_usd": 5323}
+{"seq": 90, "ts": 1796717104.5, "time": "08:05:04", "kind": "FILTER", "symbol": "ALM", "msg": "liquidity $5,323 < $15,000", "token": "D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ"}
+{"seq": 91, "ts": 1796717150.1, "time": "08:05:50", "kind": "SETUP", "symbol": "FIREGOAT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $19,146)", "token": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT", "price": 9.713e-06, "liq_usd": 0}
+{"seq": 92, "ts": 1796717150.1, "time": "08:05:50", "kind": "FILTER", "symbol": "FIREGOAT", "msg": "liquidity $0 < $15,000", "token": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT"}
