@@ -96,3 +96,5 @@
 {"seq": 84, "ts": 1796712870.2, "time": "06:54:30", "kind": "FILTER", "symbol": "Even", "msg": "liquidity $0 < $15,000", "token": "5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump"}
 {"seq": 85, "ts": 1796714960.8, "time": "07:29:20", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 5.67h of 7.0h done"}
 {"seq": 86, "ts": 1796714960.8, "time": "07:29:20", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-08 23:59"}
+{"seq": 87, "ts": 1796715515.6, "time": "07:38:35", "kind": "SETUP", "symbol": "GRINDOOR", "msg": "volume surge x4.0 (m5 $13,072)", "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump", "price": 0.0004617, "liq_usd": 45365}
+{"seq": 88, "ts": 1796715515.6, "time": "07:38:35", "kind": "FILTER", "symbol": "GRINDOOR", "msg": "rug score 31 > 30.0", "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump"}
