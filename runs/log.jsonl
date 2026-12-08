@@ -158,3 +158,7 @@
 {"seq": 146, "ts": 1796735382.9, "time": "13:09:42", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-08 23:59"}
 {"seq": 147, "ts": 1796735820.3, "time": "13:17:00", "kind": "SETUP", "symbol": "REMIX", "msg": "new pair (age 5m); volume surge x12.0 (m5 $13,674)", "token": "JD96QWVWs53RtS2V3Cdn4X2BFrC4KU8LuVAbVDRppump", "price": 2.111e-06, "liq_usd": 0}
 {"seq": 148, "ts": 1796735820.3, "time": "13:17:00", "kind": "FILTER", "symbol": "REMIX", "msg": "liquidity $0 < $15,000", "token": "JD96QWVWs53RtS2V3Cdn4X2BFrC4KU8LuVAbVDRppump"}
+{"seq": 149, "ts": 1796736299.7, "time": "13:24:59", "kind": "SETUP", "symbol": "PGT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $26,566)", "token": "9HQabLaqHLukRAWJpG7Ase4rNKQeV6CX874KGAC6Wnm1", "price": 1.156e-05, "liq_usd": 0}
+{"seq": 150, "ts": 1796736299.7, "time": "13:24:59", "kind": "FILTER", "symbol": "PGT", "msg": "liquidity $0 < $15,000", "token": "9HQabLaqHLukRAWJpG7Ase4rNKQeV6CX874KGAC6Wnm1"}
+{"seq": 151, "ts": 1796736402.1, "time": "13:26:42", "kind": "SETUP", "symbol": "SON", "msg": "new pair (age 5m); volume surge x12.0 (m5 $45,820)", "token": "H2Z1KXQMxe81JRbRb6h3L34f14JSK4AJdBJQFpnfpump", "price": 1.289e-05, "liq_usd": 0}
+{"seq": 152, "ts": 1796736402.1, "time": "13:26:42", "kind": "FILTER", "symbol": "SON", "msg": "liquidity $0 < $15,000", "token": "H2Z1KXQMxe81JRbRb6h3L34f14JSK4AJdBJQFpnfpump"}
