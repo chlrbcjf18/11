@@ -108,3 +108,5 @@
 {"seq": 96, "ts": 1796718104.0, "time": "08:21:44", "kind": "FILTER", "symbol": "BUNKER", "msg": "liquidity $0 < $15,000", "token": "Dxg4wTqJ1tzLHtRt2iKfHGmdVGXq2VqvuAjBuWopump"}
 {"seq": 97, "ts": 1796718949.7, "time": "08:35:49", "kind": "SETUP", "symbol": "Hongbao", "msg": "new pair (age 5m); volume surge x12.0 (m5 $18,426)", "token": "EL1V2wd6VSc6y8RsrZqQeCM3GHv4JU33fjgHjkvFpump", "price": 9.282e-06, "liq_usd": 0}
 {"seq": 98, "ts": 1796718949.7, "time": "08:35:49", "kind": "FILTER", "symbol": "Hongbao", "msg": "liquidity $0 < $15,000", "token": "EL1V2wd6VSc6y8RsrZqQeCM3GHv4JU33fjgHjkvFpump"}
+{"seq": 99, "ts": 1796719190.0, "time": "08:39:49", "kind": "SETUP", "symbol": "PFP", "msg": "new pair (age 12m); volume surge x4.7 (m5 $80,269)", "token": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump", "price": 4.442e-05, "liq_usd": 13108}
+{"seq": 100, "ts": 1796719190.0, "time": "08:39:49", "kind": "FILTER", "symbol": "PFP", "msg": "liquidity $13,108 < $15,000", "token": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump"}
