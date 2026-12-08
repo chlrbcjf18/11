@@ -55,3 +55,7 @@
 {"seq": 43, "ts": 1796702091.0, "time": "03:54:50", "kind": "PASS", "symbol": "Chadmas", "msg": "no breakout above 1h high within 30m", "token": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump"}
 {"seq": 44, "ts": 1796702824.6, "time": "04:07:04", "kind": "SETUP", "symbol": "(.)(.)", "msg": "new pair (age 11m); volume surge x4.0 (m5 $24,155)", "token": "3VQFfxi7oKAXS6BARhSmUDbVqZrc1eU4rb5NoKQspump", "price": 2.064e-05, "liq_usd": 0}
 {"seq": 45, "ts": 1796702824.6, "time": "04:07:04", "kind": "FILTER", "symbol": "(.)(.)", "msg": "liquidity $0 < $15,000", "token": "3VQFfxi7oKAXS6BARhSmUDbVqZrc1eU4rb5NoKQspump"}
+{"seq": 46, "ts": 1796703088.5, "time": "04:11:28", "kind": "SETUP", "symbol": "CALLPAY", "msg": "new pair (age 46m)", "token": "6Y45QsaMz3SLgQ394mZrzjxCxbSFnq6V8K29na5jCALL", "price": 2.825e-06, "liq_usd": 0}
+{"seq": 47, "ts": 1796703088.5, "time": "04:11:28", "kind": "FILTER", "symbol": "CALLPAY", "msg": "liquidity $0 < $15,000", "token": "6Y45QsaMz3SLgQ394mZrzjxCxbSFnq6V8K29na5jCALL"}
+{"seq": 48, "ts": 1796703476.3, "time": "04:17:56", "kind": "SETUP", "symbol": "runner", "msg": "new pair (age 29m)", "token": "3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump", "price": 1.706e-05, "liq_usd": 0}
+{"seq": 49, "ts": 1796703476.3, "time": "04:17:56", "kind": "FILTER", "symbol": "runner", "msg": "liquidity $0 < $15,000", "token": "3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump"}
