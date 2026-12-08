@@ -26,3 +26,5 @@
 {"seq": 14, "ts": 1796695386.0, "time": "02:03:06", "kind": "FILTER", "symbol": "Jerkbot", "msg": "liquidity $13,306 < $15,000", "token": "48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump"}
 {"seq": 15, "ts": 1796696343.9, "time": "02:19:03", "kind": "PASS", "symbol": "ballhog", "msg": "no breakout above 1h high within 30m", "token": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump"}
 {"seq": 16, "ts": 1796696343.9, "time": "02:19:03", "kind": "PASS", "symbol": "Squirrel", "msg": "no breakout above 1h high within 30m", "token": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump"}
+{"seq": 17, "ts": 1796696744.9, "time": "02:25:44", "kind": "SETUP", "symbol": "GRINDOOR", "msg": "new pair (age 5m); volume surge x10.3 (m5 $380,128)", "token": "3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump", "price": 0.0003414, "liq_usd": 37765}
+{"seq": 18, "ts": 1796696880.2, "time": "02:28:00", "kind": "SETUP", "symbol": "XStrategy", "msg": "volume surge x3.3 (m5 $9,082)", "token": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump", "price": 0.000168, "liq_usd": 34558}
