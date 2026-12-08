@@ -70,3 +70,7 @@
 {"seq": 58, "ts": 1796706138.6, "time": "05:02:18", "kind": "FILTER", "symbol": "Shibe", "msg": "liquidity $11,798 < $15,000", "token": "9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump"}
 {"seq": 59, "ts": 1796706480.2, "time": "05:08:00", "kind": "SETUP", "symbol": "WIRE", "msg": "new pair (age 5m); volume surge x12.0 (m5 $40,735)", "token": "9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump", "price": 1.247e-05, "liq_usd": 0}
 {"seq": 60, "ts": 1796706480.2, "time": "05:08:00", "kind": "FILTER", "symbol": "WIRE", "msg": "liquidity $0 < $15,000", "token": "9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump"}
+{"seq": 61, "ts": 1796706866.6, "time": "05:14:26", "kind": "SETUP", "symbol": "MIM", "msg": "new pair (age 9m)", "token": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump", "price": 0.0001518, "liq_usd": 24803}
+{"seq": 62, "ts": 1796706866.6, "time": "05:14:26", "kind": "FILTER", "symbol": "MIM", "msg": "danger: Creator history of rugged tokens; rug score 49 > 30.0", "token": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump"}
+{"seq": 63, "ts": 1796706973.4, "time": "05:16:13", "kind": "SETUP", "symbol": "CRYPTO", "msg": "new pair (age 16m)", "token": "ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5", "price": 9.939e-06, "liq_usd": 0}
+{"seq": 64, "ts": 1796706973.4, "time": "05:16:13", "kind": "FILTER", "symbol": "CRYPTO", "msg": "liquidity $0 < $15,000", "token": "ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5"}
