@@ -125,3 +125,5 @@
 {"seq": 113, "ts": 1796723503.4, "time": "09:51:43", "kind": "FILTER", "symbol": "ASSETS", "msg": "liquidity $0 < $15,000", "token": "9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump"}
 {"seq": 114, "ts": 1796723534.3, "time": "09:52:14", "kind": "SETUP", "symbol": "CBUCKS", "msg": "volume surge x7.8 (m5 $4,908)", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "price": 0.003716, "liq_usd": 220934}
 {"seq": 115, "ts": 1796723534.3, "time": "09:52:14", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
+{"seq": 116, "ts": 1796725032.7, "time": "10:17:12", "kind": "SETUP", "symbol": "SATOSHI", "msg": "new pair (age 5m); volume surge x12.0 (m5 $32,373)", "token": "D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH", "price": 3.988e-05, "liq_usd": 0}
+{"seq": 117, "ts": 1796725032.7, "time": "10:17:12", "kind": "FILTER", "symbol": "SATOSHI", "msg": "liquidity $0 < $15,000", "token": "D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH"}
