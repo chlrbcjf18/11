@@ -5,3 +5,8 @@
 {"seq": 5, "ts": 1796690659.7, "time": "00:44:19", "kind": "FILTER", "symbol": "DUE", "msg": "liquidity $0 < $15,000", "token": "m8CsBfoHgei9aVovLMtLnmxBuNHWvN5QHgQkpEYpump"}
 {"seq": 6, "ts": 1796690659.7, "time": "00:44:19", "kind": "SETUP", "symbol": "SANTAPEPE", "msg": "new pair (age 41m)", "token": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump", "price": 2.003e-05, "liq_usd": 8458}
 {"seq": 7, "ts": 1796690659.7, "time": "00:44:19", "kind": "FILTER", "symbol": "SANTAPEPE", "msg": "liquidity $8,458 < $15,000", "token": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump"}
+{"seq": 8, "ts": 1796690919.0, "time": "00:48:39", "kind": "SETUP", "symbol": "solANON", "msg": "volume surge x4.1 (m5 $4,245)", "token": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump", "price": 6.586e-05, "liq_usd": 15596}
+{"seq": 9, "ts": 1796690919.0, "time": "00:48:39", "kind": "FILTER", "symbol": "solANON", "msg": "rug score 31 > 30.0", "token": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump"}
+{"seq": 10, "ts": 1796691026.2, "time": "00:50:26", "kind": "SETUP", "symbol": "Chadmas", "msg": "volume surge x11.4 (m5 $3,733)", "token": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "price": 0.0002275, "liq_usd": 30510}
+{"seq": 11, "ts": 1796691131.0, "time": "00:52:10", "kind": "SETUP", "symbol": "Solvex", "msg": "new pair (age 8m); volume surge x6.9 (m5 $56,606)", "token": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump", "price": 5.061e-05, "liq_usd": 14284}
+{"seq": 12, "ts": 1796691131.0, "time": "00:52:10", "kind": "FILTER", "symbol": "Solvex", "msg": "liquidity $14,284 < $15,000", "token": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump"}
