@@ -145,3 +145,5 @@
 {"seq": 133, "ts": 1796730056.7, "time": "11:40:56", "kind": "FILTER", "symbol": "SUZY", "msg": "liquidity $0 < $15,000", "token": "4BFSd5c4Pt59Gfco7fWjHtQJge3cqTfMoC8cAx1spump"}
 {"seq": 134, "ts": 1796730606.6, "time": "11:50:06", "kind": "SETUP", "symbol": "PENGUIN", "msg": "new pair (age 6m); volume surge x8.5 (m5 $15,819)", "token": "BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi", "price": 1.204e-05, "liq_usd": 0}
 {"seq": 135, "ts": 1796730606.6, "time": "11:50:06", "kind": "FILTER", "symbol": "PENGUIN", "msg": "liquidity $0 < $15,000", "token": "BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi"}
+{"seq": 136, "ts": 1796731729.9, "time": "12:08:49", "kind": "SETUP", "symbol": "Monkeypox", "msg": "new pair (age 8m); volume surge x6.0 (m5 $18,925)", "token": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS", "price": 2.519e-05, "liq_usd": 9294}
+{"seq": 137, "ts": 1796731729.9, "time": "12:08:49", "kind": "FILTER", "symbol": "Monkeypox", "msg": "liquidity $9,294 < $15,000", "token": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS"}
