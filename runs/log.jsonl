@@ -170,3 +170,5 @@
 {"seq": 158, "ts": 1796737752.0, "time": "13:49:12", "kind": "FILTER", "symbol": "PQM", "msg": "liquidity $12,265 < $15,000", "token": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c"}
 {"seq": 159, "ts": 1796737856.5, "time": "13:50:56", "kind": "SETUP", "symbol": "SPACEDOG", "msg": "new pair (age 17m)", "token": "H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump", "price": 4.838e-05, "liq_usd": 14015}
 {"seq": 160, "ts": 1796737856.5, "time": "13:50:56", "kind": "FILTER", "symbol": "SPACEDOG", "msg": "liquidity $14,015 < $15,000", "token": "H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump"}
+{"seq": 161, "ts": 1796738412.5, "time": "14:00:12", "kind": "SETUP", "symbol": "STARKY", "msg": "new pair (age 10m); volume surge x4.6 (m5 $18,022)", "token": "7jMv7t4ZP5s8af1inz4rBqWukKgKNxF4Pg73eqZbpump", "price": 1.535e-05, "liq_usd": 0}
+{"seq": 162, "ts": 1796738412.5, "time": "14:00:12", "kind": "FILTER", "symbol": "STARKY", "msg": "liquidity $0 < $15,000", "token": "7jMv7t4ZP5s8af1inz4rBqWukKgKNxF4Pg73eqZbpump"}
