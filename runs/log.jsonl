@@ -80,3 +80,5 @@
 {"seq": 68, "ts": 1796707967.4, "time": "05:32:47", "kind": "FILTER", "symbol": "NOMANS", "msg": "liquidity $0 < $15,000", "token": "JCcFn1VbjhzPqG49YJcQnLnY7XiggcvBdwrRP3pjpump"}
 {"seq": 69, "ts": 1796709345.2, "time": "05:55:45", "kind": "SETUP", "symbol": "Panda", "msg": "new pair (age 5m); volume surge x11.0 (m5 $32,276)", "token": "GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump", "price": 2.559e-05, "liq_usd": 9572}
 {"seq": 70, "ts": 1796709345.2, "time": "05:55:45", "kind": "FILTER", "symbol": "Panda", "msg": "liquidity $9,572 < $15,000", "token": "GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump"}
+{"seq": 71, "ts": 1796709924.5, "time": "06:05:24", "kind": "SETUP", "symbol": "YELLOW", "msg": "new pair (age 5m); volume surge x8.3 (m5 $57,778)", "token": "ABhbPDxHJbfHi23vqD9cVUvmh3TWmsrqxc8soot6pump", "price": 3.774e-05, "liq_usd": 12381}
+{"seq": 72, "ts": 1796709924.5, "time": "06:05:24", "kind": "FILTER", "symbol": "YELLOW", "msg": "liquidity $12,381 < $15,000", "token": "ABhbPDxHJbfHi23vqD9cVUvmh3TWmsrqxc8soot6pump"}
