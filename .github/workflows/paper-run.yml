@@ -1,0 +1,29 @@
+name: paper-run
+on:
+  workflow_dispatch:
+    inputs:
+      until:
+        description: '종료 시각 (한국시간 HH:MM). 비우면 runs/until 파일을 따른다'
+        required: false
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: paper-run
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      TZ: Asia/Seoul
+      GH_TOKEN: ${{ github.token }}
+      UNTIL_INPUT: ${{ inputs.until }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ccr-e15dae99-2t8pjq
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: bash runs/run.sh
