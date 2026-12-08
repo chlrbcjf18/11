@@ -127,3 +127,5 @@
 {"seq": 115, "ts": 1796723534.3, "time": "09:52:14", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
 {"seq": 116, "ts": 1796725032.7, "time": "10:17:12", "kind": "SETUP", "symbol": "SATOSHI", "msg": "new pair (age 5m); volume surge x12.0 (m5 $32,373)", "token": "D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH", "price": 3.988e-05, "liq_usd": 0}
 {"seq": 117, "ts": 1796725032.7, "time": "10:17:12", "kind": "FILTER", "symbol": "SATOSHI", "msg": "liquidity $0 < $15,000", "token": "D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH"}
+{"seq": 118, "ts": 1796725804.8, "time": "10:30:04", "kind": "SETUP", "symbol": "Oatmeal", "msg": "new pair (age 5m); volume surge x12.0 (m5 $13,938)", "token": "Auo4rvQRPfjJprAsxRQb2f4vBKBMVehrey1cwMgXpump", "price": 2.446e-05, "liq_usd": 9259}
+{"seq": 119, "ts": 1796725804.8, "time": "10:30:04", "kind": "FILTER", "symbol": "Oatmeal", "msg": "liquidity $9,259 < $15,000", "token": "Auo4rvQRPfjJprAsxRQb2f4vBKBMVehrey1cwMgXpump"}
