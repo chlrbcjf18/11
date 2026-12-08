@@ -117,3 +117,5 @@
 {"seq": 105, "ts": 1796720355.1, "time": "08:59:15", "kind": "SETUP", "symbol": "GRINDOOR", "msg": "volume surge x3.7 (m5 $21,429)", "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump", "price": 0.0004361, "liq_usd": 44483}
 {"seq": 106, "ts": 1796720503.2, "time": "09:01:43", "kind": "SETUP", "symbol": "WAJ", "msg": "new pair (age 15m)", "token": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump", "price": 4.794e-05, "liq_usd": 13866}
 {"seq": 107, "ts": 1796720503.2, "time": "09:01:43", "kind": "FILTER", "symbol": "WAJ", "msg": "liquidity $13,866 < $15,000", "token": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump"}
+{"seq": 108, "ts": 1796721881.2, "time": "09:24:41", "kind": "SETUP", "symbol": "MIM", "msg": "volume surge x3.5 (m5 $19,409)", "token": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump", "price": 0.000262, "liq_usd": 37655}
+{"seq": 109, "ts": 1796722156.3, "time": "09:29:16", "kind": "PASS", "symbol": "GRINDOOR", "msg": "no breakout above 1h high within 30m", "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump"}
