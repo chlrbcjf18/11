@@ -94,3 +94,5 @@
 {"seq": 82, "ts": 1796712704.6, "time": "06:51:44", "kind": "FILTER", "symbol": "WAJ", "msg": "liquidity $11,805 < $15,000", "token": "3ZyS9E1g5hXHG6hEMV8v2gi6ScS4MW215u3w8NFnpump"}
 {"seq": 83, "ts": 1796712870.2, "time": "06:54:30", "kind": "SETUP", "symbol": "Even", "msg": "new pair (age 5m); volume surge x12.0 (m5 $28,285)", "token": "5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump", "price": 1.353e-05, "liq_usd": 0}
 {"seq": 84, "ts": 1796712870.2, "time": "06:54:30", "kind": "FILTER", "symbol": "Even", "msg": "liquidity $0 < $15,000", "token": "5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump"}
+{"seq": 85, "ts": 1796714960.8, "time": "07:29:20", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 5.67h of 7.0h done"}
+{"seq": 86, "ts": 1796714960.8, "time": "07:29:20", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-08 23:59"}
