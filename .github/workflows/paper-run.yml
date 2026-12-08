@@ -13,7 +13,7 @@ permissions:
   actions: write
 concurrency:
   group: paper-run
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   run:
     runs-on: ubuntu-latest

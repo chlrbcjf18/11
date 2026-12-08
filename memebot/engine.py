@@ -23,6 +23,7 @@ class Bot:
         self.stats = dict(analyzed=0, filtered=0, passed=0, executed=0)
         self.equity_curve = [(None, start_equity)]
         self.last_discover = 0.0
+        self.feed_down_since = None    # 시세 조회 실패가 시작된 시각
         self.mtm = []                  # (ts, 평가 포함 자산) 실시간 화면용
 
     # ---------- helpers ----------
@@ -54,6 +55,14 @@ class Bot:
                     self.watch[a] = now
         addrs = list(dict.fromkeys(list(self.positions) + list(self.watch)))
         snaps = self.feed.snapshots(addrs, now) if addrs else {}
+        err = getattr(self.feed, "last_error", None) if addrs else None
+        if err and not snaps:
+            if self.feed_down_since is None:
+                self.feed_down_since = now
+                self.audit.log(now, "FEED", "", f"price feed failing: {err}")
+        elif self.feed_down_since is not None and snaps:
+            self.audit.log(now, "FEED", "", f"price feed recovered after {(now - self.feed_down_since) / 60:.0f}m")
+            self.feed_down_since = None
         for a, s in snaps.items():
             h = self.history.setdefault(a, deque())
             h.append((now, s.price))

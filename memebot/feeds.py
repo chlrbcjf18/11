@@ -26,6 +26,7 @@ class LiveFeed:
         self.cfg = cfg
         self._rug_cache = {}
         self._high_cache = {}
+        self.last_error = None      # 직전 시세 조회의 오류 (정상이면 None)
 
     def discover(self, now):
         out = []
@@ -40,11 +41,14 @@ class LiveFeed:
 
     def snapshots(self, addrs, now):
         snaps = {}
+        self.last_error = None
         for i in range(0, len(addrs), 30):
             chunk = addrs[i:i + 30]
             try:
                 pairs = _get(f"{self.DEX}/tokens/v1/{self.cfg.chain}/{','.join(chunk)}")
-            except Exception:
+            except Exception as e:
+                code = getattr(e, "code", None)
+                self.last_error = f"HTTP {code}" if code else f"{type(e).__name__}: {e}"[:80]
                 continue
             for p in pairs or []:
                 try:

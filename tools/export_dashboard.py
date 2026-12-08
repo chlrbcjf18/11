@@ -15,6 +15,7 @@ KO = [("new pair", "신규 페어"), ("volume surge", "거래량 급증"),
       ("top10 holders", "상위 10개 지갑"), ("top holder", "최대 보유 지갑"), ("insider holders", "내부자 지갑"),
       ("holder data unavailable", "보유자 정보 없음"), ("run until", "종료 예정"), ("resumed after", "재개, 정지 시간"),
       ("BUY", "매수"), ("SELL", "매도"), ("breakout", "돌파"), ("1h high", "1시간 고가"), ("of equity", "(자산 대비)"),
+      ("price feed failing", "시세 조회 실패"), ("price feed recovered after", "시세 조회 복구, 중단 시간"),
       ("price feed lost: written off", "시세 끊김: 전손 처리"), ("slip", "슬리피지"), ("pnl", "손익"), ("equity", "자산"),
       ("age", "생성 후")]
 

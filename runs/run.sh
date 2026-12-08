@@ -19,7 +19,7 @@ job_deadline=$(( now + 340 * 60 ))
 save() {  # $1 = 1이면 체크포인트도 함께 저장
   python tools/status_md.py runs/part1_cloud.jsonl runs/log.jsonl > runs/STATUS.md 2>/dev/null
   git add runs/log.jsonl runs/STATUS.md 2>/dev/null
-  [ "${1:-0}" = 1 ] && git add -f runs/bot.state 2>/dev/null
+  git add -f runs/bot.state 2>/dev/null
   git diff --cached --quiet && return 0
   git commit -q -m "paper-run: log $(date '+%m-%d %H:%M')"
   for i in 1 2 3; do
@@ -30,7 +30,7 @@ save() {  # $1 = 1이면 체크포인트도 함께 저장
 }
 
 PYTHONUNBUFFERED=1 python -m memebot --mode paper --equity 126.90 --until "$(date -d "$END" +%H:%M)" \
-  --carry cloud_seed.json --state runs/bot.state --log runs/log.jsonl --quiet &
+  --carry cloud_seed.json --state runs/bot.state --state-lite --log runs/log.jsonl --quiet &
 BOT=$!
 last=$(date +%s)
 sleep 60; save 0

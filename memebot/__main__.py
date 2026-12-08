@@ -42,6 +42,7 @@ def main(argv=None):
     ap.add_argument("--host", default="127.0.0.1", help="화면 접속 허용 주소 (기본: 본인 PC만)")
     ap.add_argument("--until", metavar="HH:MM", help="이 시각(PC 현지 시각, 다음에 오는 것)까지 실행. --hours 대신 사용")
     ap.add_argument("--carry", help="이전 실행 결과(JSON)를 이어받아 시작한다: 현금, 청산 거래, 집계")
+    ap.add_argument("--state-lite", action="store_true", help="체크포인트에서 가격 이력을 빼 파일을 작게 유지")
     ap.add_argument("--state", help="체크포인트 파일. 있으면 이어서 실행한다 (paper 모드)")
     a = ap.parse_args(argv)
 
@@ -105,7 +106,7 @@ def main(argv=None):
             bot.tick(now)
             publish(True)
             if a.state:
-                st = {k: getattr(bot, k) for k in STATE_KEYS}
+                st = {k: getattr(bot, k) for k in STATE_KEYS if not (a.state_lite and k == "history")}
                 st.update(elapsed=elapsed, seq=audit.seq, saved_at=now)
                 with open(a.state + ".tmp", "wb") as f:
                     pickle.dump(st, f)
@@ -114,10 +115,10 @@ def main(argv=None):
                 now += cfg.poll_sec
                 elapsed += cfg.poll_sec
             else:
-                time.sleep(cfg.poll_sec)
+                time.sleep(30 if bot.feed_down_since else cfg.poll_sec)  # 조회 실패 중에는 천천히 재시도
                 step = time.time() - now
                 now += step
-                elapsed += min(step, 3 * cfg.poll_sec)  # 일시정지된 시간은 실행 시간에서 제외
+                elapsed += min(step, 45)  # 일시정지된 시간은 실행 시간에서 제외
     except KeyboardInterrupt:
         print("\ninterrupted")
     s = report(bot)
