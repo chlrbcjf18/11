@@ -59,3 +59,4 @@
 {"seq": 47, "ts": 1796703088.5, "time": "04:11:28", "kind": "FILTER", "symbol": "CALLPAY", "msg": "liquidity $0 < $15,000", "token": "6Y45QsaMz3SLgQ394mZrzjxCxbSFnq6V8K29na5jCALL"}
 {"seq": 48, "ts": 1796703476.3, "time": "04:17:56", "kind": "SETUP", "symbol": "runner", "msg": "new pair (age 29m)", "token": "3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump", "price": 1.706e-05, "liq_usd": 0}
 {"seq": 49, "ts": 1796703476.3, "time": "04:17:56", "kind": "FILTER", "symbol": "runner", "msg": "liquidity $0 < $15,000", "token": "3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump"}
+{"seq": 50, "ts": 1796703835.6, "time": "04:23:55", "kind": "PASS", "symbol": "GRINDOOR", "msg": "no breakout above 1h high within 30m", "token": "CQn2xDp2LebjkEhfDgkhpSBXKPTeo3aeBdohQTynpump"}
