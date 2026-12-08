@@ -66,3 +66,7 @@
 {"seq": 54, "ts": 1796704333.0, "time": "04:32:12", "kind": "FILTER", "symbol": "GRINDOOR", "msg": "danger: Creator history of rugged tokens; rug score 55 > 30.0", "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump"}
 {"seq": 55, "ts": 1796704662.6, "time": "04:37:42", "kind": "SETUP", "symbol": "RUNSANTA", "msg": "new pair (age 38m); volume surge x10.1 (m5 $3,139)", "token": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump", "price": 3.938e-06, "liq_usd": 0}
 {"seq": 56, "ts": 1796704662.6, "time": "04:37:42", "kind": "FILTER", "symbol": "RUNSANTA", "msg": "liquidity $0 < $15,000", "token": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump"}
+{"seq": 57, "ts": 1796706138.6, "time": "05:02:18", "kind": "SETUP", "symbol": "Shibe", "msg": "new pair (age 11m)", "token": "9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump", "price": 3.592e-05, "liq_usd": 11798}
+{"seq": 58, "ts": 1796706138.6, "time": "05:02:18", "kind": "FILTER", "symbol": "Shibe", "msg": "liquidity $11,798 < $15,000", "token": "9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump"}
+{"seq": 59, "ts": 1796706480.2, "time": "05:08:00", "kind": "SETUP", "symbol": "WIRE", "msg": "new pair (age 5m); volume surge x12.0 (m5 $40,735)", "token": "9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump", "price": 1.247e-05, "liq_usd": 0}
+{"seq": 60, "ts": 1796706480.2, "time": "05:08:00", "kind": "FILTER", "symbol": "WIRE", "msg": "liquidity $0 < $15,000", "token": "9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump"}
