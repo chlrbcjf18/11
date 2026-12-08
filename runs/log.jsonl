@@ -10,3 +10,14 @@
 {"seq": 10, "ts": 1796691026.2, "time": "00:50:26", "kind": "SETUP", "symbol": "Chadmas", "msg": "volume surge x11.4 (m5 $3,733)", "token": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "price": 0.0002275, "liq_usd": 30510}
 {"seq": 11, "ts": 1796691131.0, "time": "00:52:10", "kind": "SETUP", "symbol": "Solvex", "msg": "new pair (age 8m); volume surge x6.9 (m5 $56,606)", "token": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump", "price": 5.061e-05, "liq_usd": 14284}
 {"seq": 12, "ts": 1796691131.0, "time": "00:52:10", "kind": "FILTER", "symbol": "Solvex", "msg": "liquidity $14,284 < $15,000", "token": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump"}
+{"seq": 1, "ts": 1796694540.6, "time": "01:49:00", "kind": "START", "symbol": "", "msg": "mode=paper equity=$126.90 hours=7.0"}
+{"seq": 2, "ts": 1796694540.6, "time": "01:49:00", "kind": "SEED", "symbol": "", "msg": "클라우드 모의매매(2026-12-07 15:59~16:22 KST) 결과 이어받음: 자산 $125.06, 청산 1건 (0승 1패)"}
+{"seq": 3, "ts": 1796694540.6, "time": "01:49:00", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-08 23:59"}
+{"seq": 4, "ts": 1796694540.6, "time": "01:49:00", "kind": "SETUP", "symbol": "MOGMAS", "msg": "new pair (age 11m); volume surge x3.4 (m5 $6,908)", "token": "GG8iVd4BWvv9B4TVEaAqpiqVehVyzox7Mi7bG8aKpump", "price": 1.619e-05, "liq_usd": 7298}
+{"seq": 5, "ts": 1796694540.6, "time": "01:49:00", "kind": "FILTER", "symbol": "MOGMAS", "msg": "liquidity $7,298 < $15,000", "token": "GG8iVd4BWvv9B4TVEaAqpiqVehVyzox7Mi7bG8aKpump"}
+{"seq": 6, "ts": 1796694540.6, "time": "01:49:00", "kind": "SETUP", "symbol": "ballhog", "msg": "new pair (age 10m); volume surge x7.7 (m5 $194,149)", "token": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump", "price": 0.0002321, "liq_usd": 32868}
+{"seq": 7, "ts": 1796694540.6, "time": "01:49:00", "kind": "SETUP", "symbol": "BitJesus", "msg": "new pair (age 48m)", "token": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump", "price": 0.0004723, "liq_usd": 44788}
+{"seq": 8, "ts": 1796694540.6, "time": "01:49:00", "kind": "SETUP", "symbol": "farter", "msg": "new pair (age 53m)", "token": "3322E4GsLsSy4QwY4ZRE6pZcT7vCcR4BSm4kunympump", "price": 1.375e-05, "liq_usd": 0}
+{"seq": 9, "ts": 1796694540.6, "time": "01:49:00", "kind": "FILTER", "symbol": "farter", "msg": "liquidity $0 < $15,000", "token": "3322E4GsLsSy4QwY4ZRE6pZcT7vCcR4BSm4kunympump"}
+{"seq": 10, "ts": 1796694540.6, "time": "01:49:00", "kind": "SETUP", "symbol": "Squirrel", "msg": "new pair (age 54m)", "token": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump", "price": 0.0005424, "liq_usd": 48783}
+{"seq": 11, "ts": 1796694549.6, "time": "01:49:09", "kind": "ENTRY", "symbol": "BitJesus", "msg": "BUY $7.50 @ 0.000508564 (breakout 0.0005084 > 1h high 0.000482385 [ohlcv], slip 0.03%, 6.0% of equity)", "token": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump", "entry_price": 0.0005085638435252621, "allocated": 7.5, "slippage": 0.00032, "rationale": ["new pair (age 48m)"]}
