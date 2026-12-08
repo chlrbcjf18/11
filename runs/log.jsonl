@@ -41,3 +41,4 @@
 {"seq": 29, "ts": 1796699625.8, "time": "03:13:45", "kind": "FILTER", "symbol": "Jerkbot", "msg": "liquidity $0 < $15,000", "token": "G7h8mX9JPuMzRgSVKL2wetCv7U2uoTYJVHwrjeEjSw2S"}
 {"seq": 30, "ts": 1796699672.1, "time": "03:14:32", "kind": "SETUP", "symbol": "GRINDOOR", "msg": "new pair (age 24m)", "token": "14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump", "price": 0.000286, "liq_usd": 34980}
 {"seq": 31, "ts": 1796699672.1, "time": "03:14:32", "kind": "FILTER", "symbol": "GRINDOOR", "msg": "danger: Creator history of rugged tokens; rug score 45 > 30.0", "token": "14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump"}
+{"seq": 32, "ts": 1796700289.5, "time": "03:24:49", "kind": "SETUP", "symbol": "Chadmas", "msg": "volume surge x9.0 (m5 $7,389)", "token": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "price": 0.0002248, "liq_usd": 30379}
