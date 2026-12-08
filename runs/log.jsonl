@@ -102,3 +102,5 @@
 {"seq": 90, "ts": 1796717104.5, "time": "08:05:04", "kind": "FILTER", "symbol": "ALM", "msg": "liquidity $5,323 < $15,000", "token": "D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ"}
 {"seq": 91, "ts": 1796717150.1, "time": "08:05:50", "kind": "SETUP", "symbol": "FIREGOAT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $19,146)", "token": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT", "price": 9.713e-06, "liq_usd": 0}
 {"seq": 92, "ts": 1796717150.1, "time": "08:05:50", "kind": "FILTER", "symbol": "FIREGOAT", "msg": "liquidity $0 < $15,000", "token": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT"}
+{"seq": 93, "ts": 1796717679.9, "time": "08:14:39", "kind": "SETUP", "symbol": "ALM", "msg": "new pair (age 13m); volume surge x3.8 (m5 $21,395)", "token": "C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump", "price": 4.134e-05, "liq_usd": 12679}
+{"seq": 94, "ts": 1796717679.9, "time": "08:14:39", "kind": "FILTER", "symbol": "ALM", "msg": "liquidity $12,679 < $15,000", "token": "C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump"}
