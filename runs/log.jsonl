@@ -34,3 +34,6 @@
 {"seq": 22, "ts": 1796698230.9, "time": "02:50:30", "kind": "FILTER", "symbol": "MEMELESS", "msg": "top10 holders 40.8% > 35%", "token": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump"}
 {"seq": 23, "ts": 1796698546.4, "time": "02:55:46", "kind": "PASS", "symbol": "GRINDOOR", "msg": "no breakout above 1h high within 30m", "token": "3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump"}
 {"seq": 24, "ts": 1796698684.9, "time": "02:58:04", "kind": "PASS", "symbol": "XStrategy", "msg": "no breakout above 1h high within 30m", "token": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump"}
+{"seq": 25, "ts": 1796698884.7, "time": "03:01:24", "kind": "EXIT", "symbol": "Flokimas", "msg": "SELL @ 0.000379951 pnl $+0.34 (+4.6%) | volume dropped 60% from peak | slip 0.04% | equity $123.91", "token": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump", "entry_price": 0.0003611385608980358, "exit_price": 0.00037995092207712325, "allocated": 7.41, "pnl": 0.34, "slippage": 0.00039, "equity": 123.91}
+{"seq": 26, "ts": 1796699075.6, "time": "03:04:35", "kind": "SETUP", "symbol": "MEME", "msg": "new pair (age 19m)", "token": "6qS3XajSgkdfXLebweKm6RP6KZKrjT4hFxDaDKb9pump", "price": 8.858e-06, "liq_usd": 0}
+{"seq": 27, "ts": 1796699075.6, "time": "03:04:35", "kind": "FILTER", "symbol": "MEME", "msg": "liquidity $0 < $15,000", "token": "6qS3XajSgkdfXLebweKm6RP6KZKrjT4hFxDaDKb9pump"}
