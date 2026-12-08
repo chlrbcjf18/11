@@ -1,0 +1,7 @@
+{"seq": 1, "ts": 1796690659.7, "time": "00:44:19", "kind": "START", "symbol": "", "msg": "mode=paper equity=$126.90 hours=7.0"}
+{"seq": 2, "ts": 1796690659.7, "time": "00:44:19", "kind": "SEED", "symbol": "", "msg": "클라우드 모의매매(2026-12-07 15:59~16:22 KST) 결과 이어받음: 자산 $125.06, 청산 1건 (0승 1패)"}
+{"seq": 3, "ts": 1796690659.7, "time": "00:44:19", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-08 23:59"}
+{"seq": 4, "ts": 1796690659.7, "time": "00:44:19", "kind": "SETUP", "symbol": "DUE", "msg": "new pair (age 11m); volume surge x4.1 (m5 $13,332)", "token": "m8CsBfoHgei9aVovLMtLnmxBuNHWvN5QHgQkpEYpump", "price": 2.022e-05, "liq_usd": 0}
+{"seq": 5, "ts": 1796690659.7, "time": "00:44:19", "kind": "FILTER", "symbol": "DUE", "msg": "liquidity $0 < $15,000", "token": "m8CsBfoHgei9aVovLMtLnmxBuNHWvN5QHgQkpEYpump"}
+{"seq": 6, "ts": 1796690659.7, "time": "00:44:19", "kind": "SETUP", "symbol": "SANTAPEPE", "msg": "new pair (age 41m)", "token": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump", "price": 2.003e-05, "liq_usd": 8458}
+{"seq": 7, "ts": 1796690659.7, "time": "00:44:19", "kind": "FILTER", "symbol": "SANTAPEPE", "msg": "liquidity $8,458 < $15,000", "token": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump"}
