@@ -172,3 +172,5 @@
 {"seq": 160, "ts": 1796737856.5, "time": "13:50:56", "kind": "FILTER", "symbol": "SPACEDOG", "msg": "liquidity $14,015 < $15,000", "token": "H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump"}
 {"seq": 161, "ts": 1796738412.5, "time": "14:00:12", "kind": "SETUP", "symbol": "STARKY", "msg": "new pair (age 10m); volume surge x4.6 (m5 $18,022)", "token": "7jMv7t4ZP5s8af1inz4rBqWukKgKNxF4Pg73eqZbpump", "price": 1.535e-05, "liq_usd": 0}
 {"seq": 162, "ts": 1796738412.5, "time": "14:00:12", "kind": "FILTER", "symbol": "STARKY", "msg": "liquidity $0 < $15,000", "token": "7jMv7t4ZP5s8af1inz4rBqWukKgKNxF4Pg73eqZbpump"}
+{"seq": 163, "ts": 1796739304.0, "time": "14:15:03", "kind": "SETUP", "symbol": "Shitcoin", "msg": "new pair (age 11m); volume surge x3.5 (m5 $32,387)", "token": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump", "price": 3.137e-05, "liq_usd": 10982}
+{"seq": 164, "ts": 1796739304.0, "time": "14:15:03", "kind": "FILTER", "symbol": "Shitcoin", "msg": "liquidity $10,982 < $15,000", "token": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump"}
