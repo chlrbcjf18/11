@@ -74,3 +74,5 @@
 {"seq": 62, "ts": 1796706866.6, "time": "05:14:26", "kind": "FILTER", "symbol": "MIM", "msg": "danger: Creator history of rugged tokens; rug score 49 > 30.0", "token": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump"}
 {"seq": 63, "ts": 1796706973.4, "time": "05:16:13", "kind": "SETUP", "symbol": "CRYPTO", "msg": "new pair (age 16m)", "token": "ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5", "price": 9.939e-06, "liq_usd": 0}
 {"seq": 64, "ts": 1796706973.4, "time": "05:16:13", "kind": "FILTER", "symbol": "CRYPTO", "msg": "liquidity $0 < $15,000", "token": "ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5"}
+{"seq": 65, "ts": 1796707453.8, "time": "05:24:13", "kind": "SETUP", "symbol": "bizcoin", "msg": "new pair (age 8m); volume surge x6.0 (m5 $23,384)", "token": "5NDoyx4qy5dVyTXWerdc18utraVvE9HVCEMamduepump", "price": 7.937e-06, "liq_usd": 0}
+{"seq": 66, "ts": 1796707453.8, "time": "05:24:13", "kind": "FILTER", "symbol": "bizcoin", "msg": "liquidity $0 < $15,000", "token": "5NDoyx4qy5dVyTXWerdc18utraVvE9HVCEMamduepump"}
