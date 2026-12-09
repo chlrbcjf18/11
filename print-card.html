@@ -58,7 +58,7 @@
   /* 그림 창 */
   .art { flex: 1; min-height: 0; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
   .art canvas { width: 100%; height: 100%; object-fit: contain; display: block; }
-  .art .ph { position: absolute; color: #999; font-size: 5mm; text-align: center; line-height: 1.8; }
+  .art .ph { position: absolute; inset: 6mm; color: #666; font-size: 6mm; font-weight: 700; text-align: center; line-height: 1.8; cursor: pointer; border: 0.8mm dashed #999; border-radius: 4mm; display: flex; align-items: center; justify-content: center; z-index: 2; }
   .shout {
     position: absolute; left: 0; right: 0; bottom: 5mm; text-align: center; transform: rotate(-5deg);
     font-size: 17mm; font-style: italic; white-space: nowrap; -webkit-text-stroke-width: 0.6mm;
@@ -114,7 +114,7 @@
   </div>
 
   <div class="box art">
-    <div class="ph">📂 선 그림 불러오기를 눌러<br>색칠할 그림을 넣어주세요</div>
+    <label class="ph" for="file">👆 여기를 눌러<br>색칠할 선 그림 파일을 고르세요</label>
     <canvas id="cv" hidden></canvas>
     <div class="shout outline" contenteditable data-ph="(여기를 눌러 기술 외침 글자 넣기 · 비워도 됨)"></div>
   </div>
@@ -189,6 +189,7 @@ function loadFile(f) {
       cv.width = crop.width; cv.height = crop.height; c.putImageData(crop, 0, 0);
     }
     cv.hidden = false; document.querySelector('.ph').style.display = 'none';
+    try { localStorage.setItem('cardArt', cv.toDataURL('image/png')); } catch (e) {}
     URL.revokeObjectURL(url);
   };
   img.src = url;
@@ -199,6 +200,14 @@ document.addEventListener('drop', e => { e.preventDefault(); loadFile(e.dataTran
 document.addEventListener('paste', e => {
   for (const it of e.clipboardData.items) if (it.type.startsWith('image/')) { e.preventDefault(); loadFile(it.getAsFile()); }
 });
+// 이 기기에서 지난번에 넣은 그림이 있으면 다시 보여줌
+try {
+  const saved = localStorage.getItem('cardArt');
+  if (saved) { const im = new Image(); im.onload = () => {
+    const cv = $('cv'); cv.width = im.naturalWidth; cv.height = im.naturalHeight;
+    cv.getContext('2d').drawImage(im, 0, 0); cv.hidden = false; document.querySelector('.ph').style.display = 'none';
+  }; im.src = saved; }
+} catch (e) {}
 $('print').onclick = () => window.print();
 </script>
 </body>
