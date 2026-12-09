@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>색칠놀이</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    font-family: system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    background: #2a1410; color: #fff3e0;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 10px; gap: 10px;
+  }
+  h1 { font-size: 18px; margin: 0; letter-spacing: 1px; color: #ffc94d; }
+  .bar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center; max-width: 760px; }
+  button, .filebtn {
+    font: inherit; font-size: 14px; padding: 8px 12px; border-radius: 10px;
+    border: 2px solid #6b3a2a; background: #4a241a; color: #fff3e0; cursor: pointer;
+  }
+  button.on { background: #ffc94d; color: #2a1410; border-color: #fff3e0; font-weight: 700; }
+  button:disabled { opacity: .4; }
+  .filebtn { background: #c62828; border-color: #ffc94d; font-weight: 700; }
+  input[type=file] { display: none; }
+  .sw {
+    width: 34px; height: 34px; border-radius: 50%; padding: 0;
+    border: 3px solid #2a1410; outline: 2px solid #6b3a2a;
+  }
+  .sw.on { outline: 3px solid #fff; transform: scale(1.15); }
+  input[type=color] { width: 40px; height: 36px; padding: 0; border: none; background: none; }
+  label.sl { font-size: 13px; display: flex; align-items: center; gap: 6px; }
+  #stage {
+    position: relative; background: #fff; border-radius: 12px; overflow: hidden;
+    border: 6px solid #ffc94d; box-shadow: 0 0 0 3px #7a4a12, 0 8px 24px #0008;
+    max-width: 100%; touch-action: none; line-height: 0;
+  }
+  #stage canvas { display: block; max-width: 100%; height: auto; max-height: 68vh; width: auto; }
+  #lines { position: absolute; inset: 0; mix-blend-mode: multiply; pointer-events: none; }
+  #empty {
+    width: min(92vw, 520px); padding: 50px 20px; text-align: center; line-height: 1.7;
+    border: 3px dashed #ffc94d; border-radius: 12px; font-size: 15px;
+  }
+  .hint { font-size: 12px; opacity: .75; text-align: center; max-width: 700px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<h1>🌋 색칠놀이</h1>
+
+<div class="bar">
+  <label class="filebtn">📂 그림 불러오기<input type="file" id="file" accept="image/*"></label>
+  <button id="tFill" class="on">🪣 채우기</button>
+  <button id="tBrush">🖌️ 붓</button>
+  <button id="tErase">🧽 지우개</button>
+  <button id="shine">✨ 빛나게</button>
+  <button id="undo" disabled>↩️ 되돌리기</button>
+  <button id="clear">🗑️ 전체 지우기</button>
+  <button id="save">💾 저장</button>
+</div>
+
+<div class="bar" id="palette"></div>
+<div class="bar">
+  <label class="sl">직접 고르기 <input type="color" id="custom" value="#e53935"></label>
+  <label class="sl">붓 굵기 <input type="range" id="size" min="3" max="80" value="18"></label>
+</div>
+
+<div id="empty">
+  <b>📂 그림 불러오기</b>를 눌러 색칠할 선 그림을 골라주세요.<br>
+  (그림을 여기로 끌어다 놓거나 붙여넣기 해도 돼요)
+</div>
+<div id="stage" hidden>
+  <canvas id="paint"></canvas>
+  <canvas id="lines"></canvas>
+</div>
+
+<div class="hint">
+  색칠 힌트 — 몸통: 빨강 · 무늬: 노랑/주황(✨빛나게를 켜면 용암처럼!) · 가시와 발톱: 흰색/회색 · 배경: 파랑 번개나 주황 불꽃
+</div>
+
+<script>
+const COLORS = [
+  ['#c62828','빨강'], ['#8e1b1b','진빨강'], ['#ff5722','주황빨강'], ['#ff9800','주황'],
+  ['#ffc107','용암 노랑'], ['#fff176','밝은 노랑'], ['#d4a017','금색'], ['#6d4c41','갈색'],
+  ['#212121','검정'], ['#757575','회색'], ['#eeeeee','흰회색'], ['#ffffff','흰색'],
+  ['#29b6f6','번개 파랑'], ['#1565c0','진파랑'], ['#7e57c2','보라'], ['#66bb6a','초록']
+];
+const $ = id => document.getElementById(id);
+const paint = $('paint'), lines = $('lines');
+const pctx = paint.getContext('2d', { willReadFrequently: true });
+const lctx = lines.getContext('2d', { willReadFrequently: true });
+let W = 0, H = 0, barrier = null, loaded = false;
+let tool = 'fill', color = COLORS[0][0], shine = false;
+const undoStack = [];
+
+// 팔레트
+COLORS.forEach(([c, name], i) => {
+  const b = document.createElement('button');
+  b.className = 'sw' + (i === 0 ? ' on' : '');
+  b.style.background = c; b.title = name; b.setAttribute('aria-label', name);
+  b.onclick = () => setColor(c, b);
+  $('palette').appendChild(b);
+});
+function setColor(c, btn) {
+  color = c;
+  document.querySelectorAll('.sw').forEach(s => s.classList.toggle('on', s === btn));
+  if (tool === 'erase') setTool('fill');
+}
+$('custom').oninput = e => setColor(e.target.value, null);
+
+function setTool(t) {
+  tool = t;
+  $('tFill').classList.toggle('on', t === 'fill');
+  $('tBrush').classList.toggle('on', t === 'brush');
+  $('tErase').classList.toggle('on', t === 'erase');
+}
+$('tFill').onclick = () => setTool('fill');
+$('tBrush').onclick = () => setTool('brush');
+$('tErase').onclick = () => setTool('erase');
+$('shine').onclick = () => { shine = !shine; $('shine').classList.toggle('on', shine); };
+
+// 그림 불러오기
+function loadFile(f) {
+  if (!f || !f.type.startsWith('image/')) return;
+  const url = URL.createObjectURL(f);
+  const img = new Image();
+  img.onload = () => { setup(img); URL.revokeObjectURL(url); };
+  img.src = url;
+}
+$('file').onchange = e => loadFile(e.target.files[0]);
+document.addEventListener('paste', e => {
+  for (const it of e.clipboardData.items) if (it.type.startsWith('image/')) loadFile(it.getAsFile());
+});
+document.addEventListener('dragover', e => e.preventDefault());
+document.addEventListener('drop', e => { e.preventDefault(); loadFile(e.dataTransfer.files[0]); });
+
+function setup(img) {
+  const s = Math.min(1, 1100 / Math.max(img.naturalWidth, img.naturalHeight));
+  W = Math.round(img.naturalWidth * s); H = Math.round(img.naturalHeight * s);
+  paint.width = lines.width = W; paint.height = lines.height = H;
+  lctx.fillStyle = '#fff'; lctx.fillRect(0, 0, W, H);
+  lctx.drawImage(img, 0, 0, W, H);
+  // 선(어두운 픽셀)을 경계로 사용, 선화는 흑백으로 정리
+  const d = lctx.getImageData(0, 0, W, H), p = d.data;
+  barrier = new Uint8Array(W * H);
+  for (let i = 0, j = 0; i < p.length; i += 4, j++) {
+    const lum = 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2];
+    barrier[j] = lum < 205 ? 1 : 0;
+    const v = lum > 215 ? 255 : lum;
+    p[i] = p[i + 1] = p[i + 2] = v; p[i + 3] = 255;
+  }
+  lctx.putImageData(d, 0, 0);
+  pctx.clearRect(0, 0, W, H);
+  undoStack.length = 0; $('undo').disabled = true;
+  $('empty').hidden = true; $('stage').hidden = false; loaded = true;
+}
+
+function pushUndo() {
+  undoStack.push(pctx.getImageData(0, 0, W, H));
+  if (undoStack.length > 25) undoStack.shift();
+  $('undo').disabled = false;
+}
+$('undo').onclick = () => {
+  const d = undoStack.pop(); if (d) pctx.putImageData(d, 0, 0);
+  $('undo').disabled = !undoStack.length;
+};
+$('clear').onclick = () => { if (!loaded) return; pushUndo(); pctx.clearRect(0, 0, W, H); };
+
+function hexRgb(h) { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; }
+
+function fill(x0, y0) {
+  let start = y0 * W + x0;
+  if (barrier[start]) { // 선 위를 눌렀으면 가까운 빈 곳 찾기
+    let found = -1;
+    for (let r = 1; r <= 4 && found < 0; r++)
+      for (let dy = -r; dy <= r && found < 0; dy++)
+        for (let dx = -r; dx <= r; dx++) {
+          const x = x0 + dx, y = y0 + dy;
+          if (x >= 0 && y >= 0 && x < W && y < H && !barrier[y * W + x]) { found = y * W + x; break; }
+        }
+    if (found < 0) return;
+    start = found;
+  }
+  pushUndo();
+  const seen = new Uint8Array(W * H);
+  let list = [start]; seen[start] = 1;
+  const stack = [start];
+  let minX = W, maxX = 0, minY = H, maxY = 0;
+  while (stack.length) {
+    const i = stack.pop(), x = i % W, y = (i / W) | 0;
+    if (x < minX) minX = x; if (x > maxX) maxX = x;
+    if (y < minY) minY = y; if (y > maxY) maxY = y;
+    if (x > 0 && !seen[i - 1] && !barrier[i - 1]) { seen[i - 1] = 1; stack.push(i - 1); list.push(i - 1); }
+    if (x < W - 1 && !seen[i + 1] && !barrier[i + 1]) { seen[i + 1] = 1; stack.push(i + 1); list.push(i + 1); }
+    if (y > 0 && !seen[i - W] && !barrier[i - W]) { seen[i - W] = 1; stack.push(i - W); list.push(i - W); }
+    if (y < H - 1 && !seen[i + W] && !barrier[i + W]) { seen[i + W] = 1; stack.push(i + W); list.push(i + W); }
+  }
+  // 선 아래로 3픽셀 번지게 해서 흰 테두리 제거
+  let frontier = list;
+  for (let pass = 0; pass < 3; pass++) {
+    const next = [];
+    for (const i of frontier) {
+      const x = i % W, y = (i / W) | 0;
+      if (x > 0 && !seen[i - 1]) { seen[i - 1] = 1; next.push(i - 1); }
+      if (x < W - 1 && !seen[i + 1]) { seen[i + 1] = 1; next.push(i + 1); }
+      if (y > 0 && !seen[i - W]) { seen[i - W] = 1; next.push(i - W); }
+      if (y < H - 1 && !seen[i + W]) { seen[i + W] = 1; next.push(i + W); }
+    }
+    list = list.concat(next); frontier = next;
+  }
+  const d = pctx.getImageData(0, 0, W, H), p = d.data;
+  const [r, g, b] = hexRgb(color);
+  const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
+  const maxD = Math.hypot(maxX - cx, maxY - cy) || 1;
+  for (const i of list) {
+    let rr = r, gg = g, bb = b;
+    if (shine) {
+      const t = Math.min(1, Math.hypot(i % W - cx, ((i / W) | 0) - cy) / maxD);
+      const k = 0.6 * (1 - t) * (1 - t);        // 가운데가 밝게
+      const dk = 0.25 * t * t;                  // 가장자리는 살짝 어둡게
+      rr = (r + (255 - r) * k) * (1 - dk); gg = (g + (255 - g) * k) * (1 - dk); bb = (b + (255 - b) * k) * (1 - dk);
+    }
+    const o = i * 4; p[o] = rr; p[o + 1] = gg; p[o + 2] = bb; p[o + 3] = 255;
+  }
+  pctx.putImageData(d, 0, 0);
+}
+
+// 포인터 입력
+const stage = $('stage');
+let drawing = false, last = null;
+function pos(e) {
+  const r = paint.getBoundingClientRect();
+  return [(e.clientX - r.left) * W / r.width, (e.clientY - r.top) * H / r.height];
+}
+function stroke(a, b) {
+  pctx.save();
+  pctx.globalCompositeOperation = tool === 'erase' ? 'destination-out' : 'source-over';
+  pctx.strokeStyle = color; pctx.lineWidth = +$('size').value * W / 600;
+  pctx.lineCap = pctx.lineJoin = 'round';
+  pctx.beginPath(); pctx.moveTo(a[0], a[1]); pctx.lineTo(b[0], b[1]); pctx.stroke();
+  pctx.restore();
+}
+stage.addEventListener('pointerdown', e => {
+  if (!loaded) return;
+  e.preventDefault();
+  const p = pos(e);
+  if (tool === 'fill') {
+    const x = Math.floor(p[0]), y = Math.floor(p[1]);
+    if (x >= 0 && y >= 0 && x < W && y < H) fill(x, y);
+    return;
+  }
+  pushUndo(); drawing = true; last = p; stroke(p, [p[0] + 0.01, p[1]]);
+  stage.setPointerCapture(e.pointerId);
+});
+stage.addEventListener('pointermove', e => {
+  if (!drawing) return;
+  const p = pos(e); stroke(last, p); last = p;
+});
+['pointerup', 'pointercancel'].forEach(ev => stage.addEventListener(ev, () => { drawing = false; }));
+
+// 저장
+$('save').onclick = () => {
+  if (!loaded) return;
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d');
+  x.fillStyle = '#fff'; x.fillRect(0, 0, W, H);
+  x.drawImage(paint, 0, 0);
+  x.globalCompositeOperation = 'multiply'; x.drawImage(lines, 0, 0);
+  c.toBlob(b => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(b); a.download = '색칠놀이.png';
+    document.body.appendChild(a); a.click(); a.remove();
+  }, 'image/png');
+};
+</script>
+</body>
+</html>
