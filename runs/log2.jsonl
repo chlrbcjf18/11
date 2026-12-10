@@ -89,3 +89,7 @@
 {"seq": 89, "ts": 1796902871.2, "time": "11:41:11", "kind": "FILTER", "symbol": "REPLY", "msg": "liquidity $0 < $15,000", "token": "He2fBVfqccmMDomBhXdnHaQwbUgApX8kxosVEH5fpump"}
 {"seq": 90, "ts": 1796903060.1, "time": "11:44:20", "kind": "SETUP", "symbol": "SB", "msg": "volume surge x4.8 (m5 $3,316)", "token": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH", "price": 2.164e-05, "liq_usd": 0}
 {"seq": 91, "ts": 1796903060.1, "time": "11:44:20", "kind": "FILTER", "symbol": "SB", "msg": "liquidity $0 < $15,000", "token": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH"}
+{"seq": 92, "ts": 1796904137.9, "time": "12:02:17", "kind": "SETUP", "symbol": "BUDDY", "msg": "new pair (age 11m)", "token": "5Y7PUzZbSQbzgDjtPh69wTGZERd5EX5oMmvECU5METCH", "price": 1.364e-05, "liq_usd": 0}
+{"seq": 93, "ts": 1796904137.9, "time": "12:02:17", "kind": "FILTER", "symbol": "BUDDY", "msg": "liquidity $0 < $15,000", "token": "5Y7PUzZbSQbzgDjtPh69wTGZERd5EX5oMmvECU5METCH"}
+{"seq": 94, "ts": 1796904506.0, "time": "12:08:25", "kind": "SETUP", "symbol": "TAILME", "msg": "new pair (age 6m); volume surge x10.3 (m5 $21,442)", "token": "TAiV6JyZEFmeb3BNRjaApULtCKWDH8XiW8py3GwjN8Z", "price": 5.358e-06, "liq_usd": 0}
+{"seq": 95, "ts": 1796904506.0, "time": "12:08:25", "kind": "FILTER", "symbol": "TAILME", "msg": "liquidity $0 < $15,000", "token": "TAiV6JyZEFmeb3BNRjaApULtCKWDH8XiW8py3GwjN8Z"}
