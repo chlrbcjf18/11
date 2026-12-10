@@ -313,3 +313,8 @@
 {"seq": 313, "ts": 1796934197.4, "time": "20:23:17", "kind": "FILTER", "symbol": "fartball", "msg": "liquidity $0 < $15,000", "token": "Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump"}
 {"seq": 314, "ts": 1796934519.6, "time": "20:28:39", "kind": "SETUP", "symbol": "MDAQ", "msg": "new pair (age 5m); volume surge x12.0 (m5 $32,236)", "token": "GAjsyekYVjqxoShZqn7DL2XrXhZP2uLH3au3Geufpump", "price": 2.313e-06, "liq_usd": 0}
 {"seq": 315, "ts": 1796934519.6, "time": "20:28:39", "kind": "FILTER", "symbol": "MDAQ", "msg": "liquidity $0 < $15,000", "token": "GAjsyekYVjqxoShZqn7DL2XrXhZP2uLH3au3Geufpump"}
+{"seq": 316, "ts": 1796934986.1, "time": "20:36:26", "kind": "SETUP", "symbol": "NOVA", "msg": "new pair (age 5m); volume surge x12.0 (m5 $16,453)", "token": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump", "price": 1.633e-05, "liq_usd": 7302}
+{"seq": 317, "ts": 1796934986.1, "time": "20:36:26", "kind": "FILTER", "symbol": "NOVA", "msg": "liquidity $7,302 < $15,000", "token": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump"}
+{"seq": 318, "ts": 1796935052.6, "time": "20:37:32", "kind": "SETUP", "symbol": "ABTC", "msg": "new pair (age 13m); volume surge x4.1 (m5 $47,285)", "token": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump", "price": 0.0001152, "liq_usd": 21183}
+{"seq": 319, "ts": 1796935197.1, "time": "20:39:57", "kind": "SETUP", "symbol": "CBUCKS", "msg": "volume surge x9.6 (m5 $5,260)", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "price": 0.002678, "liq_usd": 187945}
+{"seq": 320, "ts": 1796935197.1, "time": "20:39:57", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
