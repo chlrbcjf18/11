@@ -42,3 +42,5 @@
 {"seq": 42, "ts": 1796892789.6, "time": "08:53:09", "kind": "SETUP", "symbol": "מלחמה", "msg": "new pair (age 11m); volume surge x3.2 (m5 $23,410)", "token": "Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump", "price": 4.832e-05, "liq_usd": 14216}
 {"seq": 43, "ts": 1796892789.6, "time": "08:53:09", "kind": "FILTER", "symbol": "מלחמה", "msg": "liquidity $14,216 < $15,000", "token": "Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump"}
 {"seq": 44, "ts": 1796893567.1, "time": "09:06:07", "kind": "PASS", "symbol": "SC", "msg": "no breakout above 1h high within 30m", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU"}
+{"seq": 45, "ts": 1796894301.9, "time": "09:18:21", "kind": "SETUP", "symbol": "Soul", "msg": "new pair (age 5m); volume surge x12.0 (m5 $14,996)", "token": "ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump", "price": 1.245e-05, "liq_usd": 0}
+{"seq": 46, "ts": 1796894301.9, "time": "09:18:21", "kind": "FILTER", "symbol": "Soul", "msg": "liquidity $0 < $15,000", "token": "ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump"}
