@@ -62,3 +62,9 @@
 {"seq": 62, "ts": 1796898102.5, "time": "10:21:42", "kind": "FILTER", "symbol": "HOLD", "msg": "rug score 33 > 30.0; LP lock 34.3% < 80.0%", "token": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump"}
 {"seq": 63, "ts": 1796898378.3, "time": "10:26:18", "kind": "SETUP", "symbol": "WIF", "msg": "new pair (age 11m)", "token": "HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump", "price": 9.872e-06, "liq_usd": 0}
 {"seq": 64, "ts": 1796898378.3, "time": "10:26:18", "kind": "FILTER", "symbol": "WIF", "msg": "liquidity $0 < $15,000", "token": "HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump"}
+{"seq": 65, "ts": 1796899888.8, "time": "10:51:28", "kind": "SETUP", "symbol": "2027", "msg": "volume surge x6.9 (m5 $4,742)", "token": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "price": 0.0002297, "liq_usd": 31908}
+{"seq": 66, "ts": 1796899888.8, "time": "10:51:28", "kind": "FILTER", "symbol": "2027", "msg": "danger: Creator history of rugged tokens; rug score 49 > 30.0", "token": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1"}
+{"seq": 67, "ts": 1796900042.3, "time": "10:54:02", "kind": "SETUP", "symbol": "LAMPORT", "msg": "volume surge x3.0 (m5 $4,008)", "token": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza", "price": 3.528e-05, "liq_usd": 13008}
+{"seq": 68, "ts": 1796900042.3, "time": "10:54:02", "kind": "FILTER", "symbol": "LAMPORT", "msg": "liquidity $13,008 < $15,000", "token": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza"}
+{"seq": 69, "ts": 1796900236.2, "time": "10:57:16", "kind": "SETUP", "symbol": "HypnoToad", "msg": "new pair (age 14m); volume surge x3.9 (m5 $13,721)", "token": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump", "price": 2.313e-05, "liq_usd": 0}
+{"seq": 70, "ts": 1796900236.2, "time": "10:57:16", "kind": "FILTER", "symbol": "HypnoToad", "msg": "liquidity $0 < $15,000", "token": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump"}
