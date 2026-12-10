@@ -284,3 +284,4 @@
 {"seq": 284, "ts": 1796930044.3, "time": "19:14:04", "kind": "FILTER", "symbol": "ZINU", "msg": "liquidity $14,477 < $15,000", "token": "465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz"}
 {"seq": 285, "ts": 1796930126.2, "time": "19:15:26", "kind": "SETUP", "symbol": "QuantOS", "msg": "new pair (age 7m); volume surge x4.2 (m5 $4,428)", "token": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump", "price": 6.103e-06, "liq_usd": 0}
 {"seq": 286, "ts": 1796930126.2, "time": "19:15:26", "kind": "FILTER", "symbol": "QuantOS", "msg": "liquidity $0 < $15,000", "token": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump"}
+{"seq": 287, "ts": 1796930536.1, "time": "19:22:16", "kind": "SETUP", "symbol": "NEURABOOK", "msg": "volume surge x3.2 (m5 $3,802)", "token": "EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump", "price": 3.167e-05, "liq_usd": 20149}
