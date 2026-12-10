@@ -185,3 +185,7 @@
 {"seq": 185, "ts": 1796919301.4, "time": "16:15:01", "kind": "FILTER", "symbol": "TRENCHES", "msg": "liquidity $6,397 < $15,000", "token": "8X9bUKsFtjCa229w18p3x6cgZ1tebJkeKbUiZcjRpump"}
 {"seq": 186, "ts": 1796919332.2, "time": "16:15:32", "kind": "SETUP", "symbol": "SOLCORE", "msg": "new pair (age 5m); volume surge x12.0 (m5 $5,739)", "token": "96kEmm9KpGYCFnVNPx2wJr28sfay6tS1h5tandrvpump", "price": 5.578e-06, "liq_usd": 0}
 {"seq": 187, "ts": 1796919332.2, "time": "16:15:32", "kind": "FILTER", "symbol": "SOLCORE", "msg": "liquidity $0 < $15,000", "token": "96kEmm9KpGYCFnVNPx2wJr28sfay6tS1h5tandrvpump"}
+{"seq": 188, "ts": 1796919634.1, "time": "16:20:34", "kind": "SETUP", "symbol": "BABYBTC", "msg": "new pair (age 27m)", "token": "92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH", "price": 3.484e-05, "liq_usd": 14565}
+{"seq": 189, "ts": 1796919634.1, "time": "16:20:34", "kind": "FILTER", "symbol": "BABYBTC", "msg": "liquidity $14,565 < $15,000", "token": "92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH"}
+{"seq": 190, "ts": 1796919920.6, "time": "16:25:20", "kind": "SETUP", "symbol": "ZINU", "msg": "new pair (age 15m)", "token": "465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz", "price": 3.57e-05, "liq_usd": 12606}
+{"seq": 191, "ts": 1796919920.6, "time": "16:25:20", "kind": "FILTER", "symbol": "ZINU", "msg": "liquidity $12,606 < $15,000", "token": "465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz"}
