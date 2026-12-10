@@ -16,3 +16,7 @@
 {"seq": 16, "ts": 1796887808.5, "time": "07:30:08", "kind": "FILTER", "symbol": "HOLD", "msg": "rug score 33 > 30.0; LP lock 34.3% < 80.0%", "token": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump"}
 {"seq": 17, "ts": 1796887977.5, "time": "07:32:57", "kind": "SETUP", "symbol": "INCS", "msg": "new pair (age 5m); volume surge x12.0 (m5 $16,554)", "token": "CmTSegKDyRiEUWiyX9Qpm1zaSEJuXaK5yQufBVzvpump", "price": 7.495e-06, "liq_usd": 0}
 {"seq": 18, "ts": 1796887977.5, "time": "07:32:57", "kind": "FILTER", "symbol": "INCS", "msg": "liquidity $0 < $15,000", "token": "CmTSegKDyRiEUWiyX9Qpm1zaSEJuXaK5yQufBVzvpump"}
+{"seq": 19, "ts": 1796888538.5, "time": "07:42:18", "kind": "SETUP", "symbol": "Haji", "msg": "new pair (age 12m); volume surge x5.2 (m5 $3,373)", "token": "29d1RnBRzcjxobhkxFCsxzaWsxzYSUkFXY8mgP6Vpump", "price": 6.309e-06, "liq_usd": 0}
+{"seq": 20, "ts": 1796888538.5, "time": "07:42:18", "kind": "FILTER", "symbol": "Haji", "msg": "liquidity $0 < $15,000", "token": "29d1RnBRzcjxobhkxFCsxzaWsxzYSUkFXY8mgP6Vpump"}
+{"seq": 21, "ts": 1796888599.6, "time": "07:43:19", "kind": "SETUP", "symbol": "SB", "msg": "new pair (age 33m)", "token": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH", "price": 8.937e-06, "liq_usd": 0}
+{"seq": 22, "ts": 1796888599.6, "time": "07:43:19", "kind": "FILTER", "symbol": "SB", "msg": "liquidity $0 < $15,000", "token": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH"}
