@@ -307,3 +307,9 @@
 {"seq": 307, "ts": 1796933190.2, "time": "20:06:30", "kind": "FILTER", "symbol": "2027", "msg": "danger: Creator history of rugged tokens; rug score 49 > 30.0", "token": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1"}
 {"seq": 308, "ts": 1796933706.4, "time": "20:15:06", "kind": "SETUP", "symbol": "Artifact", "msg": "new pair (age 5m); volume surge x12.0 (m5 $46,322)", "token": "m1M4E94Jdg4bEGh5K2rwX72LdWvweLLFyC5QpXDpump", "price": 1.143e-05, "liq_usd": 0}
 {"seq": 309, "ts": 1796933706.4, "time": "20:15:06", "kind": "FILTER", "symbol": "Artifact", "msg": "liquidity $0 < $15,000", "token": "m1M4E94Jdg4bEGh5K2rwX72LdWvweLLFyC5QpXDpump"}
+{"seq": 310, "ts": 1796934151.3, "time": "20:22:31", "kind": "SETUP", "symbol": "TAILWATCH", "msg": "new pair (age 26m); volume surge x3.4 (m5 $3,579)", "token": "ARZdpHLPF1c2EWHTqLPu33bXRazdcQ1JNBGVew4hpump", "price": 1.476e-05, "liq_usd": 0}
+{"seq": 311, "ts": 1796934151.3, "time": "20:22:31", "kind": "FILTER", "symbol": "TAILWATCH", "msg": "liquidity $0 < $15,000", "token": "ARZdpHLPF1c2EWHTqLPu33bXRazdcQ1JNBGVew4hpump"}
+{"seq": 312, "ts": 1796934197.4, "time": "20:23:17", "kind": "SETUP", "symbol": "fartball", "msg": "new pair (age 5m); volume surge x12.0 (m5 $20,043)", "token": "Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump", "price": 7.684e-06, "liq_usd": 0}
+{"seq": 313, "ts": 1796934197.4, "time": "20:23:17", "kind": "FILTER", "symbol": "fartball", "msg": "liquidity $0 < $15,000", "token": "Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump"}
+{"seq": 314, "ts": 1796934519.6, "time": "20:28:39", "kind": "SETUP", "symbol": "MDAQ", "msg": "new pair (age 5m); volume surge x12.0 (m5 $32,236)", "token": "GAjsyekYVjqxoShZqn7DL2XrXhZP2uLH3au3Geufpump", "price": 2.313e-06, "liq_usd": 0}
+{"seq": 315, "ts": 1796934519.6, "time": "20:28:39", "kind": "FILTER", "symbol": "MDAQ", "msg": "liquidity $0 < $15,000", "token": "GAjsyekYVjqxoShZqn7DL2XrXhZP2uLH3au3Geufpump"}
