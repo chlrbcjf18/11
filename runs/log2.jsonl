@@ -114,3 +114,6 @@
 {"seq": 114, "ts": 1796907560.2, "time": "12:59:20", "kind": "PASS", "symbol": "HYPNOTOAD", "msg": "no breakout above 1h high within 30m", "token": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH"}
 {"seq": 115, "ts": 1796908400.9, "time": "13:13:20", "kind": "SETUP", "symbol": "FOUR", "msg": "volume surge x3.8 (m5 $3,105)", "token": "AuNxFMEmEFme5BKT157urJbQmyKNpyZMZWirKLaipump", "price": 5.505e-06, "liq_usd": 0}
 {"seq": 116, "ts": 1796908400.9, "time": "13:13:20", "kind": "FILTER", "symbol": "FOUR", "msg": "liquidity $0 < $15,000", "token": "AuNxFMEmEFme5BKT157urJbQmyKNpyZMZWirKLaipump"}
+{"seq": 117, "ts": 1796908811.1, "time": "13:20:11", "kind": "SETUP", "symbol": "meep", "msg": "new pair (age 7m); volume surge x6.0 (m5 $16,751)", "token": "ABaShp54AVdijgRvQ9FVMQxFaSpg2N2y8DzaLxX6pump", "price": 1.367e-05, "liq_usd": 0}
+{"seq": 118, "ts": 1796908811.1, "time": "13:20:11", "kind": "FILTER", "symbol": "meep", "msg": "liquidity $0 < $15,000", "token": "ABaShp54AVdijgRvQ9FVMQxFaSpg2N2y8DzaLxX6pump"}
+{"seq": 119, "ts": 1796909134.6, "time": "13:25:34", "kind": "PASS", "symbol": "SC", "msg": "no breakout above 1h high within 30m", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU"}
