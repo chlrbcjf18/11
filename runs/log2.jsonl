@@ -34,3 +34,5 @@
 {"seq": 34, "ts": 1796891050.9, "time": "08:24:10", "kind": "FILTER", "symbol": "Pablo", "msg": "liquidity $0 < $15,000", "token": "8sDk2ub3RptuQvbX9emxPv78fsnSSFiSnS3vetYkpump"}
 {"seq": 35, "ts": 1796891112.1, "time": "08:25:12", "kind": "SETUP", "symbol": "Pablo ", "msg": "new pair (age 6m); volume surge x9.9 (m5 $26,337)", "token": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump", "price": 2.902e-05, "liq_usd": 10337}
 {"seq": 36, "ts": 1796891112.1, "time": "08:25:12", "kind": "FILTER", "symbol": "Pablo ", "msg": "liquidity $10,337 < $15,000", "token": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump"}
+{"seq": 37, "ts": 1796891765.6, "time": "08:36:05", "kind": "SETUP", "symbol": "SC", "msg": "new pair (age 51m)", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU", "price": 8.27e-05, "liq_usd": 19461}
+{"seq": 38, "ts": 1796891828.1, "time": "08:37:08", "kind": "PASS", "symbol": "satoshipad", "msg": "no breakout above 1h high within 30m", "token": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump"}
