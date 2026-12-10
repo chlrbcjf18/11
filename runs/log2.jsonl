@@ -44,3 +44,5 @@
 {"seq": 44, "ts": 1796893567.1, "time": "09:06:07", "kind": "PASS", "symbol": "SC", "msg": "no breakout above 1h high within 30m", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU"}
 {"seq": 45, "ts": 1796894301.9, "time": "09:18:21", "kind": "SETUP", "symbol": "Soul", "msg": "new pair (age 5m); volume surge x12.0 (m5 $14,996)", "token": "ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump", "price": 1.245e-05, "liq_usd": 0}
 {"seq": 46, "ts": 1796894301.9, "time": "09:18:21", "kind": "FILTER", "symbol": "Soul", "msg": "liquidity $0 < $15,000", "token": "ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump"}
+{"seq": 47, "ts": 1796894567.4, "time": "09:22:47", "kind": "SETUP", "symbol": "ARC", "msg": "new pair (age 5m); volume surge x12.0 (m5 $5,700)", "token": "E3QfZpWdSanwdmR5ACJ8nmEJ2UJAEfjaxypc5wdXpump", "price": 6.374e-06, "liq_usd": 0}
+{"seq": 48, "ts": 1796894567.4, "time": "09:22:47", "kind": "FILTER", "symbol": "ARC", "msg": "liquidity $0 < $15,000", "token": "E3QfZpWdSanwdmR5ACJ8nmEJ2UJAEfjaxypc5wdXpump"}
