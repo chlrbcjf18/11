@@ -119,3 +119,10 @@
 {"seq": 119, "ts": 1796909134.6, "time": "13:25:34", "kind": "PASS", "symbol": "SC", "msg": "no breakout above 1h high within 30m", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU"}
 {"seq": 120, "ts": 1796909763.7, "time": "13:36:03", "kind": "SETUP", "symbol": "QEPE", "msg": "volume surge x3.2 (m5 $36,310)", "token": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL", "price": 0.0005549, "liq_usd": 90562}
 {"seq": 121, "ts": 1796909763.7, "time": "13:36:03", "kind": "FILTER", "symbol": "QEPE", "msg": "LP lock 66.4% < 80.0%", "token": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"}
+{"seq": 122, "ts": 1796910203.7, "time": "13:43:23", "kind": "SETUP", "symbol": "Calypso", "msg": "new pair (age 13m); volume surge x6.1 (m5 $49,891)", "token": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump", "price": 6.853e-05, "liq_usd": 17144}
+{"seq": 123, "ts": 1796910302.0, "time": "13:45:01", "kind": "SETUP", "symbol": "PUMPMAS", "msg": "new pair (age 5m); volume surge x11.4 (m5 $4,889)", "token": "2q35wTgndCx8gBXv6hKcQKU6d4Lj6gmmxpG9FBPUpump", "price": 2.127e-05, "liq_usd": 8458}
+{"seq": 124, "ts": 1796910302.0, "time": "13:45:01", "kind": "FILTER", "symbol": "PUMPMAS", "msg": "liquidity $8,458 < $15,000", "token": "2q35wTgndCx8gBXv6hKcQKU6d4Lj6gmmxpG9FBPUpump"}
+{"seq": 125, "ts": 1796910322.5, "time": "13:45:22", "kind": "SETUP", "symbol": "TwoTrenche", "msg": "new pair (age 5m); volume surge x12.0 (m5 $26,146)", "token": "ACdR2bAkeeYBdtd9vRKMfYca8TDAcc5jrbwLG978pump", "price": 2.901e-06, "liq_usd": 0}
+{"seq": 126, "ts": 1796910322.5, "time": "13:45:22", "kind": "FILTER", "symbol": "TwoTrenche", "msg": "liquidity $0 < $15,000", "token": "ACdR2bAkeeYBdtd9vRKMfYca8TDAcc5jrbwLG978pump"}
+{"seq": 127, "ts": 1796910502.4, "time": "13:48:22", "kind": "SETUP", "symbol": "TOEVID19", "msg": "new pair (age 34m)", "token": "DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC", "price": 1.32e-05, "liq_usd": 0}
+{"seq": 128, "ts": 1796910502.4, "time": "13:48:22", "kind": "FILTER", "symbol": "TOEVID19", "msg": "liquidity $0 < $15,000", "token": "DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC"}
