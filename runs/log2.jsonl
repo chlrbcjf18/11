@@ -68,3 +68,5 @@
 {"seq": 68, "ts": 1796900042.3, "time": "10:54:02", "kind": "FILTER", "symbol": "LAMPORT", "msg": "liquidity $13,008 < $15,000", "token": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza"}
 {"seq": 69, "ts": 1796900236.2, "time": "10:57:16", "kind": "SETUP", "symbol": "HypnoToad", "msg": "new pair (age 14m); volume surge x3.9 (m5 $13,721)", "token": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump", "price": 2.313e-05, "liq_usd": 0}
 {"seq": 70, "ts": 1796900236.2, "time": "10:57:16", "kind": "FILTER", "symbol": "HypnoToad", "msg": "liquidity $0 < $15,000", "token": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump"}
+{"seq": 71, "ts": 1796900465.8, "time": "11:01:05", "kind": "SETUP", "symbol": "NEBULA", "msg": "new pair (age 5m); volume surge x12.0 (m5 $6,894)", "token": "DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump", "price": 1.518e-05, "liq_usd": 6977}
+{"seq": 72, "ts": 1796900465.8, "time": "11:01:05", "kind": "FILTER", "symbol": "NEBULA", "msg": "liquidity $6,977 < $15,000", "token": "DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump"}
