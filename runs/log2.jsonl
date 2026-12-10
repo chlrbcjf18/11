@@ -70,3 +70,9 @@
 {"seq": 70, "ts": 1796900236.2, "time": "10:57:16", "kind": "FILTER", "symbol": "HypnoToad", "msg": "liquidity $0 < $15,000", "token": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump"}
 {"seq": 71, "ts": 1796900465.8, "time": "11:01:05", "kind": "SETUP", "symbol": "NEBULA", "msg": "new pair (age 5m); volume surge x12.0 (m5 $6,894)", "token": "DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump", "price": 1.518e-05, "liq_usd": 6977}
 {"seq": 72, "ts": 1796900465.8, "time": "11:01:05", "kind": "FILTER", "symbol": "NEBULA", "msg": "liquidity $6,977 < $15,000", "token": "DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump"}
+{"seq": 73, "ts": 1796901042.6, "time": "11:10:42", "kind": "SETUP", "symbol": "QEPE", "msg": "volume surge x3.3 (m5 $23,504)", "token": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL", "price": 0.0006672, "liq_usd": 95789}
+{"seq": 74, "ts": 1796901042.6, "time": "11:10:42", "kind": "FILTER", "symbol": "QEPE", "msg": "LP lock 66.7% < 80.0%", "token": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"}
+{"seq": 75, "ts": 1796901257.3, "time": "11:14:17", "kind": "SETUP", "symbol": "TRENCHES", "msg": "new pair (age 5m); volume surge x12.0 (m5 $23,233)", "token": "8X9bUKsFtjCa229w18p3x6cgZ1tebJkeKbUiZcjRpump", "price": 2.583e-05, "liq_usd": 9556}
+{"seq": 76, "ts": 1796901257.3, "time": "11:14:17", "kind": "FILTER", "symbol": "TRENCHES", "msg": "liquidity $9,556 < $15,000", "token": "8X9bUKsFtjCa229w18p3x6cgZ1tebJkeKbUiZcjRpump"}
+{"seq": 77, "ts": 1796901482.0, "time": "11:18:01", "kind": "SETUP", "symbol": "CONFESS", "msg": "new pair (age 5m); volume surge x12.0 (m5 $13,137)", "token": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump", "price": 5.96e-06, "liq_usd": 0}
+{"seq": 78, "ts": 1796901482.0, "time": "11:18:01", "kind": "FILTER", "symbol": "CONFESS", "msg": "liquidity $0 < $15,000", "token": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump"}
