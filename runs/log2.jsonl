@@ -55,3 +55,4 @@
 {"seq": 55, "ts": 1796895672.1, "time": "09:41:12", "kind": "FILTER", "symbol": "QTC", "msg": "liquidity $8,509 < $15,000", "token": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump"}
 {"seq": 56, "ts": 1796895842.4, "time": "09:44:02", "kind": "SETUP", "symbol": "NEURABRAIN", "msg": "new pair (age 5m); volume surge x12.0 (m5 $36,211)", "token": "HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump", "price": 1.258e-05, "liq_usd": 0}
 {"seq": 57, "ts": 1796895842.4, "time": "09:44:02", "kind": "FILTER", "symbol": "NEURABRAIN", "msg": "liquidity $0 < $15,000", "token": "HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump"}
+{"seq": 58, "ts": 1796897123.3, "time": "10:05:23", "kind": "PASS", "symbol": "NEURABOOK", "msg": "no breakout above 1h high within 30m", "token": "8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump"}
