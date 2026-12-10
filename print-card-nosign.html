@@ -37,7 +37,7 @@
   }
   .box { border: 0.6mm solid #000; border-radius: 3mm; background: #fff; }
   .outline {
-    font-weight: 900; color: #fff; -webkit-text-stroke: 0.45mm #000; paint-order: stroke fill;
+    font-weight: 900; color: #fff; -webkit-text-stroke: 0.9mm #000; paint-order: stroke fill;
     letter-spacing: 0.5mm;
   }
   [contenteditable] { outline: none; min-width: 10mm; }
@@ -61,26 +61,31 @@
   .art .ph { position: absolute; inset: 6mm; color: #666; font-size: 6mm; font-weight: 700; text-align: center; line-height: 1.8; cursor: pointer; border: 0.8mm dashed #999; border-radius: 4mm; display: flex; align-items: center; justify-content: center; z-index: 2; }
   .shout {
     position: absolute; left: 0; right: 0; bottom: 5mm; text-align: center; transform: rotate(-5deg);
-    font-size: 17mm; font-style: italic; white-space: nowrap; -webkit-text-stroke-width: 0.6mm;
+    font-size: 17mm; font-style: italic; white-space: nowrap; -webkit-text-stroke-width: 1.1mm;
   }
   .flames { height: 10mm; flex: none; }
   .flames svg { width: 100%; height: 100%; display: block; }
 
-  /* 특성 / 기술 */
-  .ability { padding: 3mm 4mm; display: flex; flex-direction: column; gap: 2mm; }
-  .pill { align-self: flex-start; border: 0.5mm solid #000; border-radius: 99mm; padding: 0.5mm 5mm; font-size: 4mm; font-weight: 700; }
-  .line { border-bottom: 0.3mm solid #000; height: 7mm; }
-  .attack { display: flex; align-items: center; gap: 2mm; padding: 3mm 4mm; }
-  .attack .circle { width: 11mm; height: 11mm; }
-  .attack .aname { flex: 1; font-size: 10mm; padding-left: 3mm; border-bottom: 0.3mm solid #000; min-height: 13mm; white-space: nowrap; overflow: hidden; }
-  .attack .dmg { font-size: 12mm; min-width: 30mm; text-align: right; }
+  /* 룰 / 기술 */
+  .txt { font-size: 4.3mm; line-height: 1.5; font-weight: 700; min-height: 6.5mm; }
+  .rule { position: relative; padding: 6.5mm 4mm 2.5mm; margin-top: 4mm; flex: none; }
+  .tab {
+    position: absolute; top: -5mm; left: 5mm; background: #fff; border: 0.6mm solid #000; border-radius: 2mm;
+    padding: 0 5mm; font-size: 6.5mm; line-height: 9.5mm; font-style: italic; white-space: nowrap; -webkit-text-stroke-width: 0.6mm; letter-spacing: 0.3mm;
+  }
+  .attack { display: flex; flex-direction: column; gap: 1.5mm; padding: 3mm 4mm; flex: none; }
+  .arow { display: flex; align-items: center; gap: 2mm; }
+  .arow .circle { width: 11mm; height: 11mm; }
+  .arow .aname { flex: 1; font-size: 9.5mm; letter-spacing: 0; text-align: center; white-space: nowrap; overflow: hidden; }
+  .arow .dmg { font-size: 11mm; letter-spacing: 0; margin-left: 3mm; min-width: 20mm; text-align: right; white-space: nowrap; }
 
   /* 하단 */
-  .foot { display: flex; gap: 3mm; height: 15mm; flex: none; }
-  .foot .cell { flex: 1; display: flex; align-items: center; gap: 2mm; padding: 0 3mm; font-size: 3.6mm; font-weight: 700; }
-  .foot .circle { width: 9mm; height: 9mm; }
-  .stars { display: flex; gap: 1mm; }
-  .stars svg { width: 8mm; height: 8mm; }
+  .foot { display: flex; gap: 4mm; align-items: flex-end; flex: none; }
+  .foot .left { flex: 1; display: flex; flex-direction: column; gap: 2mm; }
+  .foot .row { display: flex; align-items: center; gap: 2mm; font-size: 3.8mm; font-weight: 700; min-height: 10mm; }
+  .foot .row .circle { width: 9.5mm; height: 9.5mm; }
+  .foot .row .x { font-size: 7mm; margin-right: 6mm; }
+  .foot .rule { flex: 1.25; }
   .sign { display: flex; align-items: flex-end; gap: 2mm; font-size: 3.6mm; height: 7mm; flex: none; }
   .sign i { flex: 1; border-bottom: 0.3mm solid #000; }
 
@@ -98,7 +103,7 @@
 <div id="tools">
   <label class="btn">📂 선 그림 불러오기<input type="file" id="file" accept="image/*"></label>
   <button id="print">🖨️ A4 인쇄</button>
-  <span>글자 칸은 눌러서 입력할 수 있어요. 비워두면 빈칸으로 인쇄됩니다.</span>
+  <span>모든 글자는 눌러서 고칠 수 있어요. 비워두면 빈칸으로 인쇄됩니다.</span>
 </div>
 
 <div class="page">
@@ -130,31 +135,36 @@
     </svg>
   </div>
 
-  <div class="box ability">
-    <span class="pill">특성</span>
-    <div class="line"></div><div class="line"></div>
+  <div class="box rule">
+    <div class="tab outline" contenteditable data-ph="룰 이름">원시회귀 룰</div>
+    <div class="txt" contenteditable data-ph="여기를 눌러 설명 글을 쓰세요"></div>
   </div>
 
   <div class="box attack">
-    <div class="circle"></div><div class="circle"></div><div class="circle"></div><div class="circle"></div>
-    <div class="aname outline" contenteditable data-ph="기술 이름"></div>
-    <div class="dmg outline" contenteditable data-ph="데미지"></div>
+    <div class="arow">
+      <div class="circle"><svg viewBox="0 0 20 20" fill="#fff" stroke="#000" stroke-width="1.3" stroke-linejoin="round"><rect x="3.2" y="9" width="13.6" height="7.5" rx="2"/><rect x="3.2" y="4.5" width="3.4" height="6.5" rx="1.5"/><rect x="6.6" y="3.5" width="3.4" height="7.5" rx="1.5"/><rect x="10" y="3.5" width="3.4" height="7.5" rx="1.5"/><rect x="13.4" y="4.5" width="3.4" height="6.5" rx="1.5"/><rect x="2" y="10" width="8.5" height="3.4" rx="1.6"/></svg></div><div class="circle"><svg viewBox="0 0 20 20" fill="#fff" stroke="#000" stroke-width="1.3" stroke-linejoin="round"><rect x="3.2" y="9" width="13.6" height="7.5" rx="2"/><rect x="3.2" y="4.5" width="3.4" height="6.5" rx="1.5"/><rect x="6.6" y="3.5" width="3.4" height="7.5" rx="1.5"/><rect x="10" y="3.5" width="3.4" height="7.5" rx="1.5"/><rect x="13.4" y="4.5" width="3.4" height="6.5" rx="1.5"/><rect x="2" y="10" width="8.5" height="3.4" rx="1.6"/></svg></div><div class="circle"><svg viewBox="0 0 20 20" fill="#fff" stroke="#000" stroke-width="1.3" stroke-linejoin="round"><rect x="3.2" y="9" width="13.6" height="7.5" rx="2"/><rect x="3.2" y="4.5" width="3.4" height="6.5" rx="1.5"/><rect x="6.6" y="3.5" width="3.4" height="7.5" rx="1.5"/><rect x="10" y="3.5" width="3.4" height="7.5" rx="1.5"/><rect x="13.4" y="4.5" width="3.4" height="6.5" rx="1.5"/><rect x="2" y="10" width="8.5" height="3.4" rx="1.6"/></svg></div><div class="circle"><svg viewBox="0 0 20 20" fill="none" stroke="#000" stroke-width="1.3" stroke-linejoin="round"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></div>
+      <div class="aname outline" contenteditable data-ph="기술 이름">가이아 볼케이노</div>
+      <div class="dmg outline" contenteditable data-ph="데미지">100+</div>
+    </div>
+    <div class="txt" contenteditable data-ph="여기를 눌러 기술 설명을 쓰세요"></div>
   </div>
 
   <div class="foot">
-    <div class="box cell">약점 <div class="circle"></div> ×2</div>
-    <div class="box cell">저항력 <div class="circle"></div></div>
-    <div class="box cell">후퇴 <div class="circle"></div><div class="circle"></div></div>
-    <div class="box cell stars" id="stars"></div>
+    <div class="left">
+      <div class="row">약점 <div class="circle"><svg viewBox="0 0 20 20" fill="none" stroke="#000" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 16C3 9 8 3 17 3c0 9-6 14-13 13z"/><path d="M4 16l8-8"/></svg></div><span class="x outline" contenteditable data-ph="×2">×2</span> 저항력 <span class="x outline" contenteditable data-ph="-"></span></div>
+      <div class="row">후퇴 <div class="circle"><svg viewBox="0 0 20 20" fill="none" stroke="#000" stroke-width="1.3" stroke-linejoin="round"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></div><div class="circle"><svg viewBox="0 0 20 20" fill="none" stroke="#000" stroke-width="1.3" stroke-linejoin="round"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></div><div class="circle"><svg viewBox="0 0 20 20" fill="none" stroke="#000" stroke-width="1.3" stroke-linejoin="round"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></div><div class="circle"><svg viewBox="0 0 20 20" fill="none" stroke="#000" stroke-width="1.3" stroke-linejoin="round"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></div></div>
+    </div>
+    <div class="box rule">
+      <div class="tab outline" contenteditable data-ph="룰 이름">EX 룰</div>
+      <div class="txt" contenteditable data-ph="여기를 눌러 설명 글을 쓰세요"></div>
+    </div>
   </div>
-
 
  </div></div>
 </div>
 
 <script>
 const $ = id => document.getElementById(id);
-$('stars').innerHTML = Array(4).fill('<svg viewBox="0 0 20 20" fill="none" stroke="#000" stroke-width="1.3" stroke-linejoin="round"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg>').join('');
 
 function loadFile(f) {
   if (!f || !f.type.startsWith('image/')) return;
