@@ -112,3 +112,5 @@
 {"seq": 112, "ts": 1796907097.0, "time": "12:51:36", "kind": "FILTER", "symbol": "TWO", "msg": "LP lock 40.2% < 80.0%", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"}
 {"seq": 113, "ts": 1796907332.9, "time": "12:55:32", "kind": "SETUP", "symbol": "SC", "msg": "volume surge x3.6 (m5 $19,702)", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU", "price": 0.0004395, "liq_usd": 46279}
 {"seq": 114, "ts": 1796907560.2, "time": "12:59:20", "kind": "PASS", "symbol": "HYPNOTOAD", "msg": "no breakout above 1h high within 30m", "token": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH"}
+{"seq": 115, "ts": 1796908400.9, "time": "13:13:20", "kind": "SETUP", "symbol": "FOUR", "msg": "volume surge x3.8 (m5 $3,105)", "token": "AuNxFMEmEFme5BKT157urJbQmyKNpyZMZWirKLaipump", "price": 5.505e-06, "liq_usd": 0}
+{"seq": 116, "ts": 1796908400.9, "time": "13:13:20", "kind": "FILTER", "symbol": "FOUR", "msg": "liquidity $0 < $15,000", "token": "AuNxFMEmEFme5BKT157urJbQmyKNpyZMZWirKLaipump"}
