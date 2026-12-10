@@ -76,3 +76,9 @@
 {"seq": 76, "ts": 1796901257.3, "time": "11:14:17", "kind": "FILTER", "symbol": "TRENCHES", "msg": "liquidity $9,556 < $15,000", "token": "8X9bUKsFtjCa229w18p3x6cgZ1tebJkeKbUiZcjRpump"}
 {"seq": 77, "ts": 1796901482.0, "time": "11:18:01", "kind": "SETUP", "symbol": "CONFESS", "msg": "new pair (age 5m); volume surge x12.0 (m5 $13,137)", "token": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump", "price": 5.96e-06, "liq_usd": 0}
 {"seq": 78, "ts": 1796901482.0, "time": "11:18:01", "kind": "FILTER", "symbol": "CONFESS", "msg": "liquidity $0 < $15,000", "token": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump"}
+{"seq": 79, "ts": 1796901686.2, "time": "11:21:26", "kind": "SETUP", "symbol": "INGOT", "msg": "new pair (age 36m)", "token": "2C39M7P2pmEFCRzhQ3uYUmJnXhyDT5t6mtk3KgM4ADKc", "price": 2.1e-05, "liq_usd": 0}
+{"seq": 80, "ts": 1796901686.2, "time": "11:21:26", "kind": "FILTER", "symbol": "INGOT", "msg": "liquidity $0 < $15,000", "token": "2C39M7P2pmEFCRzhQ3uYUmJnXhyDT5t6mtk3KgM4ADKc"}
+{"seq": 81, "ts": 1796901982.3, "time": "11:26:22", "kind": "SETUP", "symbol": "Soul", "msg": "volume surge x7.2 (m5 $3,507)", "token": "ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump", "price": 7.64e-06, "liq_usd": 0}
+{"seq": 82, "ts": 1796901982.3, "time": "11:26:22", "kind": "FILTER", "symbol": "Soul", "msg": "liquidity $0 < $15,000", "token": "ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump"}
+{"seq": 83, "ts": 1796902155.7, "time": "11:29:15", "kind": "SETUP", "symbol": "HYPNOTOAD", "msg": "new pair (age 20m)", "token": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH", "price": 1.544e-05, "liq_usd": 0}
+{"seq": 84, "ts": 1796902155.7, "time": "11:29:15", "kind": "FILTER", "symbol": "HYPNOTOAD", "msg": "liquidity $0 < $15,000", "token": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH"}
