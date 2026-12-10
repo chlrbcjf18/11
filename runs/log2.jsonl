@@ -56,3 +56,9 @@
 {"seq": 56, "ts": 1796895842.4, "time": "09:44:02", "kind": "SETUP", "symbol": "NEURABRAIN", "msg": "new pair (age 5m); volume surge x12.0 (m5 $36,211)", "token": "HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump", "price": 1.258e-05, "liq_usd": 0}
 {"seq": 57, "ts": 1796895842.4, "time": "09:44:02", "kind": "FILTER", "symbol": "NEURABRAIN", "msg": "liquidity $0 < $15,000", "token": "HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump"}
 {"seq": 58, "ts": 1796897123.3, "time": "10:05:23", "kind": "PASS", "symbol": "NEURABOOK", "msg": "no breakout above 1h high within 30m", "token": "8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump"}
+{"seq": 59, "ts": 1796898010.7, "time": "10:20:10", "kind": "SETUP", "symbol": "TAPPR", "msg": "new pair (age 7m); volume surge x5.7 (m5 $37,454)", "token": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump", "price": 4.599e-05, "liq_usd": 13590}
+{"seq": 60, "ts": 1796898010.7, "time": "10:20:10", "kind": "FILTER", "symbol": "TAPPR", "msg": "liquidity $13,590 < $15,000", "token": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump"}
+{"seq": 61, "ts": 1796898102.5, "time": "10:21:42", "kind": "SETUP", "symbol": "HOLD", "msg": "volume surge x3.3 (m5 $19,766)", "token": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "price": 0.001616, "liq_usd": 255868}
+{"seq": 62, "ts": 1796898102.5, "time": "10:21:42", "kind": "FILTER", "symbol": "HOLD", "msg": "rug score 33 > 30.0; LP lock 34.3% < 80.0%", "token": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump"}
+{"seq": 63, "ts": 1796898378.3, "time": "10:26:18", "kind": "SETUP", "symbol": "WIF", "msg": "new pair (age 11m)", "token": "HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump", "price": 9.872e-06, "liq_usd": 0}
+{"seq": 64, "ts": 1796898378.3, "time": "10:26:18", "kind": "FILTER", "symbol": "WIF", "msg": "liquidity $0 < $15,000", "token": "HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump"}
