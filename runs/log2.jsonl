@@ -257,3 +257,11 @@
 {"seq": 257, "ts": 1796928360.5, "time": "18:46:00", "kind": "FILTER", "symbol": "trust", "msg": "liquidity $0 < $15,000", "token": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump"}
 {"seq": 258, "ts": 1796928499.4, "time": "18:48:19", "kind": "SETUP", "symbol": "Edge", "msg": "new pair (age 5m); volume surge x12.0 (m5 $31,001)", "token": "J9CLX4NHGJuxARojbQnBhVYjA1bHBrfusGfzPjn8pump", "price": 4.272e-06, "liq_usd": 0}
 {"seq": 259, "ts": 1796928499.4, "time": "18:48:19", "kind": "FILTER", "symbol": "Edge", "msg": "liquidity $0 < $15,000", "token": "J9CLX4NHGJuxARojbQnBhVYjA1bHBrfusGfzPjn8pump"}
+{"seq": 260, "ts": 1796928637.8, "time": "18:50:37", "kind": "SETUP", "symbol": "TWO", "msg": "volume surge x3.1 (m5 $23,955)", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "price": 0.001287, "liq_usd": 90096}
+{"seq": 261, "ts": 1796928637.8, "time": "18:50:37", "kind": "FILTER", "symbol": "TWO", "msg": "LP lock 36.9% < 80.0%", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"}
+{"seq": 262, "ts": 1796928689.5, "time": "18:51:29", "kind": "SETUP", "symbol": "PHALANX", "msg": "new pair (age 5m); volume surge x12.0 (m5 $5,300)", "token": "5Ss4nVmaDSneAu7dYZzYMkYefqL1E9HeR2QgQuaApump", "price": 4.963e-06, "liq_usd": 0}
+{"seq": 263, "ts": 1796928689.5, "time": "18:51:29", "kind": "FILTER", "symbol": "PHALANX", "msg": "liquidity $0 < $15,000", "token": "5Ss4nVmaDSneAu7dYZzYMkYefqL1E9HeR2QgQuaApump"}
+{"seq": 264, "ts": 1796928807.5, "time": "18:53:27", "kind": "SETUP", "symbol": "ARCHIVE", "msg": "new pair (age 5m); volume surge x12.0 (m5 $4,276)", "token": "5ayMjruLxPyi3uM3p6mDSsaBcbagU29w5KhFKUBDRe33", "price": 1.648e-05, "liq_usd": 8330}
+{"seq": 265, "ts": 1796928807.5, "time": "18:53:27", "kind": "FILTER", "symbol": "ARCHIVE", "msg": "liquidity $8,330 < $15,000", "token": "5ayMjruLxPyi3uM3p6mDSsaBcbagU29w5KhFKUBDRe33"}
+{"seq": 266, "ts": 1796928874.1, "time": "18:54:34", "kind": "SETUP", "symbol": "SATOSHI", "msg": "new pair (age 44m)", "token": "ChoP3MPvcLri9pca9cxqf5EVgjeUtt8piiVK1vJPETCH", "price": 2.539e-05, "liq_usd": 0}
+{"seq": 267, "ts": 1796928874.1, "time": "18:54:34", "kind": "FILTER", "symbol": "SATOSHI", "msg": "liquidity $0 < $15,000", "token": "ChoP3MPvcLri9pca9cxqf5EVgjeUtt8piiVK1vJPETCH"}
