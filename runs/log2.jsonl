@@ -1,0 +1,6 @@
+{"seq": 1, "ts": 1796885904.4, "time": "06:58:24", "kind": "START", "symbol": "", "msg": "mode=paper equity=$120.66 hours=7.0"}
+{"seq": 2, "ts": 1796885904.4, "time": "06:58:24", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 3, "ts": 1796885904.4, "time": "06:58:24", "kind": "SETUP", "symbol": "2027", "msg": "new pair (age 11m); volume surge x3.7 (m5 $13,874)", "token": "CPnYPg85uM9J6VuVAdTS6HNXnSReRNYE7LJvzLCYpump", "price": 1.702e-05, "liq_usd": 0}
+{"seq": 4, "ts": 1796885904.4, "time": "06:58:24", "kind": "FILTER", "symbol": "2027", "msg": "liquidity $0 < $15,000", "token": "CPnYPg85uM9J6VuVAdTS6HNXnSReRNYE7LJvzLCYpump"}
+{"seq": 5, "ts": 1796885904.4, "time": "06:58:24", "kind": "SETUP", "symbol": "Downyahu", "msg": "new pair (age 10m); volume surge x3.8 (m5 $14,088)", "token": "x7X6VfZGrxUZ3D2AKbjuAoRDHL7595jF1baFZ5Dpump", "price": 3.058e-05, "liq_usd": 10781}
+{"seq": 6, "ts": 1796885904.4, "time": "06:58:24", "kind": "FILTER", "symbol": "Downyahu", "msg": "liquidity $10,781 < $15,000", "token": "x7X6VfZGrxUZ3D2AKbjuAoRDHL7595jF1baFZ5Dpump"}
