@@ -305,3 +305,5 @@
 {"seq": 305, "ts": 1796933010.9, "time": "20:03:30", "kind": "FILTER", "symbol": "Caesar", "msg": "rug score 31 > 30.0", "token": "DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump"}
 {"seq": 306, "ts": 1796933190.2, "time": "20:06:30", "kind": "SETUP", "symbol": "2027", "msg": "volume surge x6.6 (m5 $3,276)", "token": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "price": 0.000209, "liq_usd": 30654}
 {"seq": 307, "ts": 1796933190.2, "time": "20:06:30", "kind": "FILTER", "symbol": "2027", "msg": "danger: Creator history of rugged tokens; rug score 49 > 30.0", "token": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1"}
+{"seq": 308, "ts": 1796933706.4, "time": "20:15:06", "kind": "SETUP", "symbol": "Artifact", "msg": "new pair (age 5m); volume surge x12.0 (m5 $46,322)", "token": "m1M4E94Jdg4bEGh5K2rwX72LdWvweLLFyC5QpXDpump", "price": 1.143e-05, "liq_usd": 0}
+{"seq": 309, "ts": 1796933706.4, "time": "20:15:06", "kind": "FILTER", "symbol": "Artifact", "msg": "liquidity $0 < $15,000", "token": "m1M4E94Jdg4bEGh5K2rwX72LdWvweLLFyC5QpXDpump"}
