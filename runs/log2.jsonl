@@ -251,3 +251,9 @@
 {"seq": 251, "ts": 1796927375.6, "time": "18:29:35", "kind": "SETUP", "symbol": "ABTC", "msg": "new pair (age 15m)", "token": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH", "price": 5.166e-05, "liq_usd": 18229}
 {"seq": 252, "ts": 1796927700.0, "time": "18:34:59", "kind": "SETUP", "symbol": "BC", "msg": "new pair (age 5m); volume surge x12.0 (m5 $17,354)", "token": "DuvLBo81JQxK2MmbseVCLKKBE4RS2ULQV7r9nLTXETCH", "price": 9.807e-06, "liq_usd": 0}
 {"seq": 253, "ts": 1796927700.0, "time": "18:34:59", "kind": "FILTER", "symbol": "BC", "msg": "liquidity $0 < $15,000", "token": "DuvLBo81JQxK2MmbseVCLKKBE4RS2ULQV7r9nLTXETCH"}
+{"seq": 254, "ts": 1796928125.1, "time": "18:42:05", "kind": "SETUP", "symbol": "TRENCHES", "msg": "new pair (age 24m)", "token": "LpBX7d6s763mbt2xgFNY6nKBtsgADJSsNNEPGaZpump", "price": 1.498e-05, "liq_usd": 8377}
+{"seq": 255, "ts": 1796928125.1, "time": "18:42:05", "kind": "FILTER", "symbol": "TRENCHES", "msg": "liquidity $8,377 < $15,000", "token": "LpBX7d6s763mbt2xgFNY6nKBtsgADJSsNNEPGaZpump"}
+{"seq": 256, "ts": 1796928360.5, "time": "18:46:00", "kind": "SETUP", "symbol": "trust", "msg": "new pair (age 5m); volume surge x12.0 (m5 $17,859)", "token": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump", "price": 8.455e-06, "liq_usd": 0}
+{"seq": 257, "ts": 1796928360.5, "time": "18:46:00", "kind": "FILTER", "symbol": "trust", "msg": "liquidity $0 < $15,000", "token": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump"}
+{"seq": 258, "ts": 1796928499.4, "time": "18:48:19", "kind": "SETUP", "symbol": "Edge", "msg": "new pair (age 5m); volume surge x12.0 (m5 $31,001)", "token": "J9CLX4NHGJuxARojbQnBhVYjA1bHBrfusGfzPjn8pump", "price": 4.272e-06, "liq_usd": 0}
+{"seq": 259, "ts": 1796928499.4, "time": "18:48:19", "kind": "FILTER", "symbol": "Edge", "msg": "liquidity $0 < $15,000", "token": "J9CLX4NHGJuxARojbQnBhVYjA1bHBrfusGfzPjn8pump"}
