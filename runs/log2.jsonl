@@ -4,3 +4,9 @@
 {"seq": 4, "ts": 1796885904.4, "time": "06:58:24", "kind": "FILTER", "symbol": "2027", "msg": "liquidity $0 < $15,000", "token": "CPnYPg85uM9J6VuVAdTS6HNXnSReRNYE7LJvzLCYpump"}
 {"seq": 5, "ts": 1796885904.4, "time": "06:58:24", "kind": "SETUP", "symbol": "Downyahu", "msg": "new pair (age 10m); volume surge x3.8 (m5 $14,088)", "token": "x7X6VfZGrxUZ3D2AKbjuAoRDHL7595jF1baFZ5Dpump", "price": 3.058e-05, "liq_usd": 10781}
 {"seq": 6, "ts": 1796885904.4, "time": "06:58:24", "kind": "FILTER", "symbol": "Downyahu", "msg": "liquidity $10,781 < $15,000", "token": "x7X6VfZGrxUZ3D2AKbjuAoRDHL7595jF1baFZ5Dpump"}
+{"seq": 7, "ts": 1796886281.9, "time": "07:04:41", "kind": "SETUP", "symbol": "CBUCKS", "msg": "volume surge x8.1 (m5 $3,489)", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "price": 0.002983, "liq_usd": 198087}
+{"seq": 8, "ts": 1796886281.9, "time": "07:04:41", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
+{"seq": 9, "ts": 1796886281.9, "time": "07:04:41", "kind": "SETUP", "symbol": "TWO", "msg": "volume surge x3.2 (m5 $13,149)", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "price": 0.001139, "liq_usd": 81673}
+{"seq": 10, "ts": 1796886281.9, "time": "07:04:41", "kind": "FILTER", "symbol": "TWO", "msg": "LP lock 55.2% < 80.0%", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"}
+{"seq": 11, "ts": 1796886420.9, "time": "07:07:00", "kind": "SETUP", "symbol": "satoshipad", "msg": "new pair (age 5m); volume surge x12.0 (m5 $48,622)", "token": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump", "price": 3.015e-05, "liq_usd": 0}
+{"seq": 12, "ts": 1796886420.9, "time": "07:07:00", "kind": "FILTER", "symbol": "satoshipad", "msg": "liquidity $0 < $15,000", "token": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump"}
