@@ -36,3 +36,6 @@
 {"seq": 36, "ts": 1796891112.1, "time": "08:25:12", "kind": "FILTER", "symbol": "Pablo ", "msg": "liquidity $10,337 < $15,000", "token": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump"}
 {"seq": 37, "ts": 1796891765.6, "time": "08:36:05", "kind": "SETUP", "symbol": "SC", "msg": "new pair (age 51m)", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU", "price": 8.27e-05, "liq_usd": 19461}
 {"seq": 38, "ts": 1796891828.1, "time": "08:37:08", "kind": "PASS", "symbol": "satoshipad", "msg": "no breakout above 1h high within 30m", "token": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump"}
+{"seq": 39, "ts": 1796892099.2, "time": "08:41:39", "kind": "PASS", "symbol": "Jesus", "msg": "no breakout above 1h high within 30m", "token": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump"}
+{"seq": 40, "ts": 1796892518.6, "time": "08:48:38", "kind": "SETUP", "symbol": "DEBTDOG", "msg": "new pair (age 5m); volume surge x12.0 (m5 $25,460)", "token": "Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump", "price": 4.111e-05, "liq_usd": 12346}
+{"seq": 41, "ts": 1796892518.6, "time": "08:48:38", "kind": "FILTER", "symbol": "DEBTDOG", "msg": "liquidity $12,346 < $15,000", "token": "Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump"}
