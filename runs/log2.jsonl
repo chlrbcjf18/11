@@ -111,3 +111,4 @@
 {"seq": 111, "ts": 1796907097.0, "time": "12:51:36", "kind": "SETUP", "symbol": "TWO", "msg": "volume surge x4.1 (m5 $69,499)", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "price": 0.00174, "liq_usd": 103807}
 {"seq": 112, "ts": 1796907097.0, "time": "12:51:36", "kind": "FILTER", "symbol": "TWO", "msg": "LP lock 40.2% < 80.0%", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"}
 {"seq": 113, "ts": 1796907332.9, "time": "12:55:32", "kind": "SETUP", "symbol": "SC", "msg": "volume surge x3.6 (m5 $19,702)", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU", "price": 0.0004395, "liq_usd": 46279}
+{"seq": 114, "ts": 1796907560.2, "time": "12:59:20", "kind": "PASS", "symbol": "HYPNOTOAD", "msg": "no breakout above 1h high within 30m", "token": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH"}
