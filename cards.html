@@ -158,7 +158,10 @@ const CARDS = [
     weak: 'P', weakX: '×2', retreat: 2, rule: 'GX 룰' },
   { id: 'arceus', label: '메가 아르세우스 ex', badge: ['기본', ''], name: '메가 아르세우스', suffix: 'ex', hp: '10000', type: 'C',
     moves: [{ ability: true, name: '신성 전지전능' }, { cost: 'CC', name: '심판', dmg: '500' }, { cost: 'CCC', name: '제네시스 창조', dmg: '999' }],
-    weak: 'F', weakX: '×2', retreat: 5, rule: '메가진화 ex 룰' }
+    weak: 'F', weakX: '×2', retreat: 5, rule: '메가진화 ex 룰' },
+  { id: 'mewtwo', label: '뮤츠 ex', badge: ['기본', ''], name: '뮤츠', suffix: 'ex', hp: '150', type: 'P',
+    moves: [{ cost: 'PC', name: '사이코스피어', dmg: '50' }, { cost: 'PPCC', name: '사이코드라이브', dmg: '150' }],
+    weak: 'D', weakX: '×2', retreat: 2, rule: 'ex 룰' }
 ];
 
 const ed = (cls, text, ph) => `<div class="${cls}" contenteditable data-ph="${ph}">${text || ''}</div>`;
