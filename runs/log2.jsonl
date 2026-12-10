@@ -95,3 +95,4 @@
 {"seq": 95, "ts": 1796904506.0, "time": "12:08:25", "kind": "FILTER", "symbol": "TAILME", "msg": "liquidity $0 < $15,000", "token": "TAiV6JyZEFmeb3BNRjaApULtCKWDH8XiW8py3GwjN8Z"}
 {"seq": 96, "ts": 1796905083.4, "time": "12:18:03", "kind": "SETUP", "symbol": "CONFESS", "msg": "new pair (age 49m)", "token": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump", "price": 2.385e-05, "liq_usd": 9194}
 {"seq": 97, "ts": 1796905083.4, "time": "12:18:03", "kind": "FILTER", "symbol": "CONFESS", "msg": "liquidity $9,194 < $15,000", "token": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump"}
+{"seq": 98, "ts": 1796905758.2, "time": "12:29:18", "kind": "SETUP", "symbol": "HYPNOTOAD", "msg": "new pair (age 38m)", "token": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH", "price": 8.013e-05, "liq_usd": 23308}
