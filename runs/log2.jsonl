@@ -189,3 +189,13 @@
 {"seq": 189, "ts": 1796919634.1, "time": "16:20:34", "kind": "FILTER", "symbol": "BABYBTC", "msg": "liquidity $14,565 < $15,000", "token": "92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH"}
 {"seq": 190, "ts": 1796919920.6, "time": "16:25:20", "kind": "SETUP", "symbol": "ZINU", "msg": "new pair (age 15m)", "token": "465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz", "price": 3.57e-05, "liq_usd": 12606}
 {"seq": 191, "ts": 1796919920.6, "time": "16:25:20", "kind": "FILTER", "symbol": "ZINU", "msg": "liquidity $12,606 < $15,000", "token": "465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz"}
+{"seq": 192, "ts": 1796920253.5, "time": "16:30:53", "kind": "SETUP", "symbol": "Walking", "msg": "volume surge x7.6 (m5 $3,197)", "token": "GWWZhkokPmmJwt8xfYBYUHZMM3jcznp9ULVUooSUpump", "price": 8.668e-06, "liq_usd": 0}
+{"seq": 193, "ts": 1796920253.5, "time": "16:30:53", "kind": "FILTER", "symbol": "Walking", "msg": "liquidity $0 < $15,000", "token": "GWWZhkokPmmJwt8xfYBYUHZMM3jcznp9ULVUooSUpump"}
+{"seq": 194, "ts": 1796920530.0, "time": "16:35:30", "kind": "SETUP", "symbol": "TOEVID19", "msg": "volume surge x3.0 (m5 $3,731)", "token": "DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC", "price": 2.538e-05, "liq_usd": 9526}
+{"seq": 195, "ts": 1796920530.0, "time": "16:35:30", "kind": "FILTER", "symbol": "TOEVID19", "msg": "liquidity $9,526 < $15,000", "token": "DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC"}
+{"seq": 196, "ts": 1796920658.1, "time": "16:37:38", "kind": "PASS", "symbol": "Netunyehu", "msg": "no breakout above 1h high within 30m", "token": "6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump"}
+{"seq": 197, "ts": 1796920699.0, "time": "16:38:19", "kind": "SETUP", "symbol": "call", "msg": "volume surge x6.0 (m5 $8,337)", "token": "817pVbD3hx669Ty6R3vTLDrFpzX1Z8fbbU75zEpo9Wux", "price": 7.943e-06, "liq_usd": 0}
+{"seq": 198, "ts": 1796920699.0, "time": "16:38:19", "kind": "FILTER", "symbol": "call", "msg": "liquidity $0 < $15,000", "token": "817pVbD3hx669Ty6R3vTLDrFpzX1Z8fbbU75zEpo9Wux"}
+{"seq": 199, "ts": 1796920729.8, "time": "16:38:49", "kind": "SETUP", "symbol": "HOLD", "msg": "volume surge x4.1 (m5 $15,911)", "token": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "price": 0.0001325, "liq_usd": 71434}
+{"seq": 200, "ts": 1796920729.8, "time": "16:38:49", "kind": "FILTER", "symbol": "HOLD", "msg": "danger: Creator history of rugged tokens; rug score 68 > 30.0; LP lock 34.3% < 80.0%", "token": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump"}
+{"seq": 201, "ts": 1796920760.8, "time": "16:39:20", "kind": "SETUP", "symbol": "bob", "msg": "new pair (age 11m); volume surge x3.8 (m5 $47,258)", "token": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD", "price": 7.755e-05, "liq_usd": 18523}
