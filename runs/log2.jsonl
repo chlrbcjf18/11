@@ -244,3 +244,7 @@
 {"seq": 244, "ts": 1796926592.5, "time": "18:16:32", "kind": "FILTER", "symbol": "PQC", "msg": "top holder 11.8% > 10%", "token": "ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump"}
 {"seq": 245, "ts": 1796926756.6, "time": "18:19:16", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 11.34h of 7.0h done"}
 {"seq": 246, "ts": 1796926756.6, "time": "18:19:16", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 247, "ts": 1796926853.9, "time": "18:20:53", "kind": "SETUP", "symbol": "ALPHABET", "msg": "new pair (age 18m)", "token": "C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump", "price": 1.76e-05, "liq_usd": 7644}
+{"seq": 248, "ts": 1796926853.9, "time": "18:20:53", "kind": "FILTER", "symbol": "ALPHABET", "msg": "liquidity $7,644 < $15,000", "token": "C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump"}
+{"seq": 249, "ts": 1796927007.4, "time": "18:23:27", "kind": "SETUP", "symbol": "KOVA", "msg": "volume surge x4.7 (m5 $3,003)", "token": "3dHxNgJKKeQEUzqhirYx9tAzF7i2AVSTCGki3stGpump", "price": 8.02e-06, "liq_usd": 0}
+{"seq": 250, "ts": 1796927007.4, "time": "18:23:27", "kind": "FILTER", "symbol": "KOVA", "msg": "liquidity $0 < $15,000", "token": "3dHxNgJKKeQEUzqhirYx9tAzF7i2AVSTCGki3stGpump"}
