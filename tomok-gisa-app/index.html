@@ -1807,11 +1807,13 @@ function pastScore(){
 }
 
 /* ---------- listening ---------- */
-const TTS={ok:("speechSynthesis" in window)&&("SpeechSynthesisUtterance" in window),tok:0,playing:false,lock:null};
+const AT=window.AndroidTTS||null;
+const TTS={ok:!!AT||(("speechSynthesis" in window)&&("SpeechSynthesisUtterance" in window)),tok:0,playing:false,lock:null,n:0,cb:{}};
+window.__ttsDone=id=>{const f=TTS.cb[id];delete TTS.cb[id];if(f)f()};
 const sayFix=t=>String(t).replace(/\[\[IMG:[^\]]+\]\]/g," 그림은 화면을 확인하세요. ").replace(/\{\{\/?su[bp]\}\}/g,"").replace(/℃/g,"도").replace(/±/g," 플러스마이너스 ").replace(/kN\/m³|kN\/m3/g," 세제곱미터당 킬로뉴턴").replace(/MPa/g," 메가파스칼").replace(/kPa/g," 킬로파스칼").replace(/(\d)\s*(mm|㎜)/g,"$1 밀리미터").replace(/kN·m/g," 킬로뉴턴미터").replace(/kN/g," 킬로뉴턴").replace(/[₀-₉]/g,c=>"₀₁₂₃₄₅₆₇₈₉".indexOf(c)).replace(/\s+/g," ").trim();
 function chunks(t){const out=[];sayFix(t).split(/(?<=[.?!。])\s+|\n+/).forEach(x=>{while(x.length>140){let k=x.lastIndexOf(" ",140);if(k<40)k=140;out.push(x.slice(0,k));x=x.slice(k)}if(x.trim())out.push(x)});return out}
-function koVoice(){try{return speechSynthesis.getVoices().find(v=>/^ko/i.test(v.lang))||null}catch(e){return null}}
-function ttsStop(){TTS.tok++;TTS.playing=false;if(TTS.ok){try{speechSynthesis.cancel()}catch(e){}}if(TTS.lock){try{TTS.lock.release()}catch(e){}TTS.lock=null}}
+function koVoice(){if(AT)return null;try{return speechSynthesis.getVoices().find(v=>/^ko/i.test(v.lang))||null}catch(e){return null}}
+function ttsStop(){TTS.tok++;TTS.playing=false;TTS.cb={};if(AT){try{AT.stop()}catch(e){}}else if(TTS.ok){try{speechSynthesis.cancel()}catch(e){}}if(TTS.lock){try{TTS.lock.release()}catch(e){}TTS.lock=null}}
 function speak(parts,done){
   const tok=++TTS.tok,q=[];parts.forEach(p=>{if(typeof p==="number")q.push(p);else chunks(p).forEach(c=>q.push(c))});
   const rate=+((st.ls&&st.ls.rate)||1),v=koVoice();
@@ -1820,6 +1822,7 @@ function speak(parts,done){
     if(!q.length){done&&done();return}
     const x=q.shift();
     if(typeof x==="number"){setTimeout(step,x/rate);return}
+    if(AT){const id=++TTS.n;TTS.cb[id]=()=>{if(tok===TTS.tok)step()};try{AT.speak(x,rate,id)}catch(e){delete TTS.cb[id];step()}return}
     const u=new SpeechSynthesisUtterance(x);u.lang="ko-KR";u.rate=rate;if(v)u.voice=v;
     let fired=false;const nx=()=>{if(fired)return;fired=true;step()};
     u.onend=nx;u.onerror=()=>{if(tok===TTS.tok)nx()};
