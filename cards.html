@@ -161,7 +161,10 @@ const CARDS = [
     weak: 'F', weakX: '×2', retreat: 5, rule: '메가진화 ex 룰' },
   { id: 'mewtwo', label: '뮤츠 ex', badge: ['기본', ''], name: '뮤츠', suffix: 'ex', hp: '150', type: 'P',
     moves: [{ cost: 'PC', name: '사이코스피어', dmg: '50' }, { cost: 'PPCC', name: '사이코드라이브', dmg: '150' }],
-    weak: 'D', weakX: '×2', retreat: 2, rule: 'ex 룰' }
+    weak: 'D', weakX: '×2', retreat: 2, rule: 'ex 룰' },
+  { id: 'charizard', label: '리자몽 ex', badge: ['2진화', ''], name: '리자몽', suffix: 'ex', hp: '330', type: 'R',
+    moves: [{ cost: 'R', name: '브레이브윙', dmg: '60+' }, { cost: 'RRRR', name: '익스플로전볼텍스', dmg: '330' }],
+    weak: 'W', weakX: '×2', retreat: 2, rule: 'ex 룰' }
 ];
 
 const ed = (cls, text, ph) => `<div class="${cls}" contenteditable data-ph="${ph}">${text || ''}</div>`;
