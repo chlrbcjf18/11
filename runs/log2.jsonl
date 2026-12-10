@@ -39,3 +39,5 @@
 {"seq": 39, "ts": 1796892099.2, "time": "08:41:39", "kind": "PASS", "symbol": "Jesus", "msg": "no breakout above 1h high within 30m", "token": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump"}
 {"seq": 40, "ts": 1796892518.6, "time": "08:48:38", "kind": "SETUP", "symbol": "DEBTDOG", "msg": "new pair (age 5m); volume surge x12.0 (m5 $25,460)", "token": "Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump", "price": 4.111e-05, "liq_usd": 12346}
 {"seq": 41, "ts": 1796892518.6, "time": "08:48:38", "kind": "FILTER", "symbol": "DEBTDOG", "msg": "liquidity $12,346 < $15,000", "token": "Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump"}
+{"seq": 42, "ts": 1796892789.6, "time": "08:53:09", "kind": "SETUP", "symbol": "מלחמה", "msg": "new pair (age 11m); volume surge x3.2 (m5 $23,410)", "token": "Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump", "price": 4.832e-05, "liq_usd": 14216}
+{"seq": 43, "ts": 1796892789.6, "time": "08:53:09", "kind": "FILTER", "symbol": "מלחמה", "msg": "liquidity $14,216 < $15,000", "token": "Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump"}
