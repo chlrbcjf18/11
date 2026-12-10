@@ -144,3 +144,5 @@
 {"seq": 144, "ts": 1796912736.5, "time": "14:25:36", "kind": "FILTER", "symbol": "QBTC", "msg": "liquidity $0 < $15,000", "token": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH"}
 {"seq": 145, "ts": 1796913514.6, "time": "14:38:34", "kind": "SETUP", "symbol": "THREE", "msg": "volume surge x4.2 (m5 $3,045)", "token": "5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump", "price": 2.325e-05, "liq_usd": 9219}
 {"seq": 146, "ts": 1796913514.6, "time": "14:38:34", "kind": "FILTER", "symbol": "THREE", "msg": "liquidity $9,219 < $15,000", "token": "5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump"}
+{"seq": 147, "ts": 1796913627.0, "time": "14:40:26", "kind": "SETUP", "symbol": "NASDANQ", "msg": "new pair (age 5m); volume surge x12.0 (m5 $39,695)", "token": "BUCaX9KgNfj3YJCMKARBpLjQyhWjUMWxhoBAUSVnpump", "price": 1.319e-05, "liq_usd": 0}
+{"seq": 148, "ts": 1796913627.0, "time": "14:40:26", "kind": "FILTER", "symbol": "NASDANQ", "msg": "liquidity $0 < $15,000", "token": "BUCaX9KgNfj3YJCMKARBpLjQyhWjUMWxhoBAUSVnpump"}
