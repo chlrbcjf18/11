@@ -28,3 +28,9 @@
 {"seq": 28, "ts": 1796890397.9, "time": "08:13:17", "kind": "FILTER", "symbol": "Satoshi", "msg": "liquidity $0 < $15,000", "token": "GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump"}
 {"seq": 29, "ts": 1796890581.5, "time": "08:16:21", "kind": "SETUP", "symbol": "dcock", "msg": "new pair (age 9m); volume surge x3.4 (m5 $4,537)", "token": "2k8X6aFHMrNHwVw9SotsRziHyvHfVptL44k1YuRnpump", "price": 6.107e-06, "liq_usd": 0}
 {"seq": 30, "ts": 1796890581.5, "time": "08:16:21", "kind": "FILTER", "symbol": "dcock", "msg": "liquidity $0 < $15,000", "token": "2k8X6aFHMrNHwVw9SotsRziHyvHfVptL44k1YuRnpump"}
+{"seq": 31, "ts": 1796890867.3, "time": "08:21:07", "kind": "SETUP", "symbol": "wifmas", "msg": "new pair (age 11m)", "token": "DKycvw2aNUKvDxkFMKrDtzKG77RSfYdQZXjNNsv6pump", "price": 1.197e-05, "liq_usd": 0}
+{"seq": 32, "ts": 1796890867.3, "time": "08:21:07", "kind": "FILTER", "symbol": "wifmas", "msg": "liquidity $0 < $15,000", "token": "DKycvw2aNUKvDxkFMKrDtzKG77RSfYdQZXjNNsv6pump"}
+{"seq": 33, "ts": 1796891050.9, "time": "08:24:10", "kind": "SETUP", "symbol": "Pablo", "msg": "new pair (age 15m); volume surge x5.7 (m5 $30,280)", "token": "8sDk2ub3RptuQvbX9emxPv78fsnSSFiSnS3vetYkpump", "price": 1.64e-05, "liq_usd": 0}
+{"seq": 34, "ts": 1796891050.9, "time": "08:24:10", "kind": "FILTER", "symbol": "Pablo", "msg": "liquidity $0 < $15,000", "token": "8sDk2ub3RptuQvbX9emxPv78fsnSSFiSnS3vetYkpump"}
+{"seq": 35, "ts": 1796891112.1, "time": "08:25:12", "kind": "SETUP", "symbol": "Pablo ", "msg": "new pair (age 6m); volume surge x9.9 (m5 $26,337)", "token": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump", "price": 2.902e-05, "liq_usd": 10337}
+{"seq": 36, "ts": 1796891112.1, "time": "08:25:12", "kind": "FILTER", "symbol": "Pablo ", "msg": "liquidity $10,337 < $15,000", "token": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump"}
