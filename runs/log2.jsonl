@@ -299,3 +299,9 @@
 {"seq": 299, "ts": 1796932719.5, "time": "19:58:39", "kind": "FILTER", "symbol": "NOVA", "msg": "liquidity $0 < $15,000", "token": "CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump"}
 {"seq": 300, "ts": 1796932765.4, "time": "19:59:25", "kind": "SETUP", "symbol": "BISONS", "msg": "volume surge x10.6 (m5 $5,750)", "token": "B3AbaDPcpSJV5fY8ZkbDoBBChEwgP794w6t57MRYpump", "price": 1.989e-05, "liq_usd": 8212}
 {"seq": 301, "ts": 1796932765.4, "time": "19:59:25", "kind": "FILTER", "symbol": "BISONS", "msg": "liquidity $8,212 < $15,000", "token": "B3AbaDPcpSJV5fY8ZkbDoBBChEwgP794w6t57MRYpump"}
+{"seq": 302, "ts": 1796932934.2, "time": "20:02:14", "kind": "SETUP", "symbol": "HK47", "msg": "volume surge x4.8 (m5 $4,408)", "token": "CEvCpeNLN8zFrHReyxtTJN4T33ZFTo7Q95xPmQuVpump", "price": 8.626e-06, "liq_usd": 0}
+{"seq": 303, "ts": 1796932934.2, "time": "20:02:14", "kind": "FILTER", "symbol": "HK47", "msg": "liquidity $0 < $15,000", "token": "CEvCpeNLN8zFrHReyxtTJN4T33ZFTo7Q95xPmQuVpump"}
+{"seq": 304, "ts": 1796933010.9, "time": "20:03:30", "kind": "SETUP", "symbol": "Caesar", "msg": "new pair (age 50m)", "token": "DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump", "price": 0.000124, "liq_usd": 22661}
+{"seq": 305, "ts": 1796933010.9, "time": "20:03:30", "kind": "FILTER", "symbol": "Caesar", "msg": "rug score 31 > 30.0", "token": "DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump"}
+{"seq": 306, "ts": 1796933190.2, "time": "20:06:30", "kind": "SETUP", "symbol": "2027", "msg": "volume surge x6.6 (m5 $3,276)", "token": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "price": 0.000209, "liq_usd": 30654}
+{"seq": 307, "ts": 1796933190.2, "time": "20:06:30", "kind": "FILTER", "symbol": "2027", "msg": "danger: Creator history of rugged tokens; rug score 49 > 30.0", "token": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1"}
