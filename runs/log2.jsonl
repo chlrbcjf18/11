@@ -108,3 +108,6 @@
 {"seq": 108, "ts": 1796906322.6, "time": "12:38:42", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
 {"seq": 109, "ts": 1796906717.9, "time": "12:45:17", "kind": "SETUP", "symbol": "TWODRAWERS", "msg": "new pair (age 26m)", "token": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ", "price": 3.413e-05, "liq_usd": 11985}
 {"seq": 110, "ts": 1796906717.9, "time": "12:45:17", "kind": "FILTER", "symbol": "TWODRAWERS", "msg": "liquidity $11,985 < $15,000", "token": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ"}
+{"seq": 111, "ts": 1796907097.0, "time": "12:51:36", "kind": "SETUP", "symbol": "TWO", "msg": "volume surge x4.1 (m5 $69,499)", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "price": 0.00174, "liq_usd": 103807}
+{"seq": 112, "ts": 1796907097.0, "time": "12:51:36", "kind": "FILTER", "symbol": "TWO", "msg": "LP lock 40.2% < 80.0%", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"}
+{"seq": 113, "ts": 1796907332.9, "time": "12:55:32", "kind": "SETUP", "symbol": "SC", "msg": "volume surge x3.6 (m5 $19,702)", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU", "price": 0.0004395, "liq_usd": 46279}
