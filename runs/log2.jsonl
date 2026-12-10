@@ -46,3 +46,8 @@
 {"seq": 46, "ts": 1796894301.9, "time": "09:18:21", "kind": "FILTER", "symbol": "Soul", "msg": "liquidity $0 < $15,000", "token": "ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump"}
 {"seq": 47, "ts": 1796894567.4, "time": "09:22:47", "kind": "SETUP", "symbol": "ARC", "msg": "new pair (age 5m); volume surge x12.0 (m5 $5,700)", "token": "E3QfZpWdSanwdmR5ACJ8nmEJ2UJAEfjaxypc5wdXpump", "price": 6.374e-06, "liq_usd": 0}
 {"seq": 48, "ts": 1796894567.4, "time": "09:22:47", "kind": "FILTER", "symbol": "ARC", "msg": "liquidity $0 < $15,000", "token": "E3QfZpWdSanwdmR5ACJ8nmEJ2UJAEfjaxypc5wdXpump"}
+{"seq": 49, "ts": 1796895077.6, "time": "09:31:17", "kind": "SETUP", "symbol": "WISDOM", "msg": "new pair (age 6m); volume surge x5.2 (m5 $4,845)", "token": "A5AE39wYsJC8pNDTbb8ceYpphoEMK83SZ6KTDubuwsdm", "price": 5.272e-06, "liq_usd": 0}
+{"seq": 50, "ts": 1796895077.6, "time": "09:31:17", "kind": "FILTER", "symbol": "WISDOM", "msg": "liquidity $0 < $15,000", "token": "A5AE39wYsJC8pNDTbb8ceYpphoEMK83SZ6KTDubuwsdm"}
+{"seq": 51, "ts": 1796895322.5, "time": "09:35:22", "kind": "SETUP", "symbol": "NEURABOOK", "msg": "new pair (age 20m)", "token": "8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump", "price": 6.298e-05, "liq_usd": 16471}
+{"seq": 52, "ts": 1796895446.4, "time": "09:37:26", "kind": "SETUP", "symbol": "TWO", "msg": "volume surge x3.1 (m5 $12,936)", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "price": 0.001257, "liq_usd": 85494}
+{"seq": 53, "ts": 1796895446.4, "time": "09:37:26", "kind": "FILTER", "symbol": "TWO", "msg": "LP lock 49.1% < 80.0%", "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"}
