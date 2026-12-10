@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>그림 한 장 토목기사 — 핵심 23장</title>
+<title>그림 한 장 토목기사 — 핵심 32장</title>
 <style>
   :root{
     --ink:#1c2733; --sub:#55626f; --line:#d5dbe2; --bg:#f3f5f8; --card:#fff;
@@ -99,7 +99,7 @@
 </svg>
 
 <header class="top">
-  <h1>그림 한 장 토목기사 — 핵심 23장</h1>
+  <h1>그림 한 장 토목기사 — 핵심 32장</h1>
   <p>한 장에 한 주제 · 그림 먼저, 공식은 노란 상자 · 암기법과 확인 문제 포함</p>
 </header>
 
@@ -107,7 +107,7 @@
   <a href="#c01">01 시험 안내</a><a href="#c02">02 보의 공식</a><a href="#c03">03 기둥 좌굴</a>
   <a href="#c04">04 트래버스</a><a href="#c05">05 정수압·부력</a><a href="#c06">06 개수로</a>
   <a href="#c07">07 강도설계법</a><a href="#c08">08 유효응력</a><a href="#c09">09 분사현상</a>
-  <a href="#c10">10 침전지</a><a href="#c11">11 토량환산</a><a href="#c13">12 단면 성질</a><a href="#c14">13 모멘트 분배</a><a href="#c15">14 관수로</a><a href="#c16">15 단곡선</a><a href="#c17">16 압밀</a><a href="#c18">17 지지력</a><a href="#c19">18 사면안정</a><a href="#c20">19 토압</a><a href="#c21">20 PSC</a><a href="#c22">21 강구조 이음</a><a href="#c23">22 합리식</a><a href="#c24">23 CPM</a><a href="#c12">24 요약표</a>
+  <a href="#c10">10 침전지</a><a href="#c11">11 토량환산</a><a href="#c13">12 단면 성질</a><a href="#c14">13 모멘트 분배</a><a href="#c15">14 관수로</a><a href="#c16">15 단곡선</a><a href="#c17">16 압밀</a><a href="#c18">17 지지력</a><a href="#c19">18 사면안정</a><a href="#c20">19 토압</a><a href="#c21">20 PSC</a><a href="#c22">21 강구조 이음</a><a href="#c23">22 합리식</a><a href="#c24">23 CPM</a><a href="#c25">24 전단력도·휨모멘트</a><a href="#c26">25 트러스 해석</a><a href="#c27">26 수준측량과 오차</a><a href="#c28">27 수문</a><a href="#c29">28 전단 설계</a><a href="#c30">29 사용성</a><a href="#c31">30 말뚝기초</a><a href="#c32">31 다짐과 투수</a><a href="#c33">32 하수처리</a><a href="#c12">33 요약표</a>
 </nav>
 
 <main>
@@ -1091,9 +1091,415 @@
   </div>
 </section>
 
+<section class="card" id="c25" data-s="0">
+  <h2><span class="no">24</span>전단력도·휨모멘트도 (SFD·BMD)<span class="tag">응용역학</span></h2>
+  <div class="body">
+    <p class="one-line">하중을 한 번 적분하면 전단력, 한 번 더 적분하면 휨모멘트 — 전단력이 0 인 곳에서 모멘트가 최대.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 440 250" role="img" aria-label="등분포하중을 받는 단순보의 전단력도와 휨모멘트도">
+        <g stroke="#c8402f" stroke-width="1.5"><line x1="60" y1="10" x2="380" y2="10"/>
+          <line x1="60" y1="10" x2="60" y2="27" marker-end="url(#ar)"/><line x1="124" y1="10" x2="124" y2="27" marker-end="url(#ar)"/>
+          <line x1="188" y1="10" x2="188" y2="27" marker-end="url(#ar)"/><line x1="252" y1="10" x2="252" y2="27" marker-end="url(#ar)"/>
+          <line x1="316" y1="10" x2="316" y2="27" marker-end="url(#ar)"/><line x1="380" y1="10" x2="380" y2="27" marker-end="url(#ar)"/></g>
+        <text x="390" y="16" class="tr">w</text>
+        <rect x="60" y="30" width="320" height="7" fill="#cfd4da" stroke="#1c2733"/>
+        <path d="M60 37l-8 13h16z" fill="#fff" stroke="#1c2733"/><circle cx="380" cy="43" r="5" fill="#fff" stroke="#1c2733"/>
+        <line x1="46" y1="50" x2="74" y2="50" stroke="#1c2733"/><line x1="366" y1="49" x2="394" y2="49" stroke="#1c2733"/>
+        <line x1="220" y1="54" x2="220" y2="222" stroke="#55626f" stroke-dasharray="4 3"/>
+        <!-- SFD -->
+        <line x1="50" y1="115" x2="392" y2="115" stroke="#1c2733"/>
+        <path d="M60 115V85L220 115z" fill="rgba(47,111,181,.3)" stroke="#2f6fb5" stroke-width="2"/>
+        <path d="M220 115L380 145V115z" fill="rgba(200,64,47,.25)" stroke="#c8402f" stroke-width="2"/>
+        <text x="8" y="119" class="tb">SFD</text>
+        <text x="84" y="108" class="tb" style="fill:#2f6fb5">+</text><text x="350" y="132" class="tr">−</text>
+        <text x="62" y="78" class="ts">+wL/2</text><text x="346" y="160" class="ts">−wL/2</text>
+        <text x="228" y="100" class="tr">V = 0 → M 최대</text>
+        <text x="110" y="140" class="ts">1차 직선</text>
+        <!-- BMD -->
+        <line x1="50" y1="175" x2="392" y2="175" stroke="#1c2733"/>
+        <path d="M60 175Q220 265 380 175z" fill="rgba(46,125,79,.25)" stroke="#2e7d4f" stroke-width="2"/>
+        <text x="8" y="179" class="tb">BMD</text>
+        <text x="220" y="240" text-anchor="middle" class="tb" style="fill:#2e7d4f">M<tspan baseline-shift="sub" font-size="9">max</tspan> = wL²/8</text>
+        <text x="330" y="232" class="ts">2차 포물선</text>
+      </svg>
+      <figcaption>등분포하중 단순보: 하중(0차) → SFD(1차) → BMD(2차)</figcaption>
+    </figure>
+    <div class="pts">
+      <span class="f">dV/dx = <span class="y">−w</span> ,  dM/dx = <span class="y">V</span></span>
+      <span class="f">두 점 사이 M 의 변화 = SFD 의 넓이</span>
+      <table>
+        <tr><th>하중</th><th>SFD</th><th>BMD</th></tr>
+        <tr><td>없음</td><td>수평선(0차)</td><td>경사 직선(1차)</td></tr>
+        <tr><td>등분포</td><td>경사 직선(<span class="y">1차</span>)</td><td>포물선(<span class="y">2차</span>)</td></tr>
+        <tr><td>삼각형 분포</td><td>2차 곡선</td><td>3차 곡선</td></tr>
+        <tr><td>집중하중</td><td>그 크기만큼 <b>계단</b></td><td><b>꺾임</b></td></tr>
+        <tr><td>모멘트하중</td><td>변화 없음</td><td>그 크기만큼 <b>계단</b></td></tr>
+      </table>
+      <div class="memo">차수는 "<b>하중 → 전단 → 모멘트</b>" 로 갈 때마다 <b>1씩 올라간다</b>. 최대 모멘트는 SFD 가 0 을 지나는 곳에서 찾는다.</div>
+    </div>
+    <details><summary>지간 6 m 단순보의 왼쪽 절반(3 m)에만 w = 20 kN/m 가 작용할 때 최대 휨모멘트의 위치와 크기는?</summary>
+      <p>R<sub>A</sub> = 60×4.5/6 = 45 kN. V = 45 − 20x = 0 → x = <span class="ans">2.25 m</span>. M<sub>max</sub> = 45×2.25 − 20×2.25²/2 = <span class="ans">50.6 kN·m</span>.</p></details>
+  </div>
+</section>
+<section class="card" id="c26" data-s="0">
+  <h2><span class="no">25</span>트러스 해석 — 절점법·단면법·영부재<span class="tag">응용역학</span></h2>
+  <div class="body">
+    <p class="one-line">부재 하나만 궁금하면 트러스를 잘라서(단면법) 모멘트를 취한다. 힘이 0 인 부재는 먼저 지운다.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 440 240" role="img" aria-label="트러스의 절단선과 영부재">
+        <g stroke="#1f3a5f" stroke-width="4" stroke-linecap="round">
+          <line x1="60" y1="170" x2="360" y2="170"/><line x1="160" y1="70" x2="260" y2="70"/>
+          <line x1="60" y1="170" x2="160" y2="70"/><line x1="160" y1="70" x2="260" y2="170"/>
+          <line x1="260" y1="70" x2="360" y2="170"/><line x1="260" y1="70" x2="260" y2="170"/></g>
+        <line x1="160" y1="70" x2="160" y2="170" stroke="#9aa6ad" stroke-width="4" stroke-dasharray="7 5"/>
+        <text x="140" y="126" class="tb" style="fill:#55626f">0</text>
+        <g fill="#fff" stroke="#1c2733" stroke-width="2"><circle cx="60" cy="170" r="6"/><circle cx="160" cy="170" r="6"/><circle cx="260" cy="170" r="6"/><circle cx="360" cy="170" r="6"/><circle cx="160" cy="70" r="6"/><circle cx="260" cy="70" r="6"/></g>
+        <path d="M60 176l-10 16h20z" fill="#fff" stroke="#1c2733"/><line x1="44" y1="193" x2="76" y2="193" stroke="#1c2733"/>
+        <circle cx="360" cy="183" r="6" fill="#fff" stroke="#1c2733"/><line x1="344" y1="190" x2="376" y2="190" stroke="#1c2733"/>
+        <line x1="210" y1="36" x2="210" y2="206" stroke="#c8402f" stroke-width="2.5" stroke-dasharray="8 5"/>
+        <text x="216" y="44" class="tr">절단선</text>
+        <line x1="260" y1="180" x2="260" y2="218" stroke="#c8402f" stroke-width="3" marker-end="url(#ar)"/><text x="268" y="214" class="tr">P</text>
+        <text x="150" y="58" text-anchor="end" class="ts">상현재: 압축</text>
+        <text x="110" y="188" text-anchor="middle" class="ts">하현재: 인장</text>
+        <text x="20" y="214" class="ts">R<tspan baseline-shift="sub" font-size="8">A</tspan></text><text x="384" y="212" class="ts">R<tspan baseline-shift="sub" font-size="8">B</tspan></text>
+        <text x="310" y="58" class="ts">j = 6, m = 9, r = 3</text>
+      </svg>
+      <figcaption>회색 점선 = 영부재(하중 없는 절점에서 일직선 2부재에 붙은 나머지 1부재)</figcaption>
+    </figure>
+    <div class="pts">
+      <span class="f">정정 판별: m + r = <span class="y">2j</span></span>
+      <ul>
+        <li>m + r &gt; 2j 부정정, &lt; 2j 불안정 (m 부재 수, r 반력 수, j 절점 수).</li>
+        <li><b>절점법</b>: 절점마다 ΣH = 0, ΣV = 0 — 미지 부재가 <span class="y">2개 이하</span>인 절점부터.</li>
+        <li><b>단면법</b>: 미지 부재 <span class="y">3개 이하</span>로 절단 → 두 부재의 교점에서 ΣM = 0 으로 나머지 하나를 구한다.</li>
+      </ul>
+      <table>
+        <tr><th>영부재 판별 (절점에 하중·반력이 없을 때)</th></tr>
+        <tr><td class="l">① 일직선이 아닌 <b>2부재</b>만 모인 절점 → 두 부재 모두 0</td></tr>
+        <tr><td class="l">② <b>3부재</b> 중 2부재가 일직선 → 나머지 1부재가 0</td></tr>
+      </table>
+      <div class="memo">단순보형 트러스는 보와 같다 — <b>위(상현재)는 압축, 아래(하현재)는 인장</b>. 부재력은 인장 +, 압축 −.</div>
+    </div>
+    <details><summary>위 트러스에서 격간 길이 4 m, 높이 4 m, P = 60 kN 일 때 절단된 상현재의 부재력은?</summary>
+      <p>R<sub>A</sub> = 60×4/12 = 20 kN. 절단 왼쪽에서 하중점(하현 절점, A 에서 8 m)에 대해 ΣM = 0: 20×8 + F×4 = 0 → F = <span class="ans">−40 kN (압축)</span>. (하현재 +20 kN, 사재 +28.3 kN)</p></details>
+  </div>
+</section>
+<section class="card" id="c27" data-s="1">
+  <h2><span class="no">26</span>수준측량과 오차<span class="tag">측량학</span></h2>
+  <div class="body">
+    <p class="one-line">아는 점의 높이에 후시를 더해 기계 높이를 만들고, 거기서 전시를 빼면 모르는 점의 높이.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 440 250" role="img" aria-label="직접수준측량의 후시와 전시">
+        <path d="M20 182L90 180Q160 186 220 190Q290 196 350 200L420 202V222H20z" fill="url(#dots)" stroke="none"/>
+        <path d="M20 182L90 180Q160 186 220 190Q290 196 350 200L420 202" fill="none" stroke="#1c2733" stroke-width="2"/>
+        <line x1="20" y1="238" x2="420" y2="238" stroke="#1c2733" stroke-dasharray="8 4"/><text x="186" y="234" class="ts">기준면(표고 0)</text>
+        <rect x="86" y="60" width="8" height="120" fill="#fff8d6" stroke="#1c2733"/>
+        <rect x="346" y="60" width="8" height="140" fill="#fff8d6" stroke="#1c2733"/>
+        <path d="M220 104L206 190M220 104L234 190M220 104V186" stroke="#1c2733" stroke-width="2" fill="none"/>
+        <rect x="204" y="88" width="32" height="14" rx="3" fill="#1f3a5f"/>
+        <line x1="94" y1="95" x2="346" y2="95" stroke="#c8402f" stroke-width="2" stroke-dasharray="7 4"/>
+        <text x="250" y="88" class="tr">시준선(수평)</text>
+        <line x1="72" y1="97" x2="72" y2="178" stroke="#2f6fb5" stroke-width="2" marker-start="url(#ab)" marker-end="url(#ab)"/>
+        <text x="16" y="134" class="tb" style="fill:#2f6fb5">후시</text><text x="16" y="150" class="tb" style="fill:#2f6fb5">BS</text>
+        <line x1="368" y1="97" x2="368" y2="198" stroke="#2e7d4f" stroke-width="2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+        <text x="376" y="140" class="tb" style="fill:#2e7d4f">전시</text><text x="376" y="156" class="tb" style="fill:#2e7d4f">FS</text>
+        <line x1="48" y1="182" x2="48" y2="236" stroke="#1c2733" marker-start="url(#ak)" marker-end="url(#ak)"/><text x="8" y="206" class="ts">GH<tspan baseline-shift="sub" font-size="8">A</tspan></text>
+        <line x1="388" y1="204" x2="388" y2="236" stroke="#1c2733" marker-start="url(#ak)" marker-end="url(#ak)"/><text x="394" y="226" class="ts">GH<tspan baseline-shift="sub" font-size="8">B</tspan></text>
+        <text x="90" y="52" text-anchor="middle" class="tb">A (기지점)</text><text x="350" y="52" text-anchor="middle" class="tb">B (미지점)</text>
+        <line x1="98" y1="30" x2="214" y2="30" stroke="#1c2733" marker-start="url(#ak)" marker-end="url(#ak)"/>
+        <line x1="226" y1="30" x2="342" y2="30" stroke="#1c2733" marker-start="url(#ak)" marker-end="url(#ak)"/>
+        <text x="156" y="24" text-anchor="middle" class="ts">같은 거리</text><text x="284" y="24" text-anchor="middle" class="ts">같은 거리</text>
+      </svg>
+      <figcaption>기계를 두 표척의 한가운데에 세운다</figcaption>
+    </figure>
+    <div class="pts">
+      <span class="f">기계고 IH = GH<sub>A</sub> <span class="y">+</span> BS</span>
+      <span class="f">지반고 GH<sub>B</sub> = IH <span class="y">−</span> FS</span>
+      <span class="f">고저차 ΔH = ΣBS − ΣFS</span>
+      <table>
+        <tr><th>전시·후시 거리를 같게 하면 없어지는 오차</th></tr>
+        <tr><td class="l">① 시준축 오차(시준선이 기포관축과 평행하지 않음) — 가장 큰 이유</td></tr>
+        <tr><td class="l">② 지구 곡률 오차(구차)  ③ 대기 굴절 오차(기차)</td></tr>
+      </table>
+      <ul style="margin-top:8px">
+        <li>우연오차는 <span class="y">√거리</span>(또는 √측정횟수)에 비례: E = ±C√L.</li>
+        <li>직접수준측량의 경중률은 <b>노선 거리에 반비례</b>, 폐합오차는 <b>거리에 비례</b> 배분.</li>
+        <li>표척 눈금 0점 오차는 기계를 <b>짝수 회</b> 세워 소거.</li>
+      </ul>
+      <div class="memo">"<b>후시는 더하고 전시는 뺀다</b>". 짧은 노선일수록 믿을 만하다 → 경중률은 거리의 <b>역수</b>.</div>
+    </div>
+    <details><summary>GH<sub>A</sub> = 50.000 m, BS = 1.500 m, FS = 2.300 m 일 때 B 의 지반고는? 또 같은 점을 2 km 노선으로 30.02 m, 4 km 노선으로 30.08 m 를 얻었다면 최확값은?</summary>
+      <p>IH = 51.500 m → GH<sub>B</sub> = 51.500 − 2.300 = <span class="ans">49.200 m</span>. 경중률 1/2 : 1/4 = 2 : 1 → (2×30.02 + 1×30.08)/3 = <span class="ans">30.04 m</span>.</p></details>
+  </div>
+</section>
+<section class="card" id="c28" data-s="2">
+  <h2><span class="no">27</span>수문 — 평균강우량과 단위유량도<span class="tag">수리학 및 수문학</span></h2>
+  <div class="body">
+    <p class="one-line">점으로 잰 비를 면적으로 바꾸고(평균강우량), 비 1 cm 가 만드는 유출 곡선(단위도)을 배수로 겹쳐 쓴다.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 440 240" role="img" aria-label="티센 다각형과 단위유량도">
+        <path d="M30 120Q25 50 110 40Q200 35 205 120Q205 200 120 205Q40 205 30 120z" fill="#dcebd3" stroke="#2e7d4f" stroke-width="2"/>
+        <g stroke="#c8402f" stroke-width="2" stroke-dasharray="6 4"><line x1="120" y1="118" x2="118" y2="40"/><line x1="120" y1="118" x2="46" y2="176"/><line x1="120" y1="118" x2="198" y2="166"/></g>
+        <g fill="#1f3a5f"><circle cx="72" cy="96" r="5"/><circle cx="164" cy="92" r="5"/><circle cx="118" cy="168" r="5"/></g>
+        <text x="52" y="82" class="tb">A₁·P₁</text><text x="142" y="78" class="tb">A₂·P₂</text><text x="98" y="190" class="tb">A₃·P₃</text>
+        <text x="118" y="226" text-anchor="middle" class="ts">Thiessen: 우량계가 지배하는 면적으로 가중</text>
+        <!-- UH -->
+        <line x1="252" y1="200" x2="432" y2="200" stroke="#1c2733" stroke-width="1.5" marker-end="url(#ak)"/>
+        <line x1="252" y1="200" x2="252" y2="34" stroke="#1c2733" stroke-width="1.5" marker-end="url(#ak)"/>
+        <rect x="262" y="40" width="28" height="30" fill="#2f6fb5"/>
+        <text x="296" y="52" class="tb" style="fill:#2f6fb5">유효우량 1 cm</text><text x="296" y="67" class="ts">(지속시간 일정)</text>
+        <path d="M262 200C292 200 300 96 330 96C360 96 380 190 420 200z" fill="rgba(47,111,181,.3)" stroke="#2f6fb5" stroke-width="2.5"/>
+        <text x="336" y="170" text-anchor="middle" class="tb">직접유출</text>
+        <line x1="262" y1="214" x2="420" y2="214" stroke="#1c2733" marker-start="url(#ak)" marker-end="url(#ak)"/>
+        <text x="341" y="230" text-anchor="middle" class="ts">기저시간(일정)</text>
+        <text x="238" y="44" class="tb">Q</text>
+      </svg>
+      <figcaption>왼쪽: 평균강우량(Thiessen) · 오른쪽: 단위유량도</figcaption>
+    </figure>
+    <div class="pts">
+      <table>
+        <tr><th>평균강우량 산정</th><th>식</th><th>특징</th></tr>
+        <tr><td>산술평균법</td><td>ΣP / n</td><td class="l">우량계가 고르고 평탄한 유역</td></tr>
+        <tr><td>Thiessen 법</td><td>Σ(A·P) / ΣA</td><td class="l">우량계 분포 불균등 — 지형 영향은 무시</td></tr>
+        <tr><td>등우선법</td><td>Σ(A·P̄) / ΣA</td><td class="l">산악 효과 반영 — 가장 정확</td></tr>
+      </table>
+      <span class="f">단위도: 유효우량 <span class="y">1 cm</span> 에 의한 직접유출 수문곡선</span>
+      <ul>
+        <li>가정 3가지 — ① <b>일정 기저시간</b> ② <b>비례</b>(유효우량 2배 → 종거 2배) ③ <b>중첩</b>(시간 차를 두고 더함).</li>
+        <li>단위도의 종거는 <b>직접유출</b>만(기저유출 제외), 강우는 <b>유효우량</b>만(손실 제외).</li>
+        <li>총유출 = 직접유출 + 기저유출.</li>
+      </ul>
+      <div class="memo">단위도 가정은 "<b>일·비·중</b>" — 일정 기저시간, 비례, 중첩.</div>
+    </div>
+    <details><summary>지배면적 20, 30, 50 km² 인 세 관측소의 강우량이 40, 50, 60 mm 일 때 Thiessen 평균강우량은?</summary>
+      <p>(20×40 + 30×50 + 50×60)/100 = 5,300/100 = <span class="ans">53 mm</span> (산술평균이면 50 mm).</p></details>
+  </div>
+</section>
+<section class="card" id="c29" data-s="3">
+  <h2><span class="no">28</span>전단 설계 — 콘크리트와 스터럽<span class="tag">철근콘크리트</span></h2>
+  <div class="body">
+    <p class="one-line">비스듬히 갈라지려는 균열을 콘크리트(V<sub>c</sub>)와 세로로 꿰맨 스터럽(V<sub>s</sub>)이 나눠 막는다.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 440 240" role="img" aria-label="보의 사인장 균열과 스터럽">
+        <rect x="30" y="56" width="372" height="120" fill="#cfd4da" stroke="#1c2733"/>
+        <g stroke="#2f6fb5" stroke-width="2.5"><line x1="100" y1="64" x2="100" y2="168"/><line x1="150" y1="64" x2="150" y2="168"/><line x1="200" y1="64" x2="200" y2="168"/><line x1="250" y1="64" x2="250" y2="168"/><line x1="300" y1="64" x2="300" y2="168"/><line x1="350" y1="64" x2="350" y2="168"/></g>
+        <line x1="36" y1="160" x2="396" y2="160" stroke="#1f3a5f" stroke-width="4"/>
+        <path d="M118 174L150 140L172 122L205 88L232 60" fill="none" stroke="#c8402f" stroke-width="3"/>
+        <path d="M56 176l-10 16h20z" fill="#fff" stroke="#1c2733"/><line x1="40" y1="193" x2="72" y2="193" stroke="#1c2733"/>
+        <text x="150" y="46" text-anchor="middle" class="tr">사인장 균열(약 45°)</text>
+        <text x="322" y="46" text-anchor="middle" class="tb" style="fill:#2f6fb5">스터럽 A<tspan baseline-shift="sub" font-size="9">v</tspan>, f<tspan baseline-shift="sub" font-size="9">yt</tspan></text>
+        <line x1="250" y1="190" x2="300" y2="190" stroke="#1c2733" marker-start="url(#ak)" marker-end="url(#ak)"/><text x="275" y="206" text-anchor="middle" class="tb">간격 s</text>
+        <line x1="416" y1="56" x2="416" y2="160" stroke="#1c2733" marker-start="url(#ak)" marker-end="url(#ak)"/><text x="422" y="112" class="tb">d</text>
+        <text x="110" y="228" class="ts">균열을 가로지르는 스터럽 수 ≈ d / s  →  V<tspan baseline-shift="sub" font-size="8">s</tspan> = A<tspan baseline-shift="sub" font-size="8">v</tspan> f<tspan baseline-shift="sub" font-size="8">yt</tspan> · d/s</text>
+      </svg>
+      <figcaption>위험단면은 받침부 내면에서 d 만큼 떨어진 곳</figcaption>
+    </figure>
+    <div class="pts">
+      <span class="f">V<sub>c</sub> = (<span class="y">1/6</span>)·λ·√f<sub>ck</sub>·b<sub>w</sub>·d</span>
+      <span class="f">V<sub>s</sub> = A<sub>v</sub>·f<sub>yt</sub>·d / s</span>
+      <span class="f">φ(V<sub>c</sub> + V<sub>s</sub>) ≥ V<sub>u</sub> ,  φ = <span class="y">0.75</span></span>
+      <table>
+        <tr><th>V<sub>u</sub> 의 범위</th><th>전단철근</th></tr>
+        <tr><td>V<sub>u</sub> ≤ φV<sub>c</sub>/<span class="y">2</span></td><td class="l">필요 없음</td></tr>
+        <tr><td>φV<sub>c</sub>/2 &lt; V<sub>u</sub> ≤ φV<sub>c</sub></td><td class="l">최소 전단철근</td></tr>
+        <tr><td>V<sub>u</sub> &gt; φV<sub>c</sub></td><td class="l">계산으로 배치: V<sub>s</sub> = V<sub>u</sub>/φ − V<sub>c</sub></td></tr>
+      </table>
+      <ul style="margin-top:8px">
+        <li>수직 스터럽 간격: <span class="y">d/2</span> 이하, <span class="y">600 mm</span> 이하.</li>
+        <li>V<sub>s</sub> &gt; (1/3)λ√f<sub>ck</sub>·b<sub>w</sub>·d 이면 간격을 <b>절반</b>(d/4, 300 mm)으로.</li>
+      </ul>
+      <div class="memo">전단은 "<b>6분의 1</b>, φ <b>0.75</b>, 간격 <b>d/2·600</b>". 휨의 φ 0.85 와 섞지 말 것.</div>
+      <div class="warn">V<sub>s</sub> 의 상한은 종전 기준 (2/3)λ√f<sub>ck</sub>·b<sub>w</sub>·d, 2021 개정 KDS 14 20 22 는 0.2(1 − f<sub>ck</sub>/250)f<sub>ck</sub>·b<sub>w</sub>·d 로 다르다. 전단철근 f<sub>yt</sub> 상한(400 → 500 MPa)과 최소 전단철근량 식도 개정 이력이 있으므로 응시 회차의 현행 기준 확인.</div>
+    </div>
+    <details><summary>b<sub>w</sub> = 300, d = 500 mm, f<sub>ck</sub> = 25 MPa(λ = 1), 스터럽 A<sub>v</sub> = 150 mm², f<sub>yt</sub> = 400 MPa, s = 200 mm 일 때 φV<sub>n</sub> 은?</summary>
+      <p>V<sub>c</sub> = (1/6)×5×300×500 = 125 kN, V<sub>s</sub> = 150×400×500/200 = 150 kN (≤ (1/3)√f<sub>ck</sub>b<sub>w</sub>d = 250 kN 이므로 간격 한도 d/2 = 250 mm, s = 200 mm 적합). φV<sub>n</sub> = 0.75×275 = <span class="ans">206 kN</span>.</p></details>
+  </div>
+</section>
+<section class="card" id="c30" data-s="3">
+  <h2><span class="no">29</span>사용성 — 처짐과 균열<span class="tag">철근콘크리트</span></h2>
+  <div class="body">
+    <p class="one-line">균열이 생기면 보가 물러진다. 처짐은 균열 전(I<sub>g</sub>)과 균열 후(I<sub>cr</sub>) 사이의 I<sub>e</sub> 로 계산한다.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 440 240" role="img" aria-label="모멘트-처짐 곡선과 유효단면2차모멘트">
+        <line x1="60" y1="210" x2="428" y2="210" stroke="#1c2733" stroke-width="1.5" marker-end="url(#ak)"/>
+        <line x1="60" y1="210" x2="60" y2="22" stroke="#1c2733" stroke-width="1.5" marker-end="url(#ak)"/>
+        <text x="372" y="228" class="tb">처짐 δ</text><text x="14" y="30" class="tb">M</text>
+        <line x1="140" y1="130" x2="215" y2="55" stroke="#2f6fb5" stroke-width="2" stroke-dasharray="6 4"/>
+        <line x1="60" y1="210" x2="400" y2="70" stroke="#2e7d4f" stroke-width="2" stroke-dasharray="6 4"/>
+        <path d="M60 210L140 130C185 100 280 90 392 60" fill="none" stroke="#c8402f" stroke-width="3.5"/>
+        <line x1="60" y1="130" x2="140" y2="130" stroke="#55626f" stroke-dasharray="3 3"/>
+        <circle cx="140" cy="130" r="5" fill="#c8402f"/><circle cx="286" cy="87" r="5" fill="#1f3a5f"/>
+        <text x="22" y="134" class="tb">M<tspan baseline-shift="sub" font-size="9">cr</tspan></text>
+        <text x="150" y="146" class="tr">균열 발생</text>
+        <text x="222" y="50" class="tb" style="fill:#2f6fb5">I<tspan baseline-shift="sub" font-size="9">g</tspan> (비균열)</text>
+        <text x="330" y="116" class="tb" style="fill:#2e7d4f">I<tspan baseline-shift="sub" font-size="9">cr</tspan> (완전 균열)</text>
+        <text x="236" y="74" class="tb">M<tspan baseline-shift="sub" font-size="9">a</tspan> → I<tspan baseline-shift="sub" font-size="9">e</tspan></text>
+        <text x="150" y="196" class="ts">실제 거동(빨강)은 두 직선 사이</text>
+      </svg>
+      <figcaption>I<sub>cr</sub> ≤ I<sub>e</sub> ≤ I<sub>g</sub></figcaption>
+    </figure>
+    <div class="pts">
+      <span class="f">M<sub>cr</sub> = f<sub>r</sub>·I<sub>g</sub> / y<sub>t</sub> ,  f<sub>r</sub> = <span class="y">0.63</span>λ√f<sub>ck</sub></span>
+      <span class="f">I<sub>e</sub> = (M<sub>cr</sub>/M<sub>a</sub>)<sup><span class="y">3</span></sup>·I<sub>g</sub> + [1 − (M<sub>cr</sub>/M<sub>a</sub>)³]·I<sub>cr</sub></span>
+      <span class="f">장기처짐계수 λ<sub>Δ</sub> = ξ / (1 + <span class="y">50</span>ρ′)</span>
+      <table>
+        <tr><th>지속하중 재하기간</th><th>3개월</th><th>6개월</th><th>12개월</th><th>5년 이상</th></tr>
+        <tr><td>ξ</td><td><span class="y">1.0</span></td><td><span class="y">1.2</span></td><td><span class="y">1.4</span></td><td><span class="y">2.0</span></td></tr>
+      </table>
+      <ul style="margin-top:8px">
+        <li>장기처짐 = <b>지속하중</b>에 의한 탄성처짐 × λ<sub>Δ</sub>. 총처짐 = 탄성처짐 + 장기처짐.</li>
+        <li>ρ′ = <b>압축철근비</b>(A<sub>s</sub>′/bd) — 압축철근이 많을수록 장기처짐이 준다.</li>
+        <li>균열 제어: 인장철근을 <b>가는 것 여러 개</b>로 촘촘히 배치(간격 제한).</li>
+      </ul>
+      <div class="memo">ξ 는 "<b>1.0 – 1.2 – 1.4 – 2.0</b>" (3·6·12개월·5년). 분모의 50 은 <b>압축</b>철근비에 곱한다.</div>
+      <div class="warn">철근 간격 제한식 s = 375(κ<sub>cr</sub>/f<sub>s</sub>) − 2.5c<sub>c</sub> ≤ 300(κ<sub>cr</sub>/f<sub>s</sub>) 의 κ<sub>cr</sub>(건조 280, 그 외 210)과 허용 처짐·균열폭 규정은 KDS 14 20 30·14 20 50 개정에 따라 달라질 수 있으므로 현행 기준 확인.</div>
+    </div>
+    <details><summary>b = 300, h = 600 mm, f<sub>ck</sub> = 25 MPa 보의 균열모멘트는? 또 탄성처짐 12 mm(전부 지속하중), ρ′ = 0.01, 5년 이상일 때 총처짐은?</summary>
+      <p>f<sub>r</sub> = 0.63×5 = 3.15 MPa, I<sub>g</sub> = 300×600³/12 = 5.4×10⁹ mm⁴ → M<sub>cr</sub> = 3.15×5.4×10⁹/300 = <span class="ans">56.7 kN·m</span>. λ<sub>Δ</sub> = 2.0/(1 + 0.5) = 1.33 → 장기 16 mm, 총처짐 = <span class="ans">28 mm</span>.</p></details>
+  </div>
+</section>
+<section class="card" id="c31" data-s="4">
+  <h2><span class="no">30</span>말뚝기초 — 선단지지·주면마찰·부마찰<span class="tag">토질 및 기초</span></h2>
+  <div class="body">
+    <p class="one-line">말뚝은 끝(선단)과 옆면(주면)으로 버틴다. 주변 흙이 말뚝보다 더 가라앉으면 옆면이 오히려 끌어내린다.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 440 250" role="img" aria-label="말뚝의 지지력 성분과 부마찰력">
+        <rect x="20" y="50" width="400" height="100" fill="#b9a98f"/>
+        <rect x="20" y="150" width="400" height="66" fill="url(#dots)"/>
+        <line x1="20" y1="50" x2="420" y2="50" stroke="#1c2733" stroke-width="2"/><line x1="20" y1="150" x2="420" y2="150" stroke="#1c2733"/>
+        <rect x="40" y="34" width="150" height="16" fill="url(#dots)" stroke="#1c2733"/><text x="132" y="28" class="ts">성토 → 연약층 침하</text>
+        <text x="216" y="104" text-anchor="middle" class="tb">연약 점토</text><text x="216" y="190" text-anchor="middle" class="tb">지지층</text>
+        <!-- left pile -->
+        <rect x="106" y="20" width="18" height="152" fill="#cfd4da" stroke="#1c2733"/>
+        <g stroke="#c8402f" stroke-width="2.5"><line x1="96" y1="62" x2="96" y2="92" marker-end="url(#ar)"/><line x1="96" y1="104" x2="96" y2="134" marker-end="url(#ar)"/>
+          <line x1="134" y1="62" x2="134" y2="92" marker-end="url(#ar)"/><line x1="134" y1="104" x2="134" y2="134" marker-end="url(#ar)"/></g>
+        <line x1="115" y1="204" x2="115" y2="178" stroke="#2f6fb5" stroke-width="4" marker-end="url(#ab)"/>
+        <text x="30" y="92" class="tr">부마찰력</text><text x="30" y="108" class="tr">(아래로)</text>
+        <!-- right pile -->
+        <rect x="306" y="20" width="18" height="152" fill="#cfd4da" stroke="#1c2733"/>
+        <line x1="315" y1="0" x2="315" y2="16" stroke="#1f3a5f" stroke-width="4" marker-end="url(#ak)"/><text x="326" y="12" class="tb">Q</text>
+        <g stroke="#2f6fb5" stroke-width="2.5"><line x1="296" y1="92" x2="296" y2="62" marker-end="url(#ab)"/><line x1="296" y1="134" x2="296" y2="104" marker-end="url(#ab)"/>
+          <line x1="334" y1="92" x2="334" y2="62" marker-end="url(#ab)"/><line x1="334" y1="134" x2="334" y2="104" marker-end="url(#ab)"/></g>
+        <line x1="315" y1="204" x2="315" y2="178" stroke="#2f6fb5" stroke-width="4" marker-end="url(#ab)"/>
+        <text x="352" y="92" class="tb" style="fill:#2f6fb5">주면마찰</text><text x="352" y="108" class="tb" style="fill:#2f6fb5">Q<tspan baseline-shift="sub" font-size="9">s</tspan></text>
+        <text x="338" y="200" class="tb" style="fill:#2f6fb5">선단지지 Q<tspan baseline-shift="sub" font-size="9">p</tspan></text>
+        <text x="115" y="238" text-anchor="middle" class="ts">부마찰이 생긴 말뚝</text><text x="315" y="238" text-anchor="middle" class="ts">Q<tspan baseline-shift="sub" font-size="8">u</tspan> = Q<tspan baseline-shift="sub" font-size="8">p</tspan> + Q<tspan baseline-shift="sub" font-size="8">s</tspan></text>
+      </svg>
+      <figcaption>파랑 = 말뚝을 받쳐 주는 힘, 빨강 = 끌어내리는 힘</figcaption>
+    </figure>
+    <div class="pts">
+      <span class="f">Q<sub>u</sub> = Q<sub>p</sub> + Q<sub>s</sub> = q<sub>p</sub>·A<sub>p</sub> + Σ f<sub>s</sub>·A<sub>s</sub></span>
+      <span class="f">Q<sub>a</sub> = Q<sub>u</sub> / F<sub>s</sub>  (정역학적 공식, 보통 F<sub>s</sub> = <span class="y">3</span>)</span>
+      <span class="f">무리말뚝 Q<sub>g</sub> = E·N·Q<sub>a</sub></span>
+      <ul>
+        <li>A<sub>p</sub> = 선단 단면적, A<sub>s</sub> = 주면적(둘레 × 길이).</li>
+        <li><b>부마찰력</b>: 연약층의 침하 &gt; 말뚝 침하일 때 발생 — 지지력이 아니라 <b>하중</b>으로 더해진다. 방향이 바뀌는 점이 중립점.</li>
+        <li>부마찰 대책: 표면 역청재 도포, 이중관, 선행하중으로 미리 압밀.</li>
+        <li>Converse–Labarre 효율: E = 1 − (φ/90)·[(m−1)n + (n−1)m]/(mn), φ = tan⁻¹(D/S) [도].</li>
+        <li>말뚝 간격이 좁을수록 E 가 작아진다(응력 겹침).</li>
+      </ul>
+      <div class="memo">"<b>끝 + 옆</b>" 이 지지력. 흙이 말뚝을 <b>붙잡고 내려가면</b> 부(−)마찰.</div>
+      <div class="warn">안전율(정역학 3, 동역학 공식별 상이), 재하시험 판정법, 최소 말뚝 간격(통상 2.5D 이상)은 적용 기준(KDS 11 50 15 등)과 공식에 따라 다르므로 문제 조건 우선.</div>
+    </div>
+    <details><summary>한 변 0.4 m 정사각형 말뚝, 길이 10 m, q<sub>p</sub> = 2,500 kPa, f<sub>s</sub> = 50 kPa 일 때 극한·허용지지력(F<sub>s</sub> = 3)은?</summary>
+      <p>Q<sub>p</sub> = 2,500×0.16 = 400 kN, Q<sub>s</sub> = 50×(1.6×10) = 800 kN → Q<sub>u</sub> = <span class="ans">1,200 kN</span>, Q<sub>a</sub> = <span class="ans">400 kN</span>.</p></details>
+  </div>
+</section>
+<section class="card" id="c32" data-s="4">
+  <h2><span class="no">31</span>다짐과 투수<span class="tag">토질 및 기초</span></h2>
+  <div class="body">
+    <p class="one-line">물이 딱 알맞을 때 가장 단단히 다져진다(최적함수비). 물은 층을 따라 흐를 때가 층을 가로지를 때보다 쉽다.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 440 240" role="img" aria-label="다짐곡선과 성층토의 투수">
+        <line x1="42" y1="200" x2="216" y2="200" stroke="#1c2733" stroke-width="1.5" marker-end="url(#ak)"/>
+        <line x1="42" y1="200" x2="42" y2="22" stroke="#1c2733" stroke-width="1.5" marker-end="url(#ak)"/>
+        <text x="150" y="218" class="tb">함수비 w</text><text x="8" y="30" class="tb">γ<tspan baseline-shift="sub" font-size="9">d</tspan></text>
+        <path d="M62 176Q127 54 192 172" fill="none" stroke="#2f6fb5" stroke-width="3"/>
+        <path d="M52 150Q106 16 166 142" fill="none" stroke="#c8402f" stroke-width="3"/>
+        <line x1="118" y1="30" x2="208" y2="150" stroke="#55626f" stroke-width="2" stroke-dasharray="6 4"/>
+        <line x1="42" y1="114" x2="127" y2="114" stroke="#2f6fb5" stroke-dasharray="3 3"/><line x1="127" y1="114" x2="127" y2="200" stroke="#2f6fb5" stroke-dasharray="3 3"/>
+        <text x="4" y="118" class="ts">γ<tspan baseline-shift="sub" font-size="8">dmax</tspan></text><text x="112" y="214" class="ts">OMC</text>
+        <text x="56" y="66" class="tr">에너지 大</text><text x="146" y="192" class="tb" style="fill:#2f6fb5">에너지 小</text>
+        <text x="150" y="40" class="ts">영공기</text><text x="150" y="54" class="ts">간극곡선</text>
+        <!-- layers -->
+        <rect x="258" y="60" width="130" height="55" fill="url(#dots)" stroke="#1c2733"/>
+        <rect x="258" y="115" width="130" height="55" fill="#b9a98f" stroke="#1c2733"/>
+        <text x="323" y="80" text-anchor="middle" class="tb">H₁, k₁</text><text x="323" y="160" text-anchor="middle" class="tb">H₂, k₂</text>
+        <g stroke="#2f6fb5" stroke-width="3"><line x1="236" y1="96" x2="398" y2="96" marker-end="url(#ab)"/><line x1="236" y1="136" x2="398" y2="136" marker-end="url(#ab)"/></g>
+        <line x1="430" y1="52" x2="430" y2="176" stroke="#2e7d4f" stroke-width="3" marker-end="url(#ak)"/>
+        <text x="323" y="48" text-anchor="middle" class="tb" style="fill:#2f6fb5">수평 흐름 k<tspan baseline-shift="sub" font-size="9">h</tspan></text>
+        <text x="418" y="196" text-anchor="end" class="tb" style="fill:#2e7d4f">수직 흐름 k<tspan baseline-shift="sub" font-size="9">v</tspan></text>
+        <text x="323" y="224" text-anchor="middle" class="ts">성층토: k<tspan baseline-shift="sub" font-size="8">h</tspan> ≥ k<tspan baseline-shift="sub" font-size="8">v</tspan></text>
+      </svg>
+      <figcaption>왼쪽: 다짐곡선 · 오른쪽: 층상 지반의 등가투수계수</figcaption>
+    </figure>
+    <div class="pts">
+      <span class="f">γ<sub>d</sub> = γ<sub>t</sub> / (1 + w) ,  상대다짐도 R<sub>c</sub> = γ<sub>d</sub> / γ<sub>dmax</sub> × 100</span>
+      <ul>
+        <li>다짐에너지 ↑ → γ<sub>dmax</sub> <span class="y">↑</span>, OMC <span class="y">↓</span> (곡선이 왼쪽 위로).</li>
+        <li>조립토일수록 γ<sub>dmax</sub> 크고 OMC 작으며 곡선이 뾰족하다.</li>
+        <li>다짐곡선은 영공기간극곡선(S = 100%)의 <b>왼쪽 아래</b>에만 존재.</li>
+      </ul>
+      <span class="f">Darcy: v = k·i ,  Q = k·i·A</span>
+      <span class="f">k<sub>h</sub> = Σ(k·H) / ΣH ,  k<sub>v</sub> = ΣH / Σ(H/k)</span>
+      <table>
+        <tr><th>실내 투수시험</th><th>식</th><th>대상</th></tr>
+        <tr><td>정수위</td><td>k = QL / (hAt)</td><td>조립토(모래·자갈)</td></tr>
+        <tr><td>변수위</td><td>k = (aL / At)·ln(h₁/h₂)</td><td>세립토(실트·점토)</td></tr>
+      </table>
+      <div class="memo">"<b>세게 다지면 더 무겁게, 물은 덜</b>". 등가투수계수는 수평이 <b>가중평균</b>, 수직이 <b>조화평균</b> 꼴 — 수직은 가장 안 통하는 층이 좌우.</div>
+    </div>
+    <details><summary>두께 1 m 씩인 두 층의 투수계수가 k₁ = 4×10⁻³, k₂ = 1×10⁻³ cm/s 일 때 수평·수직 등가투수계수는?</summary>
+      <p>k<sub>h</sub> = (4 + 1)×10⁻³×1/2 = <span class="ans">2.5×10⁻³ cm/s</span>, k<sub>v</sub> = 2/(1/0.004 + 1/0.001) = 2/1,250 = <span class="ans">1.6×10⁻³ cm/s</span>.</p></details>
+  </div>
+</section>
+<section class="card" id="c33" data-s="5">
+  <h2><span class="no">32</span>하수처리 — 활성슬러지법<span class="tag">상하수도공학</span></h2>
+  <div class="body">
+    <p class="one-line">미생물(슬러지)에게 공기를 불어 넣어 오염물질(BOD)을 먹이고, 가라앉혀 일부는 다시 돌려보낸다.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 440 230" role="img" aria-label="활성슬러지법 처리 계통">
+        <g class="t" text-anchor="middle">
+          <rect x="8" y="60" width="60" height="50" rx="5" fill="#eaf1fa" stroke="#2f6fb5"/><text x="38" y="90">침사지</text>
+          <rect x="84" y="60" width="70" height="50" rx="5" fill="#eaf1fa" stroke="#2f6fb5"/><text x="119" y="82">1차</text><text x="119" y="98">침전지</text>
+          <rect x="170" y="60" width="94" height="50" rx="5" fill="#fff8d6" stroke="#e0b800"/><text x="217" y="80" class="tb">포기조</text>
+          <rect x="280" y="60" width="70" height="50" rx="5" fill="#eaf1fa" stroke="#2f6fb5"/><text x="315" y="82">2차</text><text x="315" y="98">침전지</text>
+          <rect x="366" y="60" width="66" height="50" rx="5" fill="#eaf1fa" stroke="#2f6fb5"/><text x="399" y="90">소독</text>
+        </g>
+        <g fill="none" stroke="#2f6fb5"><circle cx="190" cy="98" r="3"/><circle cx="206" cy="94" r="3"/><circle cx="222" cy="99" r="3"/><circle cx="238" cy="94" r="3"/><circle cx="252" cy="99" r="3"/></g>
+        <g stroke="#1c2733" stroke-width="1.5"><line x1="69" y1="85" x2="82" y2="85" marker-end="url(#ak)"/><line x1="155" y1="85" x2="168" y2="85" marker-end="url(#ak)"/><line x1="265" y1="85" x2="278" y2="85" marker-end="url(#ak)"/><line x1="351" y1="85" x2="364" y2="85" marker-end="url(#ak)"/></g>
+        <path d="M315 110V160H217V114" fill="none" stroke="#2f6fb5" stroke-width="2.5" marker-end="url(#ab)"/>
+        <text x="266" y="154" text-anchor="middle" class="tb" style="fill:#2f6fb5">반송슬러지</text>
+        <line x1="315" y1="160" x2="315" y2="196" stroke="#c8402f" stroke-width="2.5" marker-end="url(#ar)"/>
+        <text x="332" y="186" class="tr">잉여슬러지 Q<tspan baseline-shift="sub" font-size="9">w</tspan></text>
+        <text x="38" y="48" text-anchor="middle" class="ts">유입 Q, S₀</text><text x="399" y="48" text-anchor="middle" class="ts">방류 S<tspan baseline-shift="sub" font-size="8">e</tspan></text>
+        <text x="217" y="48" text-anchor="middle" class="ts">용적 V, MLSS 농도 X</text>
+        <text x="20" y="216" class="ts">포기 = 공기 공급. 2차 침전지에서 가라앉은 미생물을 포기조로 되돌린다</text>
+      </svg>
+      <figcaption>표준 활성슬러지법의 처리 순서</figcaption>
+    </figure>
+    <div class="pts">
+      <span class="f">F/M 비 = Q·S₀ / (V·X)</span>
+      <span class="f">BOD 용적부하 = Q·S₀ / V   (kg BOD/m³·day)</span>
+      <span class="f">SVI = SV₃₀(mL/L) × <span class="y">1,000</span> / MLSS(mg/L)</span>
+      <span class="f">SRT = V·X / (잉여슬러지 Q<sub>w</sub>·X<sub>r</sub> + 유출 SS)</span>
+      <span class="f">BOD 제거율 = (S₀ − S<sub>e</sub>) / S₀ × 100</span>
+      <ul>
+        <li>SVI <span class="y">50 ~ 150</span> 이면 침강성 양호, 200 이상이면 <b>슬러지 팽화(벌킹)</b>.</li>
+        <li>HRT = V / Q (물이 머무는 시간), SRT = 미생물이 머무는 시간 — SRT ≫ HRT.</li>
+        <li>mg/L × m³/day ÷ 1,000 = kg/day. 단위 환산이 계산의 절반.</li>
+      </ul>
+      <div class="memo">F/M 은 "<b>먹이(F) ÷ 미생물(M)</b>". SVI 는 30분 가라앉힌 부피를 MLSS 로 나누고 <b>1,000</b> 을 곱한다.</div>
+      <div class="warn">표준 활성슬러지법의 운전 범위(F/M 0.2 ~ 0.4, MLSS 1,500 ~ 2,500 mg/L, HRT 6 ~ 8시간, SRT 3 ~ 6일 등)는 하수도설계기준 판(版)과 교재에 따라 조금씩 다르므로 확인.</div>
+    </div>
+    <details><summary>Q = 10,000 m³/day, 유입 BOD 200 mg/L, 포기조 2,500 m³, MLSS 2,000 mg/L, SV₃₀ = 240 mL/L 일 때 BOD 용적부하, F/M 비, SVI 는?</summary>
+      <p>BOD 부하 = 10,000×0.2 = 2,000 kg/day → 용적부하 = 2,000/2,500 = <span class="ans">0.8 kg/m³·day</span>. F/M = 2,000/(2,500×2.0) = <span class="ans">0.4 day⁻¹</span>. SVI = 240×1,000/2,000 = <span class="ans">120</span> (양호).</p></details>
+  </div>
+</section>
+
 <!-- 12 -->
 <section class="card" id="c12">
-  <h2><span class="no">24</span>한 장 요약표<span class="tag">복습</span></h2>
+  <h2><span class="no">33</span>한 장 요약표<span class="tag">복습</span></h2>
   <div class="body one">
     <table>
       <tr><th>장</th><th>주제</th><th>꼭 외울 것</th><th>헷갈리는 포인트</th></tr>
@@ -1120,6 +1526,15 @@
       <tr><td>21</td><td>강구조 이음</td><td class="l">a = <span class="y">0.7</span>s · ℓ<sub>e</sub> = ℓ − 2s</td><td class="l">엇모 배치 순폭 + p²/4g</td></tr>
       <tr><td>22</td><td>합리식</td><td class="l">Q = CIA/<span class="y">360</span> (ha)</td><td class="l">km² 이면 3.6 · I 는 유달시간 기준</td></tr>
       <tr><td>23</td><td>CPM</td><td class="l">TF = LFT − EFT · FF = 후속 EST − EFT</td><td class="l">전진 최대, 후진 최소 · CP 는 TF = 0</td></tr>
+      <tr><td>24</td><td>SFD·BMD</td><td class="l">dV/dx = −w · dM/dx = <span class="y">V</span></td><td class="l">V = 0 에서 M 최대 · 차수는 1씩 증가</td></tr>
+            <tr><td>25</td><td>트러스</td><td class="l">m + r = <span class="y">2j</span> · 단면법은 3부재 이하 절단</td><td class="l">영부재: 무하중 2부재 절점, 3부재 중 일직선 2개</td></tr>
+            <tr><td>26</td><td>수준측량</td><td class="l">IH = GH + BS · GH = IH − FS</td><td class="l">등거리로 시준축·구차·기차 소거 · 경중률 ∝ 1/거리</td></tr>
+            <tr><td>27</td><td>수문</td><td class="l">Thiessen Σ(A·P)/ΣA · 단위도 유효우량 <span class="y">1 cm</span></td><td class="l">가정: 일정 기저시간·비례·중첩</td></tr>
+            <tr><td>28</td><td>전단 설계</td><td class="l">V<sub>c</sub> = (<span class="y">1/6</span>)λ√f<sub>ck</sub>b<sub>w</sub>d · V<sub>s</sub> = A<sub>v</sub>f<sub>yt</sub>d/s</td><td class="l">φ = 0.75 · 간격 d/2, 600 mm · φV<sub>c</sub>/2 이하면 불필요</td></tr>
+            <tr><td>29</td><td>처짐·균열</td><td class="l">f<sub>r</sub> = <span class="y">0.63</span>λ√f<sub>ck</sub> · λ<sub>Δ</sub> = ξ/(1+50ρ′)</td><td class="l">ξ 1.0·1.2·1.4·2.0 · ρ′ 는 압축철근비</td></tr>
+            <tr><td>30</td><td>말뚝기초</td><td class="l">Q<sub>u</sub> = q<sub>p</sub>A<sub>p</sub> + Σf<sub>s</sub>A<sub>s</sub> · F<sub>s</sub> = <span class="y">3</span></td><td class="l">부마찰력은 지지력이 아니라 하중</td></tr>
+            <tr><td>31</td><td>다짐·투수</td><td class="l">γ<sub>d</sub> = γ<sub>t</sub>/(1+w) · v = ki</td><td class="l">에너지↑ → γ<sub>dmax</sub>↑ OMC↓ · k<sub>h</sub> ≥ k<sub>v</sub></td></tr>
+            <tr><td>32</td><td>활성슬러지</td><td class="l">SVI = SV₃₀×<span class="y">1,000</span>/MLSS · F/M = QS₀/(VX)</td><td class="l">SVI 50~150 양호, 200 이상 벌킹</td></tr>
     </table>
   </div>
 </section>
