@@ -279,3 +279,8 @@
 {"seq": 279, "ts": 1796929755.7, "time": "19:09:15", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
 {"seq": 280, "ts": 1796929755.7, "time": "19:09:15", "kind": "SETUP", "symbol": "FREEMAP", "msg": "new pair (age 5m); volume surge x12.0 (m5 $91,042)", "token": "HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump", "price": 3.584e-05, "liq_usd": 12095}
 {"seq": 281, "ts": 1796929755.7, "time": "19:09:15", "kind": "FILTER", "symbol": "FREEMAP", "msg": "liquidity $12,095 < $15,000", "token": "HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump"}
+{"seq": 282, "ts": 1796929899.9, "time": "19:11:39", "kind": "SETUP", "symbol": "BASKO", "msg": "new pair (age 8m); volume surge x7.4 (m5 $48,784)", "token": "61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump", "price": 6.985e-05, "liq_usd": 16367}
+{"seq": 283, "ts": 1796930044.3, "time": "19:14:04", "kind": "SETUP", "symbol": "ZINU", "msg": "volume surge x3.0 (m5 $3,838)", "token": "465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz", "price": 4.492e-05, "liq_usd": 14477}
+{"seq": 284, "ts": 1796930044.3, "time": "19:14:04", "kind": "FILTER", "symbol": "ZINU", "msg": "liquidity $14,477 < $15,000", "token": "465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz"}
+{"seq": 285, "ts": 1796930126.2, "time": "19:15:26", "kind": "SETUP", "symbol": "QuantOS", "msg": "new pair (age 7m); volume surge x4.2 (m5 $4,428)", "token": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump", "price": 6.103e-06, "liq_usd": 0}
+{"seq": 286, "ts": 1796930126.2, "time": "19:15:26", "kind": "FILTER", "symbol": "QuantOS", "msg": "liquidity $0 < $15,000", "token": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump"}
