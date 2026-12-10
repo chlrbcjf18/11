@@ -106,3 +106,5 @@
 {"seq": 106, "ts": 1796906183.7, "time": "12:36:23", "kind": "FILTER", "symbol": "Walking", "msg": "liquidity $0 < $15,000", "token": "GWWZhkokPmmJwt8xfYBYUHZMM3jcznp9ULVUooSUpump"}
 {"seq": 107, "ts": 1796906322.6, "time": "12:38:42", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 5.67h of 7.0h done"}
 {"seq": 108, "ts": 1796906322.6, "time": "12:38:42", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 109, "ts": 1796906717.9, "time": "12:45:17", "kind": "SETUP", "symbol": "TWODRAWERS", "msg": "new pair (age 26m)", "token": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ", "price": 3.413e-05, "liq_usd": 11985}
+{"seq": 110, "ts": 1796906717.9, "time": "12:45:17", "kind": "FILTER", "symbol": "TWODRAWERS", "msg": "liquidity $11,985 < $15,000", "token": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ"}
