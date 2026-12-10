@@ -22,3 +22,4 @@
 {"seq": 22, "ts": 1796888599.6, "time": "07:43:19", "kind": "FILTER", "symbol": "SB", "msg": "liquidity $0 < $15,000", "token": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH"}
 {"seq": 23, "ts": 1796889007.9, "time": "07:50:07", "kind": "SETUP", "symbol": "QUANTUMGUY", "msg": "new pair (age 29m)", "token": "97PYYWZuPMFEiX98jjPvjZigaRvz5mouBkWQpp4zpump", "price": 1.733e-05, "liq_usd": 0}
 {"seq": 24, "ts": 1796889007.9, "time": "07:50:07", "kind": "FILTER", "symbol": "QUANTUMGUY", "msg": "liquidity $0 < $15,000", "token": "97PYYWZuPMFEiX98jjPvjZigaRvz5mouBkWQpp4zpump"}
+{"seq": 25, "ts": 1796890023.5, "time": "08:07:03", "kind": "SETUP", "symbol": "satoshipad", "msg": "new pair (age 40m)", "token": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump", "price": 6.783e-05, "liq_usd": 21539}
