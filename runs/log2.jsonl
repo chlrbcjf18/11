@@ -117,3 +117,5 @@
 {"seq": 117, "ts": 1796908811.1, "time": "13:20:11", "kind": "SETUP", "symbol": "meep", "msg": "new pair (age 7m); volume surge x6.0 (m5 $16,751)", "token": "ABaShp54AVdijgRvQ9FVMQxFaSpg2N2y8DzaLxX6pump", "price": 1.367e-05, "liq_usd": 0}
 {"seq": 118, "ts": 1796908811.1, "time": "13:20:11", "kind": "FILTER", "symbol": "meep", "msg": "liquidity $0 < $15,000", "token": "ABaShp54AVdijgRvQ9FVMQxFaSpg2N2y8DzaLxX6pump"}
 {"seq": 119, "ts": 1796909134.6, "time": "13:25:34", "kind": "PASS", "symbol": "SC", "msg": "no breakout above 1h high within 30m", "token": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU"}
+{"seq": 120, "ts": 1796909763.7, "time": "13:36:03", "kind": "SETUP", "symbol": "QEPE", "msg": "volume surge x3.2 (m5 $36,310)", "token": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL", "price": 0.0005549, "liq_usd": 90562}
+{"seq": 121, "ts": 1796909763.7, "time": "13:36:03", "kind": "FILTER", "symbol": "QEPE", "msg": "LP lock 66.4% < 80.0%", "token": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"}
