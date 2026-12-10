@@ -104,3 +104,5 @@
 {"seq": 104, "ts": 1796906183.7, "time": "12:36:23", "kind": "FILTER", "symbol": "Snowball", "msg": "liquidity $8,900 < $15,000", "token": "EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump"}
 {"seq": 105, "ts": 1796906183.7, "time": "12:36:23", "kind": "SETUP", "symbol": "Walking", "msg": "new pair (age 8m); volume surge x4.8 (m5 $4,848)", "token": "GWWZhkokPmmJwt8xfYBYUHZMM3jcznp9ULVUooSUpump", "price": 1.082e-05, "liq_usd": 0}
 {"seq": 106, "ts": 1796906183.7, "time": "12:36:23", "kind": "FILTER", "symbol": "Walking", "msg": "liquidity $0 < $15,000", "token": "GWWZhkokPmmJwt8xfYBYUHZMM3jcznp9ULVUooSUpump"}
+{"seq": 107, "ts": 1796906322.6, "time": "12:38:42", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 5.67h of 7.0h done"}
+{"seq": 108, "ts": 1796906322.6, "time": "12:38:42", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
