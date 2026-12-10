@@ -242,3 +242,5 @@
 {"seq": 242, "ts": 1796925941.8, "time": "18:05:41", "kind": "EXIT", "symbol": "QLAUDIA", "msg": "SELL @ 0.000276244 pnl $+0.46 (+6.6%) | trailing stop (-25.8% from high, peak +34.3%) | slip 0.02% | equity $113.21", "token": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump", "entry_price": 0.00027731452259966707, "exit_price": 0.00027624363506883375, "allocated": 6.92, "pnl": 0.46, "slippage": 0.0002, "equity": 113.21}
 {"seq": 243, "ts": 1796926592.5, "time": "18:16:32", "kind": "SETUP", "symbol": "PQC", "msg": "new pair (age 14m); volume surge x5.1 (m5 $113,529)", "token": "ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump", "price": 0.0001404, "liq_usd": 23818}
 {"seq": 244, "ts": 1796926592.5, "time": "18:16:32", "kind": "FILTER", "symbol": "PQC", "msg": "top holder 11.8% > 10%", "token": "ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump"}
+{"seq": 245, "ts": 1796926756.6, "time": "18:19:16", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 11.34h of 7.0h done"}
+{"seq": 246, "ts": 1796926756.6, "time": "18:19:16", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
