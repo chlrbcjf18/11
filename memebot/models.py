@@ -45,3 +45,5 @@ class Position:
     last_liq: float
     missing: int = 0
     peak_price: float = 0.0   # 진입 후 최고가 (추적 손절용)
+    realized: float = 0.0     # 분할 익절로 이미 회수한 금액
+    scaled: bool = False      # 분할 익절을 했는지

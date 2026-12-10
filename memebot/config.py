@@ -41,13 +41,16 @@ class Config:
     fee_pct: float = 0.003             # DEX 수수료 가정 (편도)
 
     # Exit
-    take_profit_pct: float = 0.0       # 고정 익절. 0이면 사용 안 함 (추적 손절로 대체)
-    trail_arm_pct: float = 0.15        # 이익이 이만큼 나면 추적 손절 가동
-    trail_pct: float = 0.12            # 진입 후 최고가 대비 이만큼 내리면 청산
+    take_profit_pct: float = 0.0       # 전량 고정 익절. 0이면 사용 안 함
+    scale_out_pct: float = 0.12        # 이익이 이만큼 나면 일부를 먼저 판다 (분할 익절). 0이면 사용 안 함
+    scale_out_frac: float = 0.5        # 분할 익절 때 파는 비율
+    trail_arm_pct: float = 0.15        # (분할 익절을 안 쓸 때) 이익이 이만큼 나면 추적 손절 가동
+    trail_pct: float = 0.20            # 최고가 대비 이만큼 내리면 청산. 분할 익절 뒤 남은 물량에 적용
     stop_loss_pct: float = 0.15
-    volume_drop_exit: float = 0.60     # 진입 후 최대 5분 거래량 대비 60% 감소 시 청산
-    min_hold_min: float = 3.0
-    max_hold_min: float = 45.0
+    volume_drop_exit: float = 0.75     # 진입 후 최대 5분 거래량 대비 75% 감소 시 청산
+    volume_exit_losing_only: bool = True  # 거래량 감소 청산은 손실 중일 때만 (이익 중이면 계속 보유)
+    min_hold_min: float = 8.0
+    max_hold_min: float = 180.0
     liq_drop_exit: float = 0.50        # 유동성 50% 이탈 시 긴급 청산
     max_missing_ticks: int = 5         # 시세 연속 누락 시 전손 처리
 

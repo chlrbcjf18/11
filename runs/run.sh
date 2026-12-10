@@ -2,6 +2,8 @@
 # 모의매매를 종료 시각(KST)까지 돌린다. 작업 1회는 최대 약 5시간 40분이며, 남으면 다음 작업을 이어서 띄운다.
 set -u
 BRANCH=ccr-e15dae99-2t8pjq
+LOG=runs/log2.jsonl      # 2차 실행(분할 익절 규칙). 1차 기록은 runs/log.jsonl
+STATE=runs/bot2.state
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 now=$(date +%s)
@@ -17,9 +19,9 @@ if [ "$now" -ge "$end_ts" ]; then echo "already past $END"; exit 0; fi
 job_deadline=$(( now + 340 * 60 ))
 
 save() {  # $1 = 1이면 체크포인트도 함께 저장
-  python tools/status_md.py runs/part1_cloud.jsonl runs/log.jsonl > runs/STATUS.md 2>/dev/null
-  git add runs/log.jsonl runs/STATUS.md 2>/dev/null
-  git add -f runs/bot.state 2>/dev/null
+  python tools/status_md.py $LOG > runs/STATUS.md 2>/dev/null
+  git add $LOG runs/STATUS.md 2>/dev/null
+  git add -f $STATE 2>/dev/null
   git diff --cached --quiet && return 0
   git commit -q -m "paper-run: log $(date '+%m-%d %H:%M')"
   for i in 1 2 3; do
@@ -29,8 +31,8 @@ save() {  # $1 = 1이면 체크포인트도 함께 저장
   echo "push failed"
 }
 
-PYTHONUNBUFFERED=1 python -m memebot --mode paper --equity 126.90 --until "$(date -d "$END" +%H:%M)" \
-  --carry cloud_seed.json --state runs/bot.state --state-lite --log runs/log.jsonl --quiet &
+PYTHONUNBUFFERED=1 python -m memebot --mode paper --equity 120.66 --until "$END" \
+  --state $STATE --state-lite --log $LOG --quiet &
 BOT=$!
 last=$(date +%s)
 sleep 60; save 0

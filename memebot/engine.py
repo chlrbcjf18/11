@@ -180,23 +180,44 @@ class Bot:
                 reason = f"liquidity pulled ({s.liq_usd / p.entry_liq - 1:+.0%})"
             elif cfg.take_profit_pct > 0 and chg >= cfg.take_profit_pct:
                 reason = f"take profit ({chg:+.1%})"
-            elif peak_gain >= cfg.trail_arm_pct and off_peak <= -cfg.trail_pct:
+            elif p.scaled and off_peak <= -cfg.trail_pct:
+                reason = f"trailing stop ({off_peak:+.1%} from high, peak {peak_gain:+.1%})"
+            elif p.scaled and chg <= 0:
+                reason = f"breakeven stop (peak {peak_gain:+.1%})"
+            elif not cfg.scale_out_pct and peak_gain >= cfg.trail_arm_pct and off_peak <= -cfg.trail_pct:
                 reason = f"trailing stop ({off_peak:+.1%} from high, peak {peak_gain:+.1%})"
             elif chg <= -cfg.stop_loss_pct:
                 reason = f"stop loss ({chg:+.1%})"
-            elif held >= cfg.min_hold_min and s.vol_m5 <= p.peak_vol_m5 * (1 - cfg.volume_drop_exit):
+            elif (held >= cfg.min_hold_min and s.vol_m5 <= p.peak_vol_m5 * (1 - cfg.volume_drop_exit)
+                  and not (cfg.volume_exit_losing_only and chg > 0)):
                 reason = f"volume dropped {1 - s.vol_m5 / p.peak_vol_m5:.0%} from peak"
             elif held >= cfg.max_hold_min:
                 reason = f"max hold {cfg.max_hold_min:.0f}m"
             if reason:
                 self._close(p, now, s.price, s.liq_usd, reason)
+            elif cfg.scale_out_pct and not p.scaled and chg >= cfg.scale_out_pct:
+                self._scale_out(p, now, s.price, s.liq_usd, chg)
+
+    def _scale_out(self, p, now, price, liq, chg):
+        """이익 구간에서 일부를 먼저 팔아 수익을 확정한다. 남은 물량은 본전 아래로 내려가면 청산한다."""
+        sell = p.tokens * self.cfg.scale_out_frac
+        slip = slip_for(sell * price, liq)
+        proceeds = sell * price * (1 - slip) * (1 - self.cfg.fee_pct)
+        p.tokens -= sell
+        p.realized += proceeds
+        p.scaled = True
+        self.cash += proceeds
+        self.audit.log(now, "PARTIAL", p.symbol,
+                       f"SELL {self.cfg.scale_out_frac:.0%} @ {price * (1 - slip):.6g} scale out ({chg:+.1%}) "
+                       f"| recovered ${proceeds:.2f} of ${p.cost:.2f} | slip {slip:.2%}",
+                       token=p.token, equity=round(self.equity(), 2))
 
     def _close(self, p, now, price, liq, reason):
         value = p.tokens * price
         slip = slip_for(value, liq) if value > 0 else 0.0
         exit_price = price * (1 - slip)
         proceeds = p.tokens * exit_price * (1 - self.cfg.fee_pct)
-        pnl = proceeds - p.cost
+        pnl = p.realized + proceeds - p.cost
         self.cash += proceeds
         del self.positions[p.token]
         self.closed.append(dict(symbol=p.symbol, token=p.token, entry_ts=p.entry_ts, exit_ts=now,

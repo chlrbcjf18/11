@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from export_dashboard import load  # noqa: E402
 
 KIND = {"START": "시작", "RESUME": "재개", "SEED": "이어받기", "PLAN": "일정", "FEED": "시세 연결", "SETUP": "후보 포착", "FILTER": "필터 탈락",
-        "PASS": "패스", "ENTRY": "진입", "EXIT": "청산", "SUMMARY": "종료"}
+        "PASS": "패스", "ENTRY": "진입", "PARTIAL": "분할 익절", "EXIT": "청산", "SUMMARY": "종료"}
 rows = load(sys.argv[1:])
 n = lambda k: sum(1 for r in rows if r["kind"] == k)
 exits = [r for r in rows if r["kind"] == "EXIT"]
