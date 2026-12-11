@@ -813,3 +813,7 @@
 {"seq": 813, "ts": 1797022016.1, "time": "20:46:56", "kind": "FILTER", "symbol": "honse", "msg": "liquidity $6,814 < $15,000", "token": "A15ZDwjtuDStV3xE6mQ1DysLzXXe4AkCqTmbiU5dpump"}
 {"seq": 814, "ts": 1797022637.5, "time": "20:57:17", "kind": "SETUP", "symbol": "HONSE", "msg": "new pair (age 5m); volume surge x12.0 (m5 $17,372)", "token": "EPkupT2DoBksWh8gFoU9KQxUeS9hSaYe5HrJQ2Wypump", "price": 4.64e-06, "liq_usd": 0}
 {"seq": 815, "ts": 1797022637.5, "time": "20:57:17", "kind": "FILTER", "symbol": "HONSE", "msg": "liquidity $0 < $15,000", "token": "EPkupT2DoBksWh8gFoU9KQxUeS9hSaYe5HrJQ2Wypump"}
+{"seq": 816, "ts": 1797023176.8, "time": "21:06:16", "kind": "SETUP", "symbol": "CBUCKS", "msg": "volume surge x3.5 (m5 $6,129)", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "price": 0.002365, "liq_usd": 176232}
+{"seq": 817, "ts": 1797023176.8, "time": "21:06:16", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
+{"seq": 818, "ts": 1797023361.7, "time": "21:09:21", "kind": "SETUP", "symbol": "STARKPAD", "msg": "new pair (age 6m); volume surge x10.8 (m5 $9,693)", "token": "9vJzcwSrtRwpiKZWPJAGGNyXy41dHTDgkMTQPj3bpump", "price": 3.913e-06, "liq_usd": 0}
+{"seq": 819, "ts": 1797023361.7, "time": "21:09:21", "kind": "FILTER", "symbol": "STARKPAD", "msg": "liquidity $0 < $15,000", "token": "9vJzcwSrtRwpiKZWPJAGGNyXy41dHTDgkMTQPj3bpump"}
