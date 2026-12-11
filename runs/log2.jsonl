@@ -555,3 +555,7 @@
 {"seq": 555, "ts": 1796973294.0, "time": "07:14:54", "kind": "FILTER", "symbol": "Solvicular", "msg": "liquidity $0 < $15,000", "token": "HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump"}
 {"seq": 556, "ts": 1796973458.0, "time": "07:17:38", "kind": "SETUP", "symbol": "QGUY", "msg": "volume surge x4.7 (m5 $3,644)", "token": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump", "price": 1.386e-05, "liq_usd": 6538}
 {"seq": 557, "ts": 1796973458.0, "time": "07:17:38", "kind": "FILTER", "symbol": "QGUY", "msg": "liquidity $6,538 < $15,000", "token": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump"}
+{"seq": 558, "ts": 1796973899.1, "time": "07:24:59", "kind": "SETUP", "symbol": "401JK", "msg": "new pair (age 59m)", "token": "B9KAjAU4F2q7EmFDL8wnDqF2JS2nopAjAXeZzoSppump", "price": 1.869e-05, "liq_usd": 7728}
+{"seq": 559, "ts": 1796973899.1, "time": "07:24:59", "kind": "FILTER", "symbol": "401JK", "msg": "liquidity $7,728 < $15,000", "token": "B9KAjAU4F2q7EmFDL8wnDqF2JS2nopAjAXeZzoSppump"}
+{"seq": 560, "ts": 1796974017.0, "time": "07:26:57", "kind": "SETUP", "symbol": "PUMPBEANS", "msg": "new pair (age 5m); volume surge x12.0 (m5 $27,128)", "token": "3XfGBwzVR1oWwEGyusRN2ft7xF9QT7cPZPR8p2A7pump", "price": 1.044e-05, "liq_usd": 0}
+{"seq": 561, "ts": 1796974017.0, "time": "07:26:57", "kind": "FILTER", "symbol": "PUMPBEANS", "msg": "liquidity $0 < $15,000", "token": "3XfGBwzVR1oWwEGyusRN2ft7xF9QT7cPZPR8p2A7pump"}
