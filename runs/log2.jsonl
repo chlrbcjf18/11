@@ -501,3 +501,4 @@
 {"seq": 501, "ts": 1796961406.2, "time": "03:56:46", "kind": "FILTER", "symbol": "SKETCHY", "msg": "liquidity $0 < $15,000", "token": "GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV"}
 {"seq": 502, "ts": 1796962064.8, "time": "04:07:44", "kind": "SETUP", "symbol": "SHADE", "msg": "new pair (age 14m)", "token": "DUU7TW4FyDon2uyMGTGx6miDMUfEdmE52SEz43vepump", "price": 7.393e-06, "liq_usd": 0}
 {"seq": 503, "ts": 1796962064.8, "time": "04:07:44", "kind": "FILTER", "symbol": "SHADE", "msg": "liquidity $0 < $15,000", "token": "DUU7TW4FyDon2uyMGTGx6miDMUfEdmE52SEz43vepump"}
+{"seq": 504, "ts": 1796963176.0, "time": "04:26:15", "kind": "PASS", "symbol": "PUMPCHAN", "msg": "no breakout above 1h high within 30m", "token": "2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump"}
