@@ -809,3 +809,5 @@
 {"seq": 809, "ts": 1797021497.8, "time": "20:38:17", "kind": "FILTER", "symbol": "METH", "msg": "liquidity $9,293 < $15,000", "token": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH"}
 {"seq": 810, "ts": 1797021609.4, "time": "20:40:09", "kind": "SETUP", "symbol": "CALYPSO", "msg": "new pair (age 8m); volume surge x10.7 (m5 $63,406)", "token": "8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump", "price": 5.517e-05, "liq_usd": 14535}
 {"seq": 811, "ts": 1797021609.4, "time": "20:40:09", "kind": "FILTER", "symbol": "CALYPSO", "msg": "liquidity $14,535 < $15,000", "token": "8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump"}
+{"seq": 812, "ts": 1797022016.1, "time": "20:46:56", "kind": "SETUP", "symbol": "honse", "msg": "new pair (age 5m); volume surge x10.7 (m5 $31,148)", "token": "A15ZDwjtuDStV3xE6mQ1DysLzXXe4AkCqTmbiU5dpump", "price": 1.445e-05, "liq_usd": 6814}
+{"seq": 813, "ts": 1797022016.1, "time": "20:46:56", "kind": "FILTER", "symbol": "honse", "msg": "liquidity $6,814 < $15,000", "token": "A15ZDwjtuDStV3xE6mQ1DysLzXXe4AkCqTmbiU5dpump"}
