@@ -870,3 +870,5 @@
 {"seq": 870, "ts": 1797030498.5, "time": "23:08:18", "kind": "FILTER", "symbol": "CHEEKZ", "msg": "liquidity $0 < $15,000", "token": "ErZmw5fEyv4aP2ML84snTX8Xz7ibXCTGiutNeNKcpump"}
 {"seq": 871, "ts": 1797030615.5, "time": "23:10:15", "kind": "SETUP", "symbol": "MOOOO", "msg": "new pair (age 5m); volume surge x12.0 (m5 $19,188)", "token": "13Vjnz7ift8fk6RF3RUbV8auAYQFaaegaKXmkpc85gb6", "price": 1.9e-05, "liq_usd": 8867}
 {"seq": 872, "ts": 1797030615.5, "time": "23:10:15", "kind": "FILTER", "symbol": "MOOOO", "msg": "liquidity $8,867 < $15,000", "token": "13Vjnz7ift8fk6RF3RUbV8auAYQFaaegaKXmkpc85gb6"}
+{"seq": 873, "ts": 1797031262.4, "time": "23:21:02", "kind": "SETUP", "symbol": "niggly", "msg": "new pair (age 53m)", "token": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump", "price": 1.389e-05, "liq_usd": 0}
+{"seq": 874, "ts": 1797031262.4, "time": "23:21:02", "kind": "FILTER", "symbol": "niggly", "msg": "liquidity $0 < $15,000", "token": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump"}
