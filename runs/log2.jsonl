@@ -650,3 +650,5 @@
 {"seq": 650, "ts": 1796998199.4, "time": "14:09:59", "kind": "SETUP", "symbol": "Pnut", "msg": "new pair (age 44m)", "token": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump", "price": 7.561e-05, "liq_usd": 17431}
 {"seq": 651, "ts": 1796998737.3, "time": "14:18:57", "kind": "SETUP", "symbol": "OTChy", "msg": "new pair (age 13m)", "token": "B6j2FDRDMqmFmV5Vpcmv2rm3buT5MUDnvSrHWfqSpump", "price": 2.27e-05, "liq_usd": 0}
 {"seq": 652, "ts": 1796998737.3, "time": "14:18:57", "kind": "FILTER", "symbol": "OTChy", "msg": "liquidity $0 < $15,000", "token": "B6j2FDRDMqmFmV5Vpcmv2rm3buT5MUDnvSrHWfqSpump"}
+{"seq": 653, "ts": 1796999315.8, "time": "14:28:35", "kind": "SETUP", "symbol": "puchi", "msg": "new pair (age 5m); volume surge x12.0 (m5 $41,725)", "token": "28hPdY4xH8b5Uefr8Dvf9XTnLZEyb6giTH9QD9sTpump", "price": 8.522e-06, "liq_usd": 0}
+{"seq": 654, "ts": 1796999315.8, "time": "14:28:35", "kind": "FILTER", "symbol": "puchi", "msg": "liquidity $0 < $15,000", "token": "28hPdY4xH8b5Uefr8Dvf9XTnLZEyb6giTH9QD9sTpump"}
