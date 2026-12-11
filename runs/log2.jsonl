@@ -459,3 +459,7 @@
 {"seq": 459, "ts": 1796955102.7, "time": "02:11:42", "kind": "FILTER", "symbol": "FOREST", "msg": "liquidity $0 < $15,000", "token": "DPmTgcDLsiyLVWmEFe4A3gZALuX9nNAQc7HnK5m9pump"}
 {"seq": 460, "ts": 1796955407.6, "time": "02:16:47", "kind": "SETUP", "symbol": "BARKO", "msg": "new pair (age 16m)", "token": "9UJNGFkmm8CfTHDvcuvEZr7EY7kvL5gvGLfH3QB5pump", "price": 2.717e-06, "liq_usd": 0}
 {"seq": 461, "ts": 1796955407.6, "time": "02:16:47", "kind": "FILTER", "symbol": "BARKO", "msg": "liquidity $0 < $15,000", "token": "9UJNGFkmm8CfTHDvcuvEZr7EY7kvL5gvGLfH3QB5pump"}
+{"seq": 462, "ts": 1796955833.7, "time": "02:23:53", "kind": "SETUP", "symbol": "TQI", "msg": "new pair (age 15m)", "token": "GTBKH1mKTpT7bPdnTcgUz5BD44HYyeBk11E4gCJepump", "price": 7.178e-06, "liq_usd": 0}
+{"seq": 463, "ts": 1796955833.7, "time": "02:23:53", "kind": "FILTER", "symbol": "TQI", "msg": "liquidity $0 < $15,000", "token": "GTBKH1mKTpT7bPdnTcgUz5BD44HYyeBk11E4gCJepump"}
+{"seq": 464, "ts": 1796955996.3, "time": "02:26:36", "kind": "SETUP", "symbol": "CLAVTOSHI", "msg": "new pair (age 6m); volume surge x4.9 (m5 $199,996)", "token": "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump", "price": 0.0005345, "liq_usd": 67493}
+{"seq": 465, "ts": 1796955996.3, "time": "02:26:36", "kind": "FILTER", "symbol": "CLAVTOSHI", "msg": "LP lock 69.9% < 80.0%", "token": "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump"}
