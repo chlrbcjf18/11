@@ -852,3 +852,6 @@
 {"seq": 852, "ts": 1797028094.1, "time": "22:28:14", "kind": "FILTER", "symbol": "QR", "msg": "liquidity $0 < $15,000", "token": "5cid16imT4VGKrfwsy65THwhKsSWUxGL8mSwZhMppump"}
 {"seq": 853, "ts": 1797028094.1, "time": "22:28:14", "kind": "SETUP", "symbol": "TA", "msg": "new pair (age 9m)", "token": "GHQeG3cKBkySK5jocNUvMrBGFvKkEPSbg4UvY5rZpump", "price": 1.859e-06, "liq_usd": 1781}
 {"seq": 854, "ts": 1797028094.1, "time": "22:28:14", "kind": "FILTER", "symbol": "TA", "msg": "liquidity $1,781 < $15,000", "token": "GHQeG3cKBkySK5jocNUvMrBGFvKkEPSbg4UvY5rZpump"}
+{"seq": 855, "ts": 1797028374.0, "time": "22:32:54", "kind": "SETUP", "symbol": "Chadmas", "msg": "volume surge x6.2 (m5 $3,003)", "token": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "price": 0.0004032, "liq_usd": 40603}
+{"seq": 856, "ts": 1797028491.5, "time": "22:34:51", "kind": "SETUP", "symbol": "Tuktak", "msg": "new pair (age 5m); volume surge x6.7 (m5 $3,661)", "token": "Ht92ZKUwVC63js2R9FDgiu7TDBuUDrercaoTpkJ7pump", "price": 2.776e-05, "liq_usd": 9590}
+{"seq": 857, "ts": 1797028491.5, "time": "22:34:51", "kind": "FILTER", "symbol": "Tuktak", "msg": "liquidity $9,590 < $15,000", "token": "Ht92ZKUwVC63js2R9FDgiu7TDBuUDrercaoTpkJ7pump"}
