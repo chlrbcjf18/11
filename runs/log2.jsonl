@@ -532,3 +532,5 @@
 {"seq": 532, "ts": 1796967465.5, "time": "05:37:45", "kind": "FILTER", "symbol": "CI", "msg": "liquidity $0 < $15,000", "token": "3dfWJaTptqHYhr6m5iK5n96XhkNd8hHvdzgx7WgJpump"}
 {"seq": 533, "ts": 1796967607.4, "time": "05:40:07", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 22.68h of 7.0h done"}
 {"seq": 534, "ts": 1796967607.4, "time": "05:40:07", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 535, "ts": 1796968427.6, "time": "05:53:47", "kind": "SETUP", "symbol": "HighDad", "msg": "new pair (age 15m)", "token": "3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump", "price": 1.79e-05, "liq_usd": 0}
+{"seq": 536, "ts": 1796968427.6, "time": "05:53:47", "kind": "FILTER", "symbol": "HighDad", "msg": "liquidity $0 < $15,000", "token": "3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump"}
