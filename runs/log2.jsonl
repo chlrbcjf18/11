@@ -741,3 +741,5 @@
 {"seq": 741, "ts": 1797011824.5, "time": "17:57:04", "kind": "SETUP", "symbol": "hako", "msg": "new pair (age 10m)", "token": "WKiHxdYB39fD2aMqdjCAZ9baytoPF2BLiErBXZ3pump", "price": 1.216e-05, "liq_usd": 0}
 {"seq": 742, "ts": 1797011824.5, "time": "17:57:04", "kind": "FILTER", "symbol": "hako", "msg": "liquidity $0 < $15,000", "token": "WKiHxdYB39fD2aMqdjCAZ9baytoPF2BLiErBXZ3pump"}
 {"seq": 743, "ts": 1797011840.2, "time": "17:57:20", "kind": "PASS", "symbol": "PUNCH", "msg": "no breakout above 1h high within 30m", "token": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc"}
+{"seq": 744, "ts": 1797012621.3, "time": "18:10:21", "kind": "SETUP", "symbol": "BELIEVE", "msg": "new pair (age 11m); volume surge x4.8 (m5 $44,607)", "token": "6jHK9vduJLZbmCA1SdgNHx3kggsQ1kV6RoF3n6xdpump", "price": 0.0001178, "liq_usd": 20970}
+{"seq": 745, "ts": 1797012621.3, "time": "18:10:21", "kind": "FILTER", "symbol": "BELIEVE", "msg": "top10 holders 36.4% > 35%", "token": "6jHK9vduJLZbmCA1SdgNHx3kggsQ1kV6RoF3n6xdpump"}
