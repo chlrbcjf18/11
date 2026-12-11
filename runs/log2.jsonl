@@ -751,3 +751,5 @@
 {"seq": 751, "ts": 1797013396.5, "time": "18:23:16", "kind": "SETUP", "symbol": "Rent", "msg": "new pair (age 15m)", "token": "6vod8N7zFykjRmtX1SCGnaDoavXRnTdNjQ9HG8v5pump", "price": 1.597e-05, "liq_usd": 0}
 {"seq": 752, "ts": 1797013396.5, "time": "18:23:16", "kind": "FILTER", "symbol": "Rent", "msg": "liquidity $0 < $15,000", "token": "6vod8N7zFykjRmtX1SCGnaDoavXRnTdNjQ9HG8v5pump"}
 {"seq": 753, "ts": 1797013627.8, "time": "18:27:07", "kind": "SETUP", "symbol": "DSP", "msg": "volume surge x6.9 (m5 $6,912)", "token": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "price": 0.001331, "liq_usd": 64365}
+{"seq": 754, "ts": 1797014158.0, "time": "18:35:58", "kind": "SETUP", "symbol": "PLUMB", "msg": "new pair (age 5m); volume surge x12.0 (m5 $10,075)", "token": "G1E7mY1G77Rq8dFc6NcMWnvNTMUDasY7uYb6267Npump", "price": 5.344e-06, "liq_usd": 0}
+{"seq": 755, "ts": 1797014158.0, "time": "18:35:58", "kind": "FILTER", "symbol": "PLUMB", "msg": "liquidity $0 < $15,000", "token": "G1E7mY1G77Rq8dFc6NcMWnvNTMUDasY7uYb6267Npump"}
