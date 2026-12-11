@@ -836,3 +836,5 @@
 {"seq": 836, "ts": 1797025461.1, "time": "21:44:21", "kind": "SETUP", "symbol": "DACALY", "msg": "new pair (age 8m)", "token": "8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump", "price": 0.0002833, "liq_usd": 33577}
 {"seq": 837, "ts": 1797025461.1, "time": "21:44:21", "kind": "FILTER", "symbol": "DACALY", "msg": "danger: Creator history of rugged tokens; rug score 80 > 30.0", "token": "8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump"}
 {"seq": 838, "ts": 1797025644.5, "time": "21:47:24", "kind": "SETUP", "symbol": "ASI", "msg": "new pair (age 48m)", "token": "BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE", "price": 7.46e-05, "liq_usd": 17946}
+{"seq": 839, "ts": 1797026053.2, "time": "21:54:13", "kind": "SETUP", "symbol": "CASHPAD", "msg": "new pair (age 5m); volume surge x12.0 (m5 $17,761)", "token": "A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim", "price": 8.256e-06, "liq_usd": 0}
+{"seq": 840, "ts": 1797026053.2, "time": "21:54:13", "kind": "FILTER", "symbol": "CASHPAD", "msg": "liquidity $0 < $15,000", "token": "A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim"}
