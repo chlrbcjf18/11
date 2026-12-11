@@ -833,3 +833,6 @@
 {"seq": 833, "ts": 1797024503.1, "time": "21:28:23", "kind": "FILTER", "symbol": "ASI", "msg": "liquidity $12,612 < $15,000", "token": "CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump"}
 {"seq": 834, "ts": 1797025033.2, "time": "21:37:13", "kind": "SETUP", "symbol": "BABYTRUMP", "msg": "new pair (age 7m); volume surge x8.0 (m5 $64,220)", "token": "Du9XqPEsreX3qRWZf7qrNDaHKZD4wGx5SHXEFQebpump", "price": 5.14e-05, "liq_usd": 13672}
 {"seq": 835, "ts": 1797025033.2, "time": "21:37:13", "kind": "FILTER", "symbol": "BABYTRUMP", "msg": "liquidity $13,672 < $15,000", "token": "Du9XqPEsreX3qRWZf7qrNDaHKZD4wGx5SHXEFQebpump"}
+{"seq": 836, "ts": 1797025461.1, "time": "21:44:21", "kind": "SETUP", "symbol": "DACALY", "msg": "new pair (age 8m)", "token": "8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump", "price": 0.0002833, "liq_usd": 33577}
+{"seq": 837, "ts": 1797025461.1, "time": "21:44:21", "kind": "FILTER", "symbol": "DACALY", "msg": "danger: Creator history of rugged tokens; rug score 80 > 30.0", "token": "8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump"}
+{"seq": 838, "ts": 1797025644.5, "time": "21:47:24", "kind": "SETUP", "symbol": "ASI", "msg": "new pair (age 48m)", "token": "BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE", "price": 7.46e-05, "liq_usd": 17946}
