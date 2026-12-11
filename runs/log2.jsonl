@@ -429,3 +429,6 @@
 {"seq": 429, "ts": 1796949809.1, "time": "00:43:29", "kind": "FILTER", "symbol": "LFG", "msg": "liquidity $8,048 < $15,000", "token": "2DahZEnN1aDUNV5rTF9KD5Cuw2BYz1tMU4zqrXfNpump"}
 {"seq": 430, "ts": 1796950104.8, "time": "00:48:24", "kind": "SETUP", "symbol": "CALLBALL", "msg": "new pair (age 5m); volume surge x12.0 (m5 $14,485)", "token": "13G383EHc76enfGYGUXG9nb9SdzkK2oLUXuTi9iUpump", "price": 4.894e-06, "liq_usd": 0}
 {"seq": 431, "ts": 1796950104.8, "time": "00:48:24", "kind": "FILTER", "symbol": "CALLBALL", "msg": "liquidity $0 < $15,000", "token": "13G383EHc76enfGYGUXG9nb9SdzkK2oLUXuTi9iUpump"}
+{"seq": 432, "ts": 1796950334.1, "time": "00:52:14", "kind": "SETUP", "symbol": "BITBUX", "msg": "volume surge x3.0 (m5 $18,741)", "token": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH", "price": 6.984e-05, "liq_usd": 22523}
+{"seq": 433, "ts": 1796950544.6, "time": "00:55:44", "kind": "SETUP", "symbol": "TESLA", "msg": "new pair (age 20m)", "token": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump", "price": 5.864e-05, "liq_usd": 14916}
+{"seq": 434, "ts": 1796950544.6, "time": "00:55:44", "kind": "FILTER", "symbol": "TESLA", "msg": "liquidity $14,916 < $15,000", "token": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump"}
