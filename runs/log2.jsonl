@@ -473,3 +473,6 @@
 {"seq": 473, "ts": 1796957109.5, "time": "02:45:09", "kind": "FILTER", "symbol": "JIZZMAS2", "msg": "liquidity $0 < $15,000", "token": "6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump"}
 {"seq": 474, "ts": 1796957283.4, "time": "02:48:03", "kind": "SETUP", "symbol": "shrine", "msg": "new pair (age 5m); volume surge x12.0 (m5 $86,609)", "token": "GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump", "price": 2.844e-05, "liq_usd": 0}
 {"seq": 475, "ts": 1796957283.4, "time": "02:48:03", "kind": "FILTER", "symbol": "shrine", "msg": "liquidity $0 < $15,000", "token": "GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump"}
+{"seq": 476, "ts": 1796958102.3, "time": "03:01:42", "kind": "PASS", "symbol": "MOONDOG", "msg": "no breakout above 1h high within 30m", "token": "GgWz1TRAESF3XuEAHmmvpVJV95Uiorwzmp73JZoepump"}
+{"seq": 477, "ts": 1796958194.1, "time": "03:03:14", "kind": "SETUP", "symbol": "MOSH", "msg": "new pair (age 28m)", "token": "9AAKv4qP2YBTZFMHUi7ybePcCzPnPF8KhuHFbCFGpump", "price": 8.653e-06, "liq_usd": 0}
+{"seq": 478, "ts": 1796958194.1, "time": "03:03:14", "kind": "FILTER", "symbol": "MOSH", "msg": "liquidity $0 < $15,000", "token": "9AAKv4qP2YBTZFMHUi7ybePcCzPnPF8KhuHFbCFGpump"}
