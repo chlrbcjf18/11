@@ -766,3 +766,7 @@
 {"seq": 766, "ts": 1797015436.2, "time": "18:57:16", "kind": "FILTER", "symbol": "TWOPILLS", "msg": "liquidity $0 < $15,000", "token": "F733DQhjzBkAygjJiAisVXvKa3uRjBxUTNzit2fTpiLL"}
 {"seq": 767, "ts": 1797016031.7, "time": "19:07:11", "kind": "SETUP", "symbol": "TENSO", "msg": "new pair (age 5m); volume surge x12.0 (m5 $36,022)", "token": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump", "price": 3.691e-05, "liq_usd": 11265}
 {"seq": 768, "ts": 1797016031.7, "time": "19:07:11", "kind": "FILTER", "symbol": "TENSO", "msg": "liquidity $11,265 < $15,000", "token": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump"}
+{"seq": 769, "ts": 1797016418.7, "time": "19:13:38", "kind": "SETUP", "symbol": "BF", "msg": "new pair (age 5m); volume surge x8.7 (m5 $18,563)", "token": "BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump", "price": 1.758e-05, "liq_usd": 7597}
+{"seq": 770, "ts": 1797016418.7, "time": "19:13:38", "kind": "FILTER", "symbol": "BF", "msg": "liquidity $7,597 < $15,000", "token": "BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump"}
+{"seq": 771, "ts": 1797016698.9, "time": "19:18:18", "kind": "SETUP", "symbol": "https", "msg": "new pair (age 13m); volume surge x3.3 (m5 $29,626)", "token": "9ZE8uWVPFPgSeVurGsp9HYUyQxBZn6FQc7Y3iXtNpump", "price": 0.0001519, "liq_usd": 23873}
+{"seq": 772, "ts": 1797016698.9, "time": "19:18:18", "kind": "FILTER", "symbol": "https", "msg": "top10 holders 53.4% > 35%", "token": "9ZE8uWVPFPgSeVurGsp9HYUyQxBZn6FQc7Y3iXtNpump"}
