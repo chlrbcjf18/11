@@ -648,3 +648,5 @@
 {"seq": 648, "ts": 1796996104.9, "time": "13:35:04", "kind": "SETUP", "symbol": "pain", "msg": "new pair (age 14m); volume surge x7.0 (m5 $36,745)", "token": "13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump", "price": 3.706e-05, "liq_usd": 11947}
 {"seq": 649, "ts": 1796996104.9, "time": "13:35:04", "kind": "FILTER", "symbol": "pain", "msg": "liquidity $11,947 < $15,000", "token": "13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump"}
 {"seq": 650, "ts": 1796998199.4, "time": "14:09:59", "kind": "SETUP", "symbol": "Pnut", "msg": "new pair (age 44m)", "token": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump", "price": 7.561e-05, "liq_usd": 17431}
+{"seq": 651, "ts": 1796998737.3, "time": "14:18:57", "kind": "SETUP", "symbol": "OTChy", "msg": "new pair (age 13m)", "token": "B6j2FDRDMqmFmV5Vpcmv2rm3buT5MUDnvSrHWfqSpump", "price": 2.27e-05, "liq_usd": 0}
+{"seq": 652, "ts": 1796998737.3, "time": "14:18:57", "kind": "FILTER", "symbol": "OTChy", "msg": "liquidity $0 < $15,000", "token": "B6j2FDRDMqmFmV5Vpcmv2rm3buT5MUDnvSrHWfqSpump"}
