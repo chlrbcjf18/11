@@ -530,3 +530,5 @@
 {"seq": 530, "ts": 1796966928.1, "time": "05:28:48", "kind": "EXIT", "symbol": "memecoins", "msg": "SELL @ 0.000152843 pnl $+2.17 (+34.8%) | trailing stop (-23.3% from high, peak +96.4%) | slip 0.04% | equity $105.84", "token": "Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump", "entry_price": 0.00010146375164499932, "exit_price": 0.00015284270836007314, "allocated": 6.22, "pnl": 2.17, "slippage": 0.00037, "equity": 105.84}
 {"seq": 531, "ts": 1796967465.5, "time": "05:37:45", "kind": "SETUP", "symbol": "CI", "msg": "new pair (age 45m)", "token": "3dfWJaTptqHYhr6m5iK5n96XhkNd8hHvdzgx7WgJpump", "price": 1.769e-05, "liq_usd": 0}
 {"seq": 532, "ts": 1796967465.5, "time": "05:37:45", "kind": "FILTER", "symbol": "CI", "msg": "liquidity $0 < $15,000", "token": "3dfWJaTptqHYhr6m5iK5n96XhkNd8hHvdzgx7WgJpump"}
+{"seq": 533, "ts": 1796967607.4, "time": "05:40:07", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 22.68h of 7.0h done"}
+{"seq": 534, "ts": 1796967607.4, "time": "05:40:07", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
