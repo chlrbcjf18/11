@@ -633,3 +633,4 @@
 {"seq": 633, "ts": 1796993043.7, "time": "12:44:03", "kind": "FILTER", "symbol": "PETA", "msg": "liquidity $7,262 < $15,000", "token": "KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump"}
 {"seq": 634, "ts": 1796993335.0, "time": "12:48:55", "kind": "SETUP", "symbol": "HIGHER", "msg": "new pair (age 6m); volume surge x7.2 (m5 $26,249)", "token": "Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump", "price": 3.056e-05, "liq_usd": 10466}
 {"seq": 635, "ts": 1796993335.0, "time": "12:48:55", "kind": "FILTER", "symbol": "HIGHER", "msg": "liquidity $10,466 < $15,000", "token": "Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump"}
+{"seq": 636, "ts": 1796994285.6, "time": "13:04:45", "kind": "SETUP", "symbol": "LIANG", "msg": "volume surge x4.8 (m5 $4,658)", "token": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump", "price": 0.0001355, "liq_usd": 27735}
