@@ -476,3 +476,8 @@
 {"seq": 476, "ts": 1796958102.3, "time": "03:01:42", "kind": "PASS", "symbol": "MOONDOG", "msg": "no breakout above 1h high within 30m", "token": "GgWz1TRAESF3XuEAHmmvpVJV95Uiorwzmp73JZoepump"}
 {"seq": 477, "ts": 1796958194.1, "time": "03:03:14", "kind": "SETUP", "symbol": "MOSH", "msg": "new pair (age 28m)", "token": "9AAKv4qP2YBTZFMHUi7ybePcCzPnPF8KhuHFbCFGpump", "price": 8.653e-06, "liq_usd": 0}
 {"seq": 478, "ts": 1796958194.1, "time": "03:03:14", "kind": "FILTER", "symbol": "MOSH", "msg": "liquidity $0 < $15,000", "token": "9AAKv4qP2YBTZFMHUi7ybePcCzPnPF8KhuHFbCFGpump"}
+{"seq": 479, "ts": 1796958637.0, "time": "03:10:36", "kind": "PASS", "symbol": "BITPE", "msg": "no breakout above 1h high within 30m", "token": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump"}
+{"seq": 480, "ts": 1796958713.0, "time": "03:11:53", "kind": "SETUP", "symbol": "PEPECASH", "msg": "new pair (age 16m)", "token": "A1LEWu2gkJfGxDdeG9A1ZCe6cWYCtopwuZJj9SZofhJT", "price": 7.428e-06, "liq_usd": 0}
+{"seq": 481, "ts": 1796958713.0, "time": "03:11:53", "kind": "FILTER", "symbol": "PEPECASH", "msg": "liquidity $0 < $15,000", "token": "A1LEWu2gkJfGxDdeG9A1ZCe6cWYCtopwuZJj9SZofhJT"}
+{"seq": 482, "ts": 1796958895.5, "time": "03:14:55", "kind": "SETUP", "symbol": "OPENFACE", "msg": "volume surge x3.4 (m5 $20,754)", "token": "6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump", "price": 0.0001107, "liq_usd": 21251}
+{"seq": 483, "ts": 1796958895.5, "time": "03:14:55", "kind": "FILTER", "symbol": "OPENFACE", "msg": "top holder 10.6% > 10%; top10 holders 36.6% > 35%", "token": "6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump"}
