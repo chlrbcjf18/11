@@ -855,3 +855,5 @@
 {"seq": 855, "ts": 1797028374.0, "time": "22:32:54", "kind": "SETUP", "symbol": "Chadmas", "msg": "volume surge x6.2 (m5 $3,003)", "token": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "price": 0.0004032, "liq_usd": 40603}
 {"seq": 856, "ts": 1797028491.5, "time": "22:34:51", "kind": "SETUP", "symbol": "Tuktak", "msg": "new pair (age 5m); volume surge x6.7 (m5 $3,661)", "token": "Ht92ZKUwVC63js2R9FDgiu7TDBuUDrercaoTpkJ7pump", "price": 2.776e-05, "liq_usd": 9590}
 {"seq": 857, "ts": 1797028491.5, "time": "22:34:51", "kind": "FILTER", "symbol": "Tuktak", "msg": "liquidity $9,590 < $15,000", "token": "Ht92ZKUwVC63js2R9FDgiu7TDBuUDrercaoTpkJ7pump"}
+{"seq": 858, "ts": 1797028884.4, "time": "22:41:24", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 39.69h of 7.0h done"}
+{"seq": 859, "ts": 1797028884.4, "time": "22:41:24", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
