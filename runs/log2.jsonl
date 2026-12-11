@@ -563,3 +563,7 @@
 {"seq": 563, "ts": 1796974851.2, "time": "07:40:51", "kind": "FILTER", "symbol": "GOAT", "msg": "liquidity $13,096 < $15,000", "token": "ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump"}
 {"seq": 564, "ts": 1796974907.4, "time": "07:41:47", "kind": "SETUP", "symbol": "DOTSPAD", "msg": "volume surge x3.3 (m5 $13,956)", "token": "GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots", "price": 1.442e-05, "liq_usd": 0}
 {"seq": 565, "ts": 1796974907.4, "time": "07:41:47", "kind": "FILTER", "symbol": "DOTSPAD", "msg": "liquidity $0 < $15,000", "token": "GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots"}
+{"seq": 566, "ts": 1796975506.6, "time": "07:51:46", "kind": "SETUP", "symbol": "BMC", "msg": "new pair (age 13m)", "token": "88Za6KNkiWK6Cke2Fsc3oRtmXgEeXXW1ETKc7SgKmine", "price": 9.089e-06, "liq_usd": 0}
+{"seq": 567, "ts": 1796975506.6, "time": "07:51:46", "kind": "FILTER", "symbol": "BMC", "msg": "liquidity $0 < $15,000", "token": "88Za6KNkiWK6Cke2Fsc3oRtmXgEeXXW1ETKc7SgKmine"}
+{"seq": 568, "ts": 1796975951.9, "time": "07:59:11", "kind": "SETUP", "symbol": "maggie", "msg": "new pair (age 5m); volume surge x12.0 (m5 $33,681)", "token": "23dvPwEZaGZbRgehheAJu2PzM4hk5FFEvAuyBpL1pump", "price": 2.462e-05, "liq_usd": 9155}
+{"seq": 569, "ts": 1796975951.9, "time": "07:59:11", "kind": "FILTER", "symbol": "maggie", "msg": "liquidity $9,155 < $15,000", "token": "23dvPwEZaGZbRgehheAJu2PzM4hk5FFEvAuyBpL1pump"}
