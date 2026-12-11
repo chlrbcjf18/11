@@ -534,3 +534,5 @@
 {"seq": 534, "ts": 1796967607.4, "time": "05:40:07", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
 {"seq": 535, "ts": 1796968427.6, "time": "05:53:47", "kind": "SETUP", "symbol": "HighDad", "msg": "new pair (age 15m)", "token": "3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump", "price": 1.79e-05, "liq_usd": 0}
 {"seq": 536, "ts": 1796968427.6, "time": "05:53:47", "kind": "FILTER", "symbol": "HighDad", "msg": "liquidity $0 < $15,000", "token": "3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump"}
+{"seq": 537, "ts": 1796969231.0, "time": "06:07:10", "kind": "SETUP", "symbol": "QGUY", "msg": "volume surge x6.0 (m5 $3,784)", "token": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump", "price": 3.64e-05, "liq_usd": 11172}
+{"seq": 538, "ts": 1796969231.0, "time": "06:07:10", "kind": "FILTER", "symbol": "QGUY", "msg": "liquidity $11,172 < $15,000", "token": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump"}
