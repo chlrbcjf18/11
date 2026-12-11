@@ -707,3 +707,5 @@
 {"seq": 707, "ts": 1797008163.0, "time": "16:56:03", "kind": "FILTER", "symbol": "Pnut", "msg": "liquidity $7,513 < $15,000", "token": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump"}
 {"seq": 708, "ts": 1797008421.3, "time": "17:00:21", "kind": "SETUP", "symbol": "BCAT", "msg": "new pair (age 52m)", "token": "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH", "price": 8.452e-05, "liq_usd": 24094}
 {"seq": 709, "ts": 1797008421.3, "time": "17:00:21", "kind": "ENTRY", "symbol": "BCAT", "msg": "BUY $6.08 @ 8.45626e-05 (breakout 8.452e-05 > 1h high 7.758e-05 [own-history], slip 0.05%, 6.0% of equity)", "token": "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH", "entry_price": 8.456264516462646e-05, "allocated": 6.08, "slippage": 0.0005, "rationale": ["new pair (age 52m)"]}
+{"seq": 710, "ts": 1797008459.2, "time": "17:00:59", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 34.02h of 7.0h done"}
+{"seq": 711, "ts": 1797008459.2, "time": "17:00:59", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
