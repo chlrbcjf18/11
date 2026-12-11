@@ -857,3 +857,7 @@
 {"seq": 857, "ts": 1797028491.5, "time": "22:34:51", "kind": "FILTER", "symbol": "Tuktak", "msg": "liquidity $9,590 < $15,000", "token": "Ht92ZKUwVC63js2R9FDgiu7TDBuUDrercaoTpkJ7pump"}
 {"seq": 858, "ts": 1797028884.4, "time": "22:41:24", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 39.69h of 7.0h done"}
 {"seq": 859, "ts": 1797028884.4, "time": "22:41:24", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 860, "ts": 1797029113.5, "time": "22:45:13", "kind": "SETUP", "symbol": "Glyph", "msg": "new pair (age 7m); volume surge x9.9 (m5 $20,648)", "token": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD", "price": 1.467e-05, "liq_usd": 0}
+{"seq": 861, "ts": 1797029113.5, "time": "22:45:13", "kind": "FILTER", "symbol": "Glyph", "msg": "liquidity $0 < $15,000", "token": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD"}
+{"seq": 862, "ts": 1797029383.1, "time": "22:49:43", "kind": "SETUP", "symbol": "CALYPSO", "msg": "volume surge x3.1 (m5 $4,934)", "token": "6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b", "price": 8.397e-06, "liq_usd": 0}
+{"seq": 863, "ts": 1797029383.1, "time": "22:49:43", "kind": "FILTER", "symbol": "CALYPSO", "msg": "liquidity $0 < $15,000", "token": "6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b"}
