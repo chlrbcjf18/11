@@ -506,3 +506,5 @@
 {"seq": 506, "ts": 1796963446.8, "time": "04:30:46", "kind": "FILTER", "symbol": "MM", "msg": "liquidity $0 < $15,000", "token": "4S6EM9GHUAxa2ZVkdaAHa9cu6xrvWdwADzjjwFyRpump"}
 {"seq": 507, "ts": 1796963507.7, "time": "04:31:47", "kind": "SETUP", "symbol": "STATUS", "msg": "new pair (age 10m)", "token": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump", "price": 1.382e-05, "liq_usd": 0}
 {"seq": 508, "ts": 1796963507.7, "time": "04:31:47", "kind": "FILTER", "symbol": "STATUS", "msg": "liquidity $0 < $15,000", "token": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump"}
+{"seq": 509, "ts": 1796964177.4, "time": "04:42:57", "kind": "SETUP", "symbol": "PRORATA", "msg": "new pair (age 5m); volume surge x12.0 (m5 $4,648)", "token": "XS5vXzrAmxYthShSBKi7teqNoitbZ9TyuGZku3Hpump", "price": 5.238e-06, "liq_usd": 0}
+{"seq": 510, "ts": 1796964177.4, "time": "04:42:57", "kind": "FILTER", "symbol": "PRORATA", "msg": "liquidity $0 < $15,000", "token": "XS5vXzrAmxYthShSBKi7teqNoitbZ9TyuGZku3Hpump"}
