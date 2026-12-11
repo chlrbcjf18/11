@@ -567,3 +567,5 @@
 {"seq": 567, "ts": 1796975506.6, "time": "07:51:46", "kind": "FILTER", "symbol": "BMC", "msg": "liquidity $0 < $15,000", "token": "88Za6KNkiWK6Cke2Fsc3oRtmXgEeXXW1ETKc7SgKmine"}
 {"seq": 568, "ts": 1796975951.9, "time": "07:59:11", "kind": "SETUP", "symbol": "maggie", "msg": "new pair (age 5m); volume surge x12.0 (m5 $33,681)", "token": "23dvPwEZaGZbRgehheAJu2PzM4hk5FFEvAuyBpL1pump", "price": 2.462e-05, "liq_usd": 9155}
 {"seq": 569, "ts": 1796975951.9, "time": "07:59:11", "kind": "FILTER", "symbol": "maggie", "msg": "liquidity $9,155 < $15,000", "token": "23dvPwEZaGZbRgehheAJu2PzM4hk5FFEvAuyBpL1pump"}
+{"seq": 570, "ts": 1796976530.5, "time": "08:08:50", "kind": "SETUP", "symbol": "Poppy", "msg": "volume surge x5.4 (m5 $15,745)", "token": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "price": 0.000473, "liq_usd": 55098}
+{"seq": 571, "ts": 1796976530.5, "time": "08:08:50", "kind": "FILTER", "symbol": "Poppy", "msg": "LP lock 74.7% < 80.0%", "token": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"}
