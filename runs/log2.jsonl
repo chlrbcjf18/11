@@ -410,3 +410,5 @@
 {"seq": 410, "ts": 1796946950.0, "time": "23:55:49", "kind": "FILTER", "symbol": "GIF", "msg": "liquidity $0 < $15,000", "token": "6QAL3o6n7eK29bvnT1dvsh8sow7ChiukNz66VhBMpump"}
 {"seq": 411, "ts": 1796947139.0, "time": "23:58:58", "kind": "SETUP", "symbol": "LUMEN", "msg": "new pair (age 5m); volume surge x12.0 (m5 $7,940)", "token": "248tmXFeWEPUYfa9z9qU8in1XGDaeNxC8q3RSkZHpump", "price": 5.104e-06, "liq_usd": 0}
 {"seq": 412, "ts": 1796947139.0, "time": "23:58:58", "kind": "FILTER", "symbol": "LUMEN", "msg": "liquidity $0 < $15,000", "token": "248tmXFeWEPUYfa9z9qU8in1XGDaeNxC8q3RSkZHpump"}
+{"seq": 413, "ts": 1796947187.2, "time": "23:59:47", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 17.01h of 7.0h done"}
+{"seq": 414, "ts": 1796947187.2, "time": "23:59:47", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
