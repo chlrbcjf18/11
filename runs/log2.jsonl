@@ -785,3 +785,5 @@
 {"seq": 785, "ts": 1797018491.6, "time": "19:48:11", "kind": "FILTER", "symbol": "Spaceplug", "msg": "liquidity $0 < $15,000", "token": "27mNUSGay5N1i61dCMGhpMAvAsFGzSuvfTbyrp2ipump"}
 {"seq": 786, "ts": 1797018491.6, "time": "19:48:11", "kind": "SETUP", "symbol": "Up", "msg": "new pair (age 17m)", "token": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump", "price": 5.004e-05, "liq_usd": 13854}
 {"seq": 787, "ts": 1797018491.6, "time": "19:48:11", "kind": "FILTER", "symbol": "Up", "msg": "liquidity $13,854 < $15,000", "token": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump"}
+{"seq": 788, "ts": 1797018720.9, "time": "19:52:00", "kind": "SETUP", "symbol": "BCAT", "msg": "volume surge x8.0 (m5 $4,441)", "token": "5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump", "price": 6.556e-05, "liq_usd": 15210}
+{"seq": 789, "ts": 1797018720.9, "time": "19:52:00", "kind": "FILTER", "symbol": "BCAT", "msg": "top10 holders 67.2% > 35%", "token": "5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump"}
