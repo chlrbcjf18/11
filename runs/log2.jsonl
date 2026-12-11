@@ -536,3 +536,6 @@
 {"seq": 536, "ts": 1796968427.6, "time": "05:53:47", "kind": "FILTER", "symbol": "HighDad", "msg": "liquidity $0 < $15,000", "token": "3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump"}
 {"seq": 537, "ts": 1796969231.0, "time": "06:07:10", "kind": "SETUP", "symbol": "QGUY", "msg": "volume surge x6.0 (m5 $3,784)", "token": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump", "price": 3.64e-05, "liq_usd": 11172}
 {"seq": 538, "ts": 1796969231.0, "time": "06:07:10", "kind": "FILTER", "symbol": "QGUY", "msg": "liquidity $11,172 < $15,000", "token": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump"}
+{"seq": 539, "ts": 1796969610.3, "time": "06:13:30", "kind": "SETUP", "symbol": "MERKLE", "msg": "new pair (age 5m); volume surge x7.9 (m5 $5,140)", "token": "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB", "price": 1.871e-05, "liq_usd": 8892}
+{"seq": 540, "ts": 1796969610.3, "time": "06:13:30", "kind": "FILTER", "symbol": "MERKLE", "msg": "liquidity $8,892 < $15,000", "token": "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB"}
+{"seq": 541, "ts": 1796969818.4, "time": "06:16:58", "kind": "SETUP", "symbol": "Minechy", "msg": "volume surge x3.4 (m5 $40,992)", "token": "38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump", "price": 0.0003218, "liq_usd": 51828}
