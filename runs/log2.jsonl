@@ -613,3 +613,7 @@
 {"seq": 613, "ts": 1796987800.0, "time": "11:16:39", "kind": "EXIT", "symbol": "Jack", "msg": "SELL @ 0.00019686 pnl $+0.43 (+7.0%) | trailing stop (-22.7% from high, peak +27.0%) | slip 0.02% | equity $102.13", "token": "GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump", "entry_price": 0.00020048258889393956, "exit_price": 0.00019686013920162897, "allocated": 6.1, "pnl": 0.43, "slippage": 0.0002, "equity": 102.13}
 {"seq": 614, "ts": 1796988029.3, "time": "11:20:29", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 28.35h of 7.0h done"}
 {"seq": 615, "ts": 1796988029.3, "time": "11:20:29", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 616, "ts": 1796988790.4, "time": "11:33:10", "kind": "SETUP", "symbol": "LIANG", "msg": "volume surge x6.0 (m5 $3,120)", "token": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump", "price": 0.0001451, "liq_usd": 28703}
+{"seq": 617, "ts": 1796988970.4, "time": "11:36:10", "kind": "SETUP", "symbol": "feels", "msg": "volume surge x3.7 (m5 $3,994)", "token": "AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump", "price": 1.311e-05, "liq_usd": 0}
+{"seq": 618, "ts": 1796988970.4, "time": "11:36:10", "kind": "FILTER", "symbol": "feels", "msg": "liquidity $0 < $15,000", "token": "AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump"}
+{"seq": 619, "ts": 1796989201.0, "time": "11:40:01", "kind": "SETUP", "symbol": "パンチ", "msg": "volume surge x3.2 (m5 $57,097)", "token": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump", "price": 0.0001243, "liq_usd": 25162}
