@@ -412,3 +412,6 @@
 {"seq": 412, "ts": 1796947139.0, "time": "23:58:58", "kind": "FILTER", "symbol": "LUMEN", "msg": "liquidity $0 < $15,000", "token": "248tmXFeWEPUYfa9z9qU8in1XGDaeNxC8q3RSkZHpump"}
 {"seq": 413, "ts": 1796947187.2, "time": "23:59:47", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 17.01h of 7.0h done"}
 {"seq": 414, "ts": 1796947187.2, "time": "23:59:47", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 415, "ts": 1796947310.0, "time": "00:01:50", "kind": "SETUP", "symbol": "CLAVTOSHI", "msg": "new pair (age 22m)", "token": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump", "price": 0.0005219, "liq_usd": 58871}
+{"seq": 416, "ts": 1796947310.0, "time": "00:01:50", "kind": "FILTER", "symbol": "CLAVTOSHI", "msg": "LP lock 79.6% < 80.0%", "token": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump"}
+{"seq": 417, "ts": 1796947484.7, "time": "00:04:44", "kind": "SETUP", "symbol": "bitchat", "msg": "new pair (age 5m); volume surge x11.6 (m5 $320,255)", "token": "FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump", "price": 5.188e-05, "liq_usd": 18697}
