@@ -764,3 +764,5 @@
 {"seq": 764, "ts": 1797015431.1, "time": "18:57:11", "kind": "PASS", "symbol": "DSP", "msg": "no breakout above 1h high within 30m", "token": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid"}
 {"seq": 765, "ts": 1797015436.2, "time": "18:57:16", "kind": "SETUP", "symbol": "TWOPILLS", "msg": "new pair (age 5m); volume surge x10.8 (m5 $35,304)", "token": "F733DQhjzBkAygjJiAisVXvKa3uRjBxUTNzit2fTpiLL", "price": 6.752e-06, "liq_usd": 0}
 {"seq": 766, "ts": 1797015436.2, "time": "18:57:16", "kind": "FILTER", "symbol": "TWOPILLS", "msg": "liquidity $0 < $15,000", "token": "F733DQhjzBkAygjJiAisVXvKa3uRjBxUTNzit2fTpiLL"}
+{"seq": 767, "ts": 1797016031.7, "time": "19:07:11", "kind": "SETUP", "symbol": "TENSO", "msg": "new pair (age 5m); volume surge x12.0 (m5 $36,022)", "token": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump", "price": 3.691e-05, "liq_usd": 11265}
+{"seq": 768, "ts": 1797016031.7, "time": "19:07:11", "kind": "FILTER", "symbol": "TENSO", "msg": "liquidity $11,265 < $15,000", "token": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump"}
