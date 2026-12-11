@@ -634,3 +634,7 @@
 {"seq": 634, "ts": 1796993335.0, "time": "12:48:55", "kind": "SETUP", "symbol": "HIGHER", "msg": "new pair (age 6m); volume surge x7.2 (m5 $26,249)", "token": "Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump", "price": 3.056e-05, "liq_usd": 10466}
 {"seq": 635, "ts": 1796993335.0, "time": "12:48:55", "kind": "FILTER", "symbol": "HIGHER", "msg": "liquidity $10,466 < $15,000", "token": "Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump"}
 {"seq": 636, "ts": 1796994285.6, "time": "13:04:45", "kind": "SETUP", "symbol": "LIANG", "msg": "volume surge x4.8 (m5 $4,658)", "token": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump", "price": 0.0001355, "liq_usd": 27735}
+{"seq": 637, "ts": 1796994727.7, "time": "13:12:07", "kind": "SETUP", "symbol": "SATGLYPH", "msg": "new pair (age 10m); volume surge x3.8 (m5 $9,622)", "token": "5v2w3UFaLtbGqo2okcRUMwU3pUp82EeTQ32L45NBpump", "price": 1.676e-05, "liq_usd": 7327}
+{"seq": 638, "ts": 1796994727.7, "time": "13:12:07", "kind": "FILTER", "symbol": "SATGLYPH", "msg": "liquidity $7,327 < $15,000", "token": "5v2w3UFaLtbGqo2okcRUMwU3pUp82EeTQ32L45NBpump"}
+{"seq": 639, "ts": 1796995220.6, "time": "13:20:20", "kind": "SETUP", "symbol": "パンチ", "msg": "volume surge x3.2 (m5 $3,445)", "token": "23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump", "price": 1.45e-05, "liq_usd": 7184}
+{"seq": 640, "ts": 1796995220.6, "time": "13:20:20", "kind": "FILTER", "symbol": "パンチ", "msg": "liquidity $7,184 < $15,000", "token": "23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump"}
