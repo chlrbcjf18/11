@@ -434,3 +434,4 @@
 {"seq": 434, "ts": 1796950544.6, "time": "00:55:44", "kind": "FILTER", "symbol": "TESLA", "msg": "liquidity $14,916 < $15,000", "token": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump"}
 {"seq": 435, "ts": 1796951559.3, "time": "01:12:39", "kind": "SETUP", "symbol": "John", "msg": "volume surge x11.2 (m5 $3,281)", "token": "7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8hrJt2zBbpump", "price": 2.079e-05, "liq_usd": 8547}
 {"seq": 436, "ts": 1796951559.3, "time": "01:12:39", "kind": "FILTER", "symbol": "John", "msg": "liquidity $8,547 < $15,000", "token": "7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8hrJt2zBbpump"}
+{"seq": 437, "ts": 1796952138.3, "time": "01:22:18", "kind": "PASS", "symbol": "BITBUX", "msg": "no breakout above 1h high within 30m", "token": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH"}
