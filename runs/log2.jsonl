@@ -468,3 +468,8 @@
 {"seq": 468, "ts": 1796956301.6, "time": "02:31:41", "kind": "SETUP", "symbol": "MOONDOG", "msg": "new pair (age 10m); volume surge x3.5 (m5 $80,769)", "token": "GgWz1TRAESF3XuEAHmmvpVJV95Uiorwzmp73JZoepump", "price": 0.0001427, "liq_usd": 23868}
 {"seq": 469, "ts": 1796956424.4, "time": "02:33:44", "kind": "SETUP", "symbol": "BABYPEPE", "msg": "new pair (age 7m); volume surge x5.8 (m5 $15,032)", "token": "5jHTH7T3PZVdd2d2aSG4XjdFNKgRQfTr7dRAj5s4pump", "price": 1.269e-05, "liq_usd": 0}
 {"seq": 470, "ts": 1796956424.4, "time": "02:33:44", "kind": "FILTER", "symbol": "BABYPEPE", "msg": "liquidity $0 < $15,000", "token": "5jHTH7T3PZVdd2d2aSG4XjdFNKgRQfTr7dRAj5s4pump"}
+{"seq": 471, "ts": 1796956833.0, "time": "02:40:33", "kind": "SETUP", "symbol": "BITPE", "msg": "volume surge x3.9 (m5 $47,953)", "token": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump", "price": 0.002042, "liq_usd": 97110}
+{"seq": 472, "ts": 1796957109.5, "time": "02:45:09", "kind": "SETUP", "symbol": "JIZZMAS2", "msg": "new pair (age 24m)", "token": "6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump", "price": 1.694e-05, "liq_usd": 0}
+{"seq": 473, "ts": 1796957109.5, "time": "02:45:09", "kind": "FILTER", "symbol": "JIZZMAS2", "msg": "liquidity $0 < $15,000", "token": "6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump"}
+{"seq": 474, "ts": 1796957283.4, "time": "02:48:03", "kind": "SETUP", "symbol": "shrine", "msg": "new pair (age 5m); volume surge x12.0 (m5 $86,609)", "token": "GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump", "price": 2.844e-05, "liq_usd": 0}
+{"seq": 475, "ts": 1796957283.4, "time": "02:48:03", "kind": "FILTER", "symbol": "shrine", "msg": "liquidity $0 < $15,000", "token": "GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump"}
