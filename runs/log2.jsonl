@@ -644,3 +644,6 @@
 {"seq": 644, "ts": 1796995374.4, "time": "13:22:54", "kind": "FILTER", "symbol": "TOT", "msg": "top10 holders 35.6% > 35%", "token": "5KBh7kVDU66fTRBbhCWBb1fVuTqRa3X7Qqstv8xypump"}
 {"seq": 645, "ts": 1796995796.2, "time": "13:29:56", "kind": "SETUP", "symbol": "LIMINAL", "msg": "new pair (age 10m)", "token": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump", "price": 1.589e-05, "liq_usd": 0}
 {"seq": 646, "ts": 1796995796.2, "time": "13:29:56", "kind": "FILTER", "symbol": "LIMINAL", "msg": "liquidity $0 < $15,000", "token": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump"}
+{"seq": 647, "ts": 1796996089.3, "time": "13:34:49", "kind": "PASS", "symbol": "LIANG", "msg": "no breakout above 1h high within 30m", "token": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump"}
+{"seq": 648, "ts": 1796996104.9, "time": "13:35:04", "kind": "SETUP", "symbol": "pain", "msg": "new pair (age 14m); volume surge x7.0 (m5 $36,745)", "token": "13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump", "price": 3.706e-05, "liq_usd": 11947}
+{"seq": 649, "ts": 1796996104.9, "time": "13:35:04", "kind": "FILTER", "symbol": "pain", "msg": "liquidity $11,947 < $15,000", "token": "13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump"}
