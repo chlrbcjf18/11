@@ -417,3 +417,5 @@
 {"seq": 417, "ts": 1796947484.7, "time": "00:04:44", "kind": "SETUP", "symbol": "bitchat", "msg": "new pair (age 5m); volume surge x11.6 (m5 $320,255)", "token": "FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump", "price": 5.188e-05, "liq_usd": 18697}
 {"seq": 418, "ts": 1796948242.6, "time": "00:17:22", "kind": "SETUP", "symbol": "VOICES", "msg": "volume surge x3.7 (m5 $6,950)", "token": "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices", "price": 9.416e-06, "liq_usd": 0}
 {"seq": 419, "ts": 1796948242.6, "time": "00:17:22", "kind": "FILTER", "symbol": "VOICES", "msg": "liquidity $0 < $15,000", "token": "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices"}
+{"seq": 420, "ts": 1796948560.5, "time": "00:22:40", "kind": "SETUP", "symbol": "SHRINCSX", "msg": "new pair (age 5m); volume surge x12.0 (m5 $11,389)", "token": "9j7CWycLwYy82U87aPoQaUuzDqSjtbMVbozPoTBxpump", "price": 7.615e-06, "liq_usd": 0}
+{"seq": 421, "ts": 1796948560.5, "time": "00:22:40", "kind": "FILTER", "symbol": "SHRINCSX", "msg": "liquidity $0 < $15,000", "token": "9j7CWycLwYy82U87aPoQaUuzDqSjtbMVbozPoTBxpump"}
