@@ -463,3 +463,8 @@
 {"seq": 463, "ts": 1796955833.7, "time": "02:23:53", "kind": "FILTER", "symbol": "TQI", "msg": "liquidity $0 < $15,000", "token": "GTBKH1mKTpT7bPdnTcgUz5BD44HYyeBk11E4gCJepump"}
 {"seq": 464, "ts": 1796955996.3, "time": "02:26:36", "kind": "SETUP", "symbol": "CLAVTOSHI", "msg": "new pair (age 6m); volume surge x4.9 (m5 $199,996)", "token": "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump", "price": 0.0005345, "liq_usd": 67493}
 {"seq": 465, "ts": 1796955996.3, "time": "02:26:36", "kind": "FILTER", "symbol": "CLAVTOSHI", "msg": "LP lock 69.9% < 80.0%", "token": "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump"}
+{"seq": 466, "ts": 1796956301.6, "time": "02:31:41", "kind": "SETUP", "symbol": "PIZZA", "msg": "new pair (age 7m); volume surge x5.8 (m5 $5,350)", "token": "BibMKBi9RQDxabiWuEBwLN9LKdpYhaJFRYAjktr1MB7w", "price": 7.459e-06, "liq_usd": 0}
+{"seq": 467, "ts": 1796956301.6, "time": "02:31:41", "kind": "FILTER", "symbol": "PIZZA", "msg": "liquidity $0 < $15,000", "token": "BibMKBi9RQDxabiWuEBwLN9LKdpYhaJFRYAjktr1MB7w"}
+{"seq": 468, "ts": 1796956301.6, "time": "02:31:41", "kind": "SETUP", "symbol": "MOONDOG", "msg": "new pair (age 10m); volume surge x3.5 (m5 $80,769)", "token": "GgWz1TRAESF3XuEAHmmvpVJV95Uiorwzmp73JZoepump", "price": 0.0001427, "liq_usd": 23868}
+{"seq": 469, "ts": 1796956424.4, "time": "02:33:44", "kind": "SETUP", "symbol": "BABYPEPE", "msg": "new pair (age 7m); volume surge x5.8 (m5 $15,032)", "token": "5jHTH7T3PZVdd2d2aSG4XjdFNKgRQfTr7dRAj5s4pump", "price": 1.269e-05, "liq_usd": 0}
+{"seq": 470, "ts": 1796956424.4, "time": "02:33:44", "kind": "FILTER", "symbol": "BABYPEPE", "msg": "liquidity $0 < $15,000", "token": "5jHTH7T3PZVdd2d2aSG4XjdFNKgRQfTr7dRAj5s4pump"}
