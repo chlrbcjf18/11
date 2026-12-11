@@ -598,3 +598,5 @@
 {"seq": 598, "ts": 1796983044.1, "time": "09:57:24", "kind": "FILTER", "symbol": "MACAQUE", "msg": "liquidity $0 < $15,000", "token": "GQHWDomYL8JUbnFJSg49KemTGF8PAiWQWU4ME9Rypump"}
 {"seq": 599, "ts": 1796984292.7, "time": "10:18:12", "kind": "SETUP", "symbol": "Shillers", "msg": "new pair (age 5m); volume surge x12.0 (m5 $13,576)", "token": "5mMDh5ukgj1WSsoTaVdmaZar5E4PagFovbqS76qcpump", "price": 5.913e-06, "liq_usd": 0}
 {"seq": 600, "ts": 1796984292.7, "time": "10:18:12", "kind": "FILTER", "symbol": "Shillers", "msg": "liquidity $0 < $15,000", "token": "5mMDh5ukgj1WSsoTaVdmaZar5E4PagFovbqS76qcpump"}
+{"seq": 601, "ts": 1796984881.7, "time": "10:28:01", "kind": "SETUP", "symbol": "DJUNG", "msg": "new pair (age 6m); volume surge x9.7 (m5 $3,168)", "token": "7pmJMj9zEm8fNQiEjFQPHAy3E5EAWXzwhG65ZxaWpump", "price": 1.995e-05, "liq_usd": 7987}
+{"seq": 602, "ts": 1796984881.7, "time": "10:28:01", "kind": "FILTER", "symbol": "DJUNG", "msg": "liquidity $7,987 < $15,000", "token": "7pmJMj9zEm8fNQiEjFQPHAy3E5EAWXzwhG65ZxaWpump"}
