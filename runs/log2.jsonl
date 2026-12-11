@@ -543,3 +543,5 @@
 {"seq": 543, "ts": 1796970050.7, "time": "06:20:50", "kind": "FILTER", "symbol": "QROK", "msg": "liquidity $0 < $15,000", "token": "D1RUWwoMBvZow7cyJ7yBTMv2fe4qC3LCfMY5vxfYpump"}
 {"seq": 544, "ts": 1796970297.3, "time": "06:24:57", "kind": "SETUP", "symbol": "401JK", "msg": "new pair (age 41m)", "token": "B9KAjAU4F2q7EmFDL8wnDqF2JS2nopAjAXeZzoSppump", "price": 1.819e-05, "liq_usd": 0}
 {"seq": 545, "ts": 1796970297.3, "time": "06:24:57", "kind": "FILTER", "symbol": "401JK", "msg": "liquidity $0 < $15,000", "token": "B9KAjAU4F2q7EmFDL8wnDqF2JS2nopAjAXeZzoSppump"}
+{"seq": 546, "ts": 1796971025.9, "time": "06:37:05", "kind": "SETUP", "symbol": "DOTSPAD", "msg": "new pair (age 5m); volume surge x12.0 (m5 $35,475)", "token": "GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots", "price": 1.339e-05, "liq_usd": 0}
+{"seq": 547, "ts": 1796971025.9, "time": "06:37:05", "kind": "FILTER", "symbol": "DOTSPAD", "msg": "liquidity $0 < $15,000", "token": "GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots"}
