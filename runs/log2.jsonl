@@ -778,3 +778,10 @@
 {"seq": 778, "ts": 1797017854.5, "time": "19:37:34", "kind": "FILTER", "symbol": "N878UP", "msg": "liquidity $10,196 < $15,000", "token": "GmaoG7kfzQiq9XJFiqwuKGvsbKQrkNTbCm2xVdBpump"}
 {"seq": 779, "ts": 1797017879.9, "time": "19:37:59", "kind": "SETUP", "symbol": "CBUCKS", "msg": "volume surge x8.4 (m5 $3,005)", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "price": 0.002576, "liq_usd": 184016}
 {"seq": 780, "ts": 1797017879.9, "time": "19:37:59", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
+{"seq": 781, "ts": 1797018134.5, "time": "19:42:14", "kind": "SETUP", "symbol": "PUNCH", "msg": "volume surge x3.1 (m5 $4,671)", "token": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc", "price": 6.843e-05, "liq_usd": 17688}
+{"seq": 782, "ts": 1797018313.4, "time": "19:45:13", "kind": "SETUP", "symbol": "wwwbtc", "msg": "new pair (age 5m); volume surge x12.0 (m5 $53,666)", "token": "98KEXmWRHM1YDN8jT2ojz57ecuZqbiXPZ1L3cEdCpump", "price": 1.68e-05, "liq_usd": 0}
+{"seq": 783, "ts": 1797018313.4, "time": "19:45:13", "kind": "FILTER", "symbol": "wwwbtc", "msg": "liquidity $0 < $15,000", "token": "98KEXmWRHM1YDN8jT2ojz57ecuZqbiXPZ1L3cEdCpump"}
+{"seq": 784, "ts": 1797018491.6, "time": "19:48:11", "kind": "SETUP", "symbol": "Spaceplug", "msg": "new pair (age 6m); volume surge x12.0 (m5 $29,008)", "token": "27mNUSGay5N1i61dCMGhpMAvAsFGzSuvfTbyrp2ipump", "price": 1.313e-05, "liq_usd": 0}
+{"seq": 785, "ts": 1797018491.6, "time": "19:48:11", "kind": "FILTER", "symbol": "Spaceplug", "msg": "liquidity $0 < $15,000", "token": "27mNUSGay5N1i61dCMGhpMAvAsFGzSuvfTbyrp2ipump"}
+{"seq": 786, "ts": 1797018491.6, "time": "19:48:11", "kind": "SETUP", "symbol": "Up", "msg": "new pair (age 17m)", "token": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump", "price": 5.004e-05, "liq_usd": 13854}
+{"seq": 787, "ts": 1797018491.6, "time": "19:48:11", "kind": "FILTER", "symbol": "Up", "msg": "liquidity $13,854 < $15,000", "token": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump"}
