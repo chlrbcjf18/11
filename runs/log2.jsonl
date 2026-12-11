@@ -736,3 +736,8 @@
 {"seq": 736, "ts": 1797011024.0, "time": "17:43:44", "kind": "SETUP", "symbol": "BITPE", "msg": "volume surge x3.2 (m5 $17,840)", "token": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump", "price": 0.0004788, "liq_usd": 47559}
 {"seq": 737, "ts": 1797011388.3, "time": "17:49:48", "kind": "SETUP", "symbol": "ZECSNARK", "msg": "new pair (age 5m); volume surge x9.8 (m5 $3,073)", "token": "PEmqhnpud6tJTzQzPPa2aTAWhKudQtK2qjZfeecUZEC", "price": 1.653e-05, "liq_usd": 7194}
 {"seq": 738, "ts": 1797011388.3, "time": "17:49:48", "kind": "FILTER", "symbol": "ZECSNARK", "msg": "liquidity $7,194 < $15,000", "token": "PEmqhnpud6tJTzQzPPa2aTAWhKudQtK2qjZfeecUZEC"}
+{"seq": 739, "ts": 1797011773.6, "time": "17:56:13", "kind": "SETUP", "symbol": "BULLISH", "msg": "volume surge x3.9 (m5 $7,605)", "token": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump", "price": 2.005e-06, "liq_usd": 1982}
+{"seq": 740, "ts": 1797011773.6, "time": "17:56:13", "kind": "FILTER", "symbol": "BULLISH", "msg": "liquidity $1,982 < $15,000", "token": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump"}
+{"seq": 741, "ts": 1797011824.5, "time": "17:57:04", "kind": "SETUP", "symbol": "hako", "msg": "new pair (age 10m)", "token": "WKiHxdYB39fD2aMqdjCAZ9baytoPF2BLiErBXZ3pump", "price": 1.216e-05, "liq_usd": 0}
+{"seq": 742, "ts": 1797011824.5, "time": "17:57:04", "kind": "FILTER", "symbol": "hako", "msg": "liquidity $0 < $15,000", "token": "WKiHxdYB39fD2aMqdjCAZ9baytoPF2BLiErBXZ3pump"}
+{"seq": 743, "ts": 1797011840.2, "time": "17:57:20", "kind": "PASS", "symbol": "PUNCH", "msg": "no breakout above 1h high within 30m", "token": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc"}
