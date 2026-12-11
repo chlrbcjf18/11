@@ -772,3 +772,9 @@
 {"seq": 772, "ts": 1797016698.9, "time": "19:18:18", "kind": "FILTER", "symbol": "https", "msg": "top10 holders 53.4% > 35%", "token": "9ZE8uWVPFPgSeVurGsp9HYUyQxBZn6FQc7Y3iXtNpump"}
 {"seq": 773, "ts": 1797016999.5, "time": "19:23:19", "kind": "SETUP", "symbol": "Rent", "msg": "new pair (age 58m)", "token": "6vod8N7zFykjRmtX1SCGnaDoavXRnTdNjQ9HG8v5pump", "price": 1.9e-05, "liq_usd": 7828}
 {"seq": 774, "ts": 1797016999.5, "time": "19:23:19", "kind": "FILTER", "symbol": "Rent", "msg": "liquidity $7,828 < $15,000", "token": "6vod8N7zFykjRmtX1SCGnaDoavXRnTdNjQ9HG8v5pump"}
+{"seq": 775, "ts": 1797017539.3, "time": "19:32:19", "kind": "SETUP", "symbol": "hako", "msg": "volume surge x3.2 (m5 $4,021)", "token": "WKiHxdYB39fD2aMqdjCAZ9baytoPF2BLiErBXZ3pump", "price": 8.8e-06, "liq_usd": 4950}
+{"seq": 776, "ts": 1797017539.3, "time": "19:32:19", "kind": "FILTER", "symbol": "hako", "msg": "liquidity $4,950 < $15,000", "token": "WKiHxdYB39fD2aMqdjCAZ9baytoPF2BLiErBXZ3pump"}
+{"seq": 777, "ts": 1797017854.5, "time": "19:37:34", "kind": "SETUP", "symbol": "N878UP", "msg": "new pair (age 5m); volume surge x10.6 (m5 $30,797)", "token": "GmaoG7kfzQiq9XJFiqwuKGvsbKQrkNTbCm2xVdBpump", "price": 3.074e-05, "liq_usd": 10196}
+{"seq": 778, "ts": 1797017854.5, "time": "19:37:34", "kind": "FILTER", "symbol": "N878UP", "msg": "liquidity $10,196 < $15,000", "token": "GmaoG7kfzQiq9XJFiqwuKGvsbKQrkNTbCm2xVdBpump"}
+{"seq": 779, "ts": 1797017879.9, "time": "19:37:59", "kind": "SETUP", "symbol": "CBUCKS", "msg": "volume surge x8.4 (m5 $3,005)", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "price": 0.002576, "liq_usd": 184016}
+{"seq": 780, "ts": 1797017879.9, "time": "19:37:59", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
