@@ -496,3 +496,6 @@
 {"seq": 496, "ts": 1796960503.6, "time": "03:41:43", "kind": "FILTER", "symbol": "HOOKED", "msg": "liquidity $0 < $15,000", "token": "6kUiz67vqqj1eD5fr4nmaE7NwWjeWJWDPyp98PEfhook"}
 {"seq": 497, "ts": 1796960868.2, "time": "03:47:48", "kind": "SETUP", "symbol": "DOGEMAS", "msg": "new pair (age 11m)", "token": "NVq5xhdeC2G6hfp5Lz9P3iS9buzLepRbKgtQ9aApump", "price": 1.066e-05, "liq_usd": 0}
 {"seq": 498, "ts": 1796960868.2, "time": "03:47:48", "kind": "FILTER", "symbol": "DOGEMAS", "msg": "liquidity $0 < $15,000", "token": "NVq5xhdeC2G6hfp5Lz9P3iS9buzLepRbKgtQ9aApump"}
+{"seq": 499, "ts": 1796961375.1, "time": "03:56:15", "kind": "SETUP", "symbol": "PUMPCHAN", "msg": "volume surge x5.2 (m5 $6,226)", "token": "2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump", "price": 9.661e-05, "liq_usd": 28237}
+{"seq": 500, "ts": 1796961406.2, "time": "03:56:46", "kind": "SETUP", "symbol": "SKETCHY", "msg": "volume surge x4.9 (m5 $20,565)", "token": "GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV", "price": 2.684e-05, "liq_usd": 0}
+{"seq": 501, "ts": 1796961406.2, "time": "03:56:46", "kind": "FILTER", "symbol": "SKETCHY", "msg": "liquidity $0 < $15,000", "token": "GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV"}
