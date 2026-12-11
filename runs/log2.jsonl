@@ -617,3 +617,7 @@
 {"seq": 617, "ts": 1796988970.4, "time": "11:36:10", "kind": "SETUP", "symbol": "feels", "msg": "volume surge x3.7 (m5 $3,994)", "token": "AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump", "price": 1.311e-05, "liq_usd": 0}
 {"seq": 618, "ts": 1796988970.4, "time": "11:36:10", "kind": "FILTER", "symbol": "feels", "msg": "liquidity $0 < $15,000", "token": "AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump"}
 {"seq": 619, "ts": 1796989201.0, "time": "11:40:01", "kind": "SETUP", "symbol": "パンチ", "msg": "volume surge x3.2 (m5 $57,097)", "token": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump", "price": 0.0001243, "liq_usd": 25162}
+{"seq": 620, "ts": 1796989443.6, "time": "11:44:03", "kind": "SETUP", "symbol": "PETA", "msg": "new pair (age 50m)", "token": "KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump", "price": 1.622e-05, "liq_usd": 0}
+{"seq": 621, "ts": 1796989443.6, "time": "11:44:03", "kind": "FILTER", "symbol": "PETA", "msg": "liquidity $0 < $15,000", "token": "KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump"}
+{"seq": 622, "ts": 1796989633.5, "time": "11:47:13", "kind": "SETUP", "symbol": "AICOIN", "msg": "new pair (age 5m); volume surge x12.0 (m5 $26,181)", "token": "257qxKG2zw5tViRoR8WuitcBbeK8uw2p4Z2cR83mpump", "price": 9.823e-06, "liq_usd": 0}
+{"seq": 623, "ts": 1796989633.5, "time": "11:47:13", "kind": "FILTER", "symbol": "AICOIN", "msg": "liquidity $0 < $15,000", "token": "257qxKG2zw5tViRoR8WuitcBbeK8uw2p4Z2cR83mpump"}
