@@ -512,3 +512,9 @@
 {"seq": 512, "ts": 1796964765.8, "time": "04:52:45", "kind": "FILTER", "symbol": "CALL", "msg": "liquidity $0 < $15,000", "token": "DAxAKKtriLDmaSpUH7XkokarcAS18FwHP53MaZDzpump"}
 {"seq": 513, "ts": 1796964933.2, "time": "04:55:33", "kind": "SETUP", "symbol": "keith", "msg": "new pair (age 5m); volume surge x12.0 (m5 $48,965)", "token": "jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump", "price": 2.864e-05, "liq_usd": 10257}
 {"seq": 514, "ts": 1796964933.2, "time": "04:55:33", "kind": "FILTER", "symbol": "keith", "msg": "liquidity $10,257 < $15,000", "token": "jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump"}
+{"seq": 515, "ts": 1796965308.5, "time": "05:01:48", "kind": "SETUP", "symbol": "CBUCKS", "msg": "volume surge x7.2 (m5 $3,892)", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "price": 0.002798, "liq_usd": 191821}
+{"seq": 516, "ts": 1796965308.5, "time": "05:01:48", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
+{"seq": 517, "ts": 1796965557.6, "time": "05:05:57", "kind": "SETUP", "symbol": "memecoins", "msg": "volume surge x7.6 (m5 $31,874)", "token": "BvTp29eLk6MM3WqfdVfdtD1uoknkNM2joRfMPwUopump", "price": 1.558e-05, "liq_usd": 0}
+{"seq": 518, "ts": 1796965557.6, "time": "05:05:57", "kind": "FILTER", "symbol": "memecoins", "msg": "liquidity $0 < $15,000", "token": "BvTp29eLk6MM3WqfdVfdtD1uoknkNM2joRfMPwUopump"}
+{"seq": 519, "ts": 1796965806.1, "time": "05:10:06", "kind": "SETUP", "symbol": "MOONCAT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $10,100)", "token": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a", "price": 3.404e-05, "liq_usd": 14355}
+{"seq": 520, "ts": 1796965806.1, "time": "05:10:06", "kind": "FILTER", "symbol": "MOONCAT", "msg": "liquidity $14,355 < $15,000", "token": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a"}
