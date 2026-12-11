@@ -415,3 +415,5 @@
 {"seq": 415, "ts": 1796947310.0, "time": "00:01:50", "kind": "SETUP", "symbol": "CLAVTOSHI", "msg": "new pair (age 22m)", "token": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump", "price": 0.0005219, "liq_usd": 58871}
 {"seq": 416, "ts": 1796947310.0, "time": "00:01:50", "kind": "FILTER", "symbol": "CLAVTOSHI", "msg": "LP lock 79.6% < 80.0%", "token": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump"}
 {"seq": 417, "ts": 1796947484.7, "time": "00:04:44", "kind": "SETUP", "symbol": "bitchat", "msg": "new pair (age 5m); volume surge x11.6 (m5 $320,255)", "token": "FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump", "price": 5.188e-05, "liq_usd": 18697}
+{"seq": 418, "ts": 1796948242.6, "time": "00:17:22", "kind": "SETUP", "symbol": "VOICES", "msg": "volume surge x3.7 (m5 $6,950)", "token": "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices", "price": 9.416e-06, "liq_usd": 0}
+{"seq": 419, "ts": 1796948242.6, "time": "00:17:22", "kind": "FILTER", "symbol": "VOICES", "msg": "liquidity $0 < $15,000", "token": "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices"}
