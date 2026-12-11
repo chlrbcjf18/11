@@ -757,3 +757,10 @@
 {"seq": 757, "ts": 1797014728.1, "time": "18:45:28", "kind": "FILTER", "symbol": "PUMPY", "msg": "liquidity $0 < $15,000", "token": "2EUTWoPgA3DSso2BT3D67yjSmprPoXTc8JNiuAp3pump"}
 {"seq": 758, "ts": 1797015069.2, "time": "18:51:09", "kind": "SETUP", "symbol": "ENSHRINC", "msg": "new pair (age 8m); volume surge x5.6 (m5 $5,655)", "token": "8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump", "price": 8.53e-06, "liq_usd": 0}
 {"seq": 759, "ts": 1797015069.2, "time": "18:51:09", "kind": "FILTER", "symbol": "ENSHRINC", "msg": "liquidity $0 < $15,000", "token": "8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump"}
+{"seq": 760, "ts": 1797015094.7, "time": "18:51:34", "kind": "SETUP", "symbol": "PILLED", "msg": "new pair (age 5m); volume surge x12.0 (m5 $38,642)", "token": "6dTKDFsgGjXqq4BHRaAs4CTpUk4yhDhNY6nQXBE9pump", "price": 4.158e-06, "liq_usd": 0}
+{"seq": 761, "ts": 1797015094.7, "time": "18:51:34", "kind": "FILTER", "symbol": "PILLED", "msg": "liquidity $0 < $15,000", "token": "6dTKDFsgGjXqq4BHRaAs4CTpUk4yhDhNY6nQXBE9pump"}
+{"seq": 762, "ts": 1797015380.2, "time": "18:56:20", "kind": "SETUP", "symbol": "Goatcoin", "msg": "volume surge x3.1 (m5 $4,592)", "token": "2Suf6f452Qp92RFDJJz2yLi3ZPPYNNtYZHNPPpGRpump", "price": 9.858e-06, "liq_usd": 0}
+{"seq": 763, "ts": 1797015380.2, "time": "18:56:20", "kind": "FILTER", "symbol": "Goatcoin", "msg": "liquidity $0 < $15,000", "token": "2Suf6f452Qp92RFDJJz2yLi3ZPPYNNtYZHNPPpGRpump"}
+{"seq": 764, "ts": 1797015431.1, "time": "18:57:11", "kind": "PASS", "symbol": "DSP", "msg": "no breakout above 1h high within 30m", "token": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid"}
+{"seq": 765, "ts": 1797015436.2, "time": "18:57:16", "kind": "SETUP", "symbol": "TWOPILLS", "msg": "new pair (age 5m); volume surge x10.8 (m5 $35,304)", "token": "F733DQhjzBkAygjJiAisVXvKa3uRjBxUTNzit2fTpiLL", "price": 6.752e-06, "liq_usd": 0}
+{"seq": 766, "ts": 1797015436.2, "time": "18:57:16", "kind": "FILTER", "symbol": "TWOPILLS", "msg": "liquidity $0 < $15,000", "token": "F733DQhjzBkAygjJiAisVXvKa3uRjBxUTNzit2fTpiLL"}
