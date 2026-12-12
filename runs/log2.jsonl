@@ -1112,3 +1112,7 @@
 {"seq": 1112, "ts": 1797083724.6, "time": "13:55:24", "kind": "FILTER", "symbol": "HASHCASH", "msg": "liquidity $0 < $15,000", "token": "GKBD8NT7Qf1poz5Q358DCFrMr3UBv4vE2gKfPFWKETCH"}
 {"seq": 1113, "ts": 1797084723.1, "time": "14:12:03", "kind": "PASS", "symbol": "hacked", "msg": "no breakout above 1h high within 30m", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump"}
 {"seq": 1114, "ts": 1797085488.2, "time": "14:24:48", "kind": "SETUP", "symbol": "wizardcat", "msg": "volume surge x5.4 (m5 $3,009)", "token": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "price": 5.439e-05, "liq_usd": 15018}
+{"seq": 1115, "ts": 1797086076.7, "time": "14:34:36", "kind": "SETUP", "symbol": "PVE", "msg": "new pair (age 30m)", "token": "6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump", "price": 1.327e-05, "liq_usd": 0}
+{"seq": 1116, "ts": 1797086076.7, "time": "14:34:36", "kind": "FILTER", "symbol": "PVE", "msg": "liquidity $0 < $15,000", "token": "6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump"}
+{"seq": 1117, "ts": 1797086264.4, "time": "14:37:44", "kind": "SETUP", "symbol": "BSP", "msg": "volume surge x5.2 (m5 $10,297)", "token": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump", "price": 4.252e-05, "liq_usd": 12570}
+{"seq": 1118, "ts": 1797086264.4, "time": "14:37:44", "kind": "FILTER", "symbol": "BSP", "msg": "liquidity $12,570 < $15,000", "token": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump"}
