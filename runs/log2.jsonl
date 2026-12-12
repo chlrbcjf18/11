@@ -881,3 +881,9 @@
 {"seq": 881, "ts": 1797033856.0, "time": "00:04:15", "kind": "SETUP", "symbol": "SATCAT", "msg": "new pair (age 10m)", "token": "7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump", "price": 0.0003309, "liq_usd": 36799}
 {"seq": 882, "ts": 1797033918.0, "time": "00:05:17", "kind": "SETUP", "symbol": "Crypto", "msg": "new pair (age 10m)", "token": "C93gFjfebtG6RxSkMDcQo9pwnG6qHF4RfEt5axGEpump", "price": 6.463e-06, "liq_usd": 0}
 {"seq": 883, "ts": 1797033918.0, "time": "00:05:17", "kind": "FILTER", "symbol": "Crypto", "msg": "liquidity $0 < $15,000", "token": "C93gFjfebtG6RxSkMDcQo9pwnG6qHF4RfEt5axGEpump"}
+{"seq": 884, "ts": 1797034702.4, "time": "00:18:22", "kind": "SETUP", "symbol": "ASI", "msg": "volume surge x3.0 (m5 $5,420)", "token": "BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE", "price": 3.45e-05, "liq_usd": 12461}
+{"seq": 885, "ts": 1797034702.4, "time": "00:18:22", "kind": "FILTER", "symbol": "ASI", "msg": "liquidity $12,461 < $15,000", "token": "BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE"}
+{"seq": 886, "ts": 1797034733.0, "time": "00:18:52", "kind": "SETUP", "symbol": "Glyph", "msg": "volume surge x3.3 (m5 $8,015)", "token": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD", "price": 2.645e-05, "liq_usd": 0}
+{"seq": 887, "ts": 1797034733.0, "time": "00:18:52", "kind": "FILTER", "symbol": "Glyph", "msg": "liquidity $0 < $15,000", "token": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD"}
+{"seq": 888, "ts": 1797034906.2, "time": "00:21:46", "kind": "SETUP", "symbol": "CBUCKS", "msg": "volume surge x5.5 (m5 $3,385)", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "price": 0.002297, "liq_usd": 173713}
+{"seq": 889, "ts": 1797034906.2, "time": "00:21:46", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
