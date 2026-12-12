@@ -1030,3 +1030,7 @@
 {"seq": 1030, "ts": 1797063388.3, "time": "08:16:28", "kind": "FILTER", "symbol": "EZRA", "msg": "liquidity $0 < $15,000", "token": "Fg6UzMhC9FQkPZijnBScDHLQMNgM4vPoDJkvpem32SNa"}
 {"seq": 1031, "ts": 1797063500.4, "time": "08:18:20", "kind": "SETUP", "symbol": "WDOG", "msg": "new pair (age 19m)", "token": "2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ", "price": 2.195e-05, "liq_usd": 8560}
 {"seq": 1032, "ts": 1797063500.4, "time": "08:18:20", "kind": "FILTER", "symbol": "WDOG", "msg": "liquidity $8,560 < $15,000", "token": "2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ"}
+{"seq": 1033, "ts": 1797064181.8, "time": "08:29:41", "kind": "SETUP", "symbol": "ezra", "msg": "new pair (age 10m); volume surge x6.5 (m5 $21,604)", "token": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump", "price": 1.153e-05, "liq_usd": 0}
+{"seq": 1034, "ts": 1797064181.8, "time": "08:29:41", "kind": "FILTER", "symbol": "ezra", "msg": "liquidity $0 < $15,000", "token": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump"}
+{"seq": 1035, "ts": 1797064303.8, "time": "08:31:43", "kind": "SETUP", "symbol": "SIPHON", "msg": "new pair (age 15m)", "token": "HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN", "price": 7.323e-06, "liq_usd": 0}
+{"seq": 1036, "ts": 1797064303.8, "time": "08:31:43", "kind": "FILTER", "symbol": "SIPHON", "msg": "liquidity $0 < $15,000", "token": "HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN"}
