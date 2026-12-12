@@ -1034,3 +1034,5 @@
 {"seq": 1034, "ts": 1797064181.8, "time": "08:29:41", "kind": "FILTER", "symbol": "ezra", "msg": "liquidity $0 < $15,000", "token": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump"}
 {"seq": 1035, "ts": 1797064303.8, "time": "08:31:43", "kind": "SETUP", "symbol": "SIPHON", "msg": "new pair (age 15m)", "token": "HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN", "price": 7.323e-06, "liq_usd": 0}
 {"seq": 1036, "ts": 1797064303.8, "time": "08:31:43", "kind": "FILTER", "symbol": "SIPHON", "msg": "liquidity $0 < $15,000", "token": "HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN"}
+{"seq": 1037, "ts": 1797064634.7, "time": "08:37:14", "kind": "SETUP", "symbol": "CLOUT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $6,614)", "token": "bSttLDcmBavshL5K8KwpAH2Qi4Wum1ka3XdW1kspump", "price": 6.057e-06, "liq_usd": 0}
+{"seq": 1038, "ts": 1797064634.7, "time": "08:37:14", "kind": "FILTER", "symbol": "CLOUT", "msg": "liquidity $0 < $15,000", "token": "bSttLDcmBavshL5K8KwpAH2Qi4Wum1ka3XdW1kspump"}
