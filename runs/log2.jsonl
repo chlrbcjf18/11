@@ -1118,3 +1118,5 @@
 {"seq": 1118, "ts": 1797086264.4, "time": "14:37:44", "kind": "FILTER", "symbol": "BSP", "msg": "liquidity $12,570 < $15,000", "token": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump"}
 {"seq": 1119, "ts": 1797087014.7, "time": "14:50:14", "kind": "SETUP", "symbol": "LP", "msg": "new pair (age 5m); volume surge x12.0 (m5 $42,736)", "token": "FEEAbot25ksvqJZcT2UWaRYKDmAUzLPT7G4ocj8sbmLP", "price": 5.801e-06, "liq_usd": 0}
 {"seq": 1120, "ts": 1797087014.7, "time": "14:50:14", "kind": "FILTER", "symbol": "LP", "msg": "liquidity $0 < $15,000", "token": "FEEAbot25ksvqJZcT2UWaRYKDmAUzLPT7G4ocj8sbmLP"}
+{"seq": 1121, "ts": 1797087288.2, "time": "14:54:48", "kind": "PASS", "symbol": "wizardcat", "msg": "no breakout above 1h high within 30m", "token": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump"}
+{"seq": 1122, "ts": 1797087739.5, "time": "15:02:19", "kind": "SETUP", "symbol": "Poppy", "msg": "volume surge x3.6 (m5 $4,512)", "token": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "price": 0.0001489, "liq_usd": 31341}
