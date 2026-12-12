@@ -932,3 +932,6 @@
 {"seq": 932, "ts": 1797042932.8, "time": "02:35:32", "kind": "PASS", "symbol": "CLAVICULAR", "msg": "no breakout above 1h high within 30m", "token": "B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump"}
 {"seq": 933, "ts": 1797043934.0, "time": "02:52:13", "kind": "SETUP", "symbol": "TRUMP", "msg": "new pair (age 5m); volume surge x12.0 (m5 $119,120)", "token": "X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump", "price": 1.22e-05, "liq_usd": 6297}
 {"seq": 934, "ts": 1797043934.0, "time": "02:52:13", "kind": "FILTER", "symbol": "TRUMP", "msg": "liquidity $6,297 < $15,000", "token": "X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump"}
+{"seq": 935, "ts": 1797044060.9, "time": "02:54:20", "kind": "SETUP", "symbol": "ELON", "msg": "new pair (age 21m)", "token": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump", "price": 6.416e-05, "liq_usd": 15467}
+{"seq": 936, "ts": 1797044438.9, "time": "03:00:38", "kind": "SETUP", "symbol": "Hamunigiri", "msg": "volume surge x6.3 (m5 $3,200)", "token": "8QopQTKF7BQtWDofFKPk9VFy5XKPz4zFu6DRoBaWuoxS", "price": 1.96e-05, "liq_usd": 0}
+{"seq": 937, "ts": 1797044438.9, "time": "03:00:38", "kind": "FILTER", "symbol": "Hamunigiri", "msg": "liquidity $0 < $15,000", "token": "8QopQTKF7BQtWDofFKPk9VFy5XKPz4zFu6DRoBaWuoxS"}
