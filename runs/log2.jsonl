@@ -1079,3 +1079,5 @@
 {"seq": 1079, "ts": 1797076117.6, "time": "11:48:37", "kind": "FILTER", "symbol": "JACK", "msg": "liquidity $0 < $15,000", "token": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack"}
 {"seq": 1080, "ts": 1797076365.3, "time": "11:52:45", "kind": "SETUP", "symbol": "POLAR", "msg": "new pair (age 14m); volume surge x4.3 (m5 $4,228)", "token": "CHPwegdaXmUrVkDCJayqHkShwjmUAd7WhdFdzw1fWw4Q", "price": 8.469e-06, "liq_usd": 0}
 {"seq": 1081, "ts": 1797076365.3, "time": "11:52:45", "kind": "FILTER", "symbol": "POLAR", "msg": "liquidity $0 < $15,000", "token": "CHPwegdaXmUrVkDCJayqHkShwjmUAd7WhdFdzw1fWw4Q"}
+{"seq": 1082, "ts": 1797077316.3, "time": "12:08:36", "kind": "SETUP", "symbol": "toshi", "msg": "new pair (age 8m)", "token": "28jV4nT4EcoXZe7Q2bM7eUuW7g6xBpACoRAiqwWepump", "price": 4.147e-06, "liq_usd": 0}
+{"seq": 1083, "ts": 1797077316.3, "time": "12:08:36", "kind": "FILTER", "symbol": "toshi", "msg": "liquidity $0 < $15,000", "token": "28jV4nT4EcoXZe7Q2bM7eUuW7g6xBpACoRAiqwWepump"}
