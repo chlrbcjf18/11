@@ -877,3 +877,4 @@
 {"seq": 877, "ts": 1797032381.7, "time": "23:39:41", "kind": "FILTER", "symbol": "cncbunni", "msg": "liquidity $9,670 < $15,000", "token": "8nH58gG6D4UXWdEtjp9Vt58y8MQPzSyafYnVPEC3ADBK"}
 {"seq": 878, "ts": 1797033082.1, "time": "23:51:22", "kind": "SETUP", "symbol": "CALYPSO", "msg": "new pair (age 57m)", "token": "6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b", "price": 2.258e-05, "liq_usd": 8718}
 {"seq": 879, "ts": 1797033082.1, "time": "23:51:22", "kind": "FILTER", "symbol": "CALYPSO", "msg": "liquidity $8,718 < $15,000", "token": "6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b"}
+{"seq": 880, "ts": 1797033447.8, "time": "23:57:27", "kind": "SETUP", "symbol": "CRYPTO", "msg": "new pair (age 9m)", "token": "CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS", "price": 7.584e-05, "liq_usd": 18292}
