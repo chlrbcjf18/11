@@ -1037,3 +1037,7 @@
 {"seq": 1037, "ts": 1797064634.7, "time": "08:37:14", "kind": "SETUP", "symbol": "CLOUT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $6,614)", "token": "bSttLDcmBavshL5K8KwpAH2Qi4Wum1ka3XdW1kspump", "price": 6.057e-06, "liq_usd": 0}
 {"seq": 1038, "ts": 1797064634.7, "time": "08:37:14", "kind": "FILTER", "symbol": "CLOUT", "msg": "liquidity $0 < $15,000", "token": "bSttLDcmBavshL5K8KwpAH2Qi4Wum1ka3XdW1kspump"}
 {"seq": 1039, "ts": 1797065051.5, "time": "08:44:11", "kind": "PASS", "symbol": "Chadmas", "msg": "no breakout above 1h high within 30m", "token": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump"}
+{"seq": 1040, "ts": 1797065891.0, "time": "08:58:10", "kind": "SETUP", "symbol": "PERPS", "msg": "volume surge x6.9 (m5 $3,206)", "token": "HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k", "price": 1.574e-05, "liq_usd": 0}
+{"seq": 1041, "ts": 1797065891.0, "time": "08:58:10", "kind": "FILTER", "symbol": "PERPS", "msg": "liquidity $0 < $15,000", "token": "HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k"}
+{"seq": 1042, "ts": 1797065952.0, "time": "08:59:11", "kind": "SETUP", "symbol": "MM", "msg": "volume surge x3.1 (m5 $9,593)", "token": "AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump", "price": 2.372e-05, "liq_usd": 9372}
+{"seq": 1043, "ts": 1797065952.0, "time": "08:59:11", "kind": "FILTER", "symbol": "MM", "msg": "liquidity $9,372 < $15,000", "token": "AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump"}
