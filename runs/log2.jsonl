@@ -1023,3 +1023,5 @@
 {"seq": 1023, "ts": 1797062196.6, "time": "07:56:36", "kind": "FILTER", "symbol": "GAS", "msg": "liquidity $0 < $15,000", "token": "AUY2ErFbmapMzZX7YRn51iGCENzvZmmpd6aYCgUpump"}
 {"seq": 1024, "ts": 1797062247.4, "time": "07:57:27", "kind": "SETUP", "symbol": "DRUM", "msg": "new pair (age 5m); volume surge x9.1 (m5 $13,457)", "token": "DqZZwgbrnEfNrkrZoGQF99YpgNUTR8DbPgtSNJMGpump", "price": 6.598e-06, "liq_usd": 0}
 {"seq": 1025, "ts": 1797062247.4, "time": "07:57:27", "kind": "FILTER", "symbol": "DRUM", "msg": "liquidity $0 < $15,000", "token": "DqZZwgbrnEfNrkrZoGQF99YpgNUTR8DbPgtSNJMGpump"}
+{"seq": 1026, "ts": 1797062684.9, "time": "08:04:44", "kind": "SETUP", "symbol": "bnbxrpsola", "msg": "volume surge x3.8 (m5 $3,084)", "token": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V", "price": 2.555e-05, "liq_usd": 10944}
+{"seq": 1027, "ts": 1797062684.9, "time": "08:04:44", "kind": "FILTER", "symbol": "bnbxrpsola", "msg": "liquidity $10,944 < $15,000", "token": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V"}
