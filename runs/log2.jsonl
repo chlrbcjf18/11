@@ -948,3 +948,9 @@
 {"seq": 948, "ts": 1797045800.4, "time": "03:23:20", "kind": "FILTER", "symbol": "PERPS", "msg": "liquidity $0 < $15,000", "token": "HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k"}
 {"seq": 949, "ts": 1797046236.3, "time": "03:30:36", "kind": "SETUP", "symbol": "Pedo", "msg": "new pair (age 7m); volume surge x3.9 (m5 $40,008)", "token": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump", "price": 3.15e-06, "liq_usd": 3531}
 {"seq": 950, "ts": 1797046236.3, "time": "03:30:36", "kind": "FILTER", "symbol": "Pedo", "msg": "liquidity $3,531 < $15,000", "token": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump"}
+{"seq": 951, "ts": 1797046591.3, "time": "03:36:31", "kind": "PASS", "symbol": "hacked", "msg": "no breakout above 1h high within 30m", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump"}
+{"seq": 952, "ts": 1797046768.6, "time": "03:39:28", "kind": "SETUP", "symbol": "CBUCKS", "msg": "volume surge x3.1 (m5 $3,249)", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "price": 0.002291, "liq_usd": 173556}
+{"seq": 953, "ts": 1797046768.6, "time": "03:39:28", "kind": "FILTER", "symbol": "CBUCKS", "msg": "top holder 12.3% > 10%", "token": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump"}
+{"seq": 954, "ts": 1797046825.1, "time": "03:40:25", "kind": "SETUP", "symbol": "Gomer", "msg": "new pair (age 14m)", "token": "VmLWTrsGcBbecfkGwp37i8spRWNpnSEui8GPcJypump", "price": 1.409e-05, "liq_usd": 0}
+{"seq": 955, "ts": 1797046825.1, "time": "03:40:25", "kind": "FILTER", "symbol": "Gomer", "msg": "liquidity $0 < $15,000", "token": "VmLWTrsGcBbecfkGwp37i8spRWNpnSEui8GPcJypump"}
+{"seq": 956, "ts": 1797046885.8, "time": "03:41:25", "kind": "SETUP", "symbol": "MoonPepe", "msg": "new pair (age 9m)", "token": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump", "price": 0.0005569, "liq_usd": 47947}
