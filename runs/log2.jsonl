@@ -1008,3 +1008,10 @@
 {"seq": 1008, "ts": 1797057907.2, "time": "06:45:07", "kind": "FILTER", "symbol": "Hamunigiri", "msg": "liquidity $8,071 < $15,000", "token": "8QopQTKF7BQtWDofFKPk9VFy5XKPz4zFu6DRoBaWuoxS"}
 {"seq": 1009, "ts": 1797058625.7, "time": "06:57:05", "kind": "SETUP", "symbol": "SHLONG", "msg": "new pair (age 5m); volume surge x12.0 (m5 $52,998)", "token": "9rxxMKAjfwXG4KZc793Vb4yHEbvSUqtTn7i4HH3bHUGE", "price": 2.645e-05, "liq_usd": 9869}
 {"seq": 1010, "ts": 1797058625.7, "time": "06:57:05", "kind": "FILTER", "symbol": "SHLONG", "msg": "liquidity $9,869 < $15,000", "token": "9rxxMKAjfwXG4KZc793Vb4yHEbvSUqtTn7i4HH3bHUGE"}
+{"seq": 1011, "ts": 1797060265.2, "time": "07:24:25", "kind": "SETUP", "symbol": "hacked", "msg": "volume surge x4.3 (m5 $3,355)", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "price": 0.000182, "liq_usd": 29888}
+{"seq": 1012, "ts": 1797060271.4, "time": "07:24:31", "kind": "SETUP", "symbol": "MM", "msg": "new pair (age 16m)", "token": "AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump", "price": 3.806e-05, "liq_usd": 11749}
+{"seq": 1013, "ts": 1797060271.4, "time": "07:24:31", "kind": "FILTER", "symbol": "MM", "msg": "liquidity $11,749 < $15,000", "token": "AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump"}
+{"seq": 1014, "ts": 1797060454.7, "time": "07:27:34", "kind": "SETUP", "symbol": "RELAY", "msg": "new pair (age 7m); volume surge x5.0 (m5 $3,593)", "token": "6ASqqJjxJo769d7qB4iacKUCsiC5PFMHJeqd3AnUpump", "price": 6.497e-06, "liq_usd": 0}
+{"seq": 1015, "ts": 1797060454.7, "time": "07:27:34", "kind": "FILTER", "symbol": "RELAY", "msg": "liquidity $0 < $15,000", "token": "6ASqqJjxJo769d7qB4iacKUCsiC5PFMHJeqd3AnUpump"}
+{"seq": 1016, "ts": 1797060714.4, "time": "07:31:54", "kind": "SETUP", "symbol": "MM", "msg": "new pair (age 5m); volume surge x12.0 (m5 $46,329)", "token": "6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM", "price": 8.872e-06, "liq_usd": 0}
+{"seq": 1017, "ts": 1797060714.4, "time": "07:31:54", "kind": "FILTER", "symbol": "MM", "msg": "liquidity $0 < $15,000", "token": "6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM"}
