@@ -1252,3 +1252,9 @@
 {"seq": 1252, "ts": 1797113971.3, "time": "22:19:31", "kind": "FILTER", "symbol": "David", "msg": "liquidity $7,970 < $15,000", "token": "Fb84piiyeXFTqFXfwZtM4tfYKYbnEGAXquADmqXgN5tN"}
 {"seq": 1253, "ts": 1797114114.9, "time": "22:21:54", "kind": "SETUP", "symbol": "TOPBLAST", "msg": "new pair (age 5m); volume surge x12.0 (m5 $29,205)", "token": "YafWhjzR5mFLr4A26Dr26uCfFm7MRWXncfLSKTjpump", "price": 2.185e-06, "liq_usd": 0}
 {"seq": 1254, "ts": 1797114114.9, "time": "22:21:54", "kind": "FILTER", "symbol": "TOPBLAST", "msg": "liquidity $0 < $15,000", "token": "YafWhjzR5mFLr4A26Dr26uCfFm7MRWXncfLSKTjpump"}
+{"seq": 1255, "ts": 1797114243.3, "time": "22:24:03", "kind": "SETUP", "symbol": "Bottled", "msg": "new pair (age 25m); volume surge x3.2 (m5 $12,640)", "token": "5swEmq89p65FCWoma59GCzuUpvQJWa6jDn8ap6y2pump", "price": 6.678e-06, "liq_usd": 0}
+{"seq": 1256, "ts": 1797114243.3, "time": "22:24:03", "kind": "FILTER", "symbol": "Bottled", "msg": "liquidity $0 < $15,000", "token": "5swEmq89p65FCWoma59GCzuUpvQJWa6jDn8ap6y2pump"}
+{"seq": 1257, "ts": 1797114653.5, "time": "22:30:53", "kind": "SETUP", "symbol": "PUMPBEAT", "msg": "new pair (age 8m)", "token": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump", "price": 0.0002408, "liq_usd": 31092}
+{"seq": 1258, "ts": 1797114653.5, "time": "22:30:53", "kind": "FILTER", "symbol": "PUMPBEAT", "msg": "top10 holders 40.4% > 35%", "token": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump"}
+{"seq": 1259, "ts": 1797114715.8, "time": "22:31:55", "kind": "SETUP", "symbol": "TITHES", "msg": "new pair (age 27m)", "token": "4QDpc627Fuc6VkhQQEcNyt1HePysfT4uWvk3BXtithES", "price": 1.619e-05, "liq_usd": 0}
+{"seq": 1260, "ts": 1797114715.8, "time": "22:31:55", "kind": "FILTER", "symbol": "TITHES", "msg": "liquidity $0 < $15,000", "token": "4QDpc627Fuc6VkhQQEcNyt1HePysfT4uWvk3BXtithES"}
