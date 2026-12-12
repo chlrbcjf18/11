@@ -996,3 +996,5 @@
 {"seq": 996, "ts": 1797053955.8, "time": "05:39:15", "kind": "FILTER", "symbol": "PUMPBEANS", "msg": "liquidity $0 < $15,000", "token": "76hyyDxwGL8fmvVESXu4n6sjLFGDP5uZcYpFHGLdpump"}
 {"seq": 997, "ts": 1797054032.2, "time": "05:40:32", "kind": "SETUP", "symbol": "Pablo", "msg": "new pair (age 12m)", "token": "9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump", "price": 1.749e-05, "liq_usd": 0}
 {"seq": 998, "ts": 1797054032.2, "time": "05:40:32", "kind": "FILTER", "symbol": "Pablo", "msg": "liquidity $0 < $15,000", "token": "9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump"}
+{"seq": 999, "ts": 1797055602.6, "time": "06:06:42", "kind": "SETUP", "symbol": "DUBS", "msg": "new pair (age 25m)", "token": "DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7", "price": 2.806e-05, "liq_usd": 8061}
+{"seq": 1000, "ts": 1797055602.6, "time": "06:06:42", "kind": "FILTER", "symbol": "DUBS", "msg": "liquidity $8,061 < $15,000", "token": "DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7"}
