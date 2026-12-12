@@ -1247,3 +1247,8 @@
 {"seq": 1247, "ts": 1797113092.8, "time": "22:04:52", "kind": "FILTER", "symbol": "DOGEMINER", "msg": "liquidity $0 < $15,000", "token": "HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump"}
 {"seq": 1248, "ts": 1797113154.4, "time": "22:05:54", "kind": "SETUP", "symbol": "strata", "msg": "new pair (age 11m)", "token": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump", "price": 1.743e-05, "liq_usd": 0}
 {"seq": 1249, "ts": 1797113154.4, "time": "22:05:54", "kind": "FILTER", "symbol": "strata", "msg": "liquidity $0 < $15,000", "token": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump"}
+{"seq": 1250, "ts": 1797113651.4, "time": "22:14:11", "kind": "SETUP", "symbol": "GAS", "msg": "new pair (age 59m)", "token": "6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump", "price": 0.0001223, "liq_usd": 23156}
+{"seq": 1251, "ts": 1797113971.3, "time": "22:19:31", "kind": "SETUP", "symbol": "David", "msg": "new pair (age 5m); volume surge x10.5 (m5 $4,180)", "token": "Fb84piiyeXFTqFXfwZtM4tfYKYbnEGAXquADmqXgN5tN", "price": 1.976e-05, "liq_usd": 7970}
+{"seq": 1252, "ts": 1797113971.3, "time": "22:19:31", "kind": "FILTER", "symbol": "David", "msg": "liquidity $7,970 < $15,000", "token": "Fb84piiyeXFTqFXfwZtM4tfYKYbnEGAXquADmqXgN5tN"}
+{"seq": 1253, "ts": 1797114114.9, "time": "22:21:54", "kind": "SETUP", "symbol": "TOPBLAST", "msg": "new pair (age 5m); volume surge x12.0 (m5 $29,205)", "token": "YafWhjzR5mFLr4A26Dr26uCfFm7MRWXncfLSKTjpump", "price": 2.185e-06, "liq_usd": 0}
+{"seq": 1254, "ts": 1797114114.9, "time": "22:21:54", "kind": "FILTER", "symbol": "TOPBLAST", "msg": "liquidity $0 < $15,000", "token": "YafWhjzR5mFLr4A26Dr26uCfFm7MRWXncfLSKTjpump"}
