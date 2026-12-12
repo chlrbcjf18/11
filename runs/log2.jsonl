@@ -1275,3 +1275,6 @@
 {"seq": 1275, "ts": 1797116767.7, "time": "23:06:07", "kind": "FILTER", "symbol": "OBBY", "msg": "liquidity $0 < $15,000", "token": "5FbxPPXoXHuqtP99LjzHY8aioVBbxdggyzda5Z1Tobby"}
 {"seq": 1276, "ts": 1797117463.8, "time": "23:17:43", "kind": "SETUP", "symbol": "CONCENTRIC", "msg": "volume surge x3.0 (m5 $124,558)", "token": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump", "price": 0.0004008, "liq_usd": 44036}
 {"seq": 1277, "ts": 1797117463.8, "time": "23:17:43", "kind": "FILTER", "symbol": "CONCENTRIC", "msg": "LP lock 76.5% < 80.0%", "token": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump"}
+{"seq": 1278, "ts": 1797118072.8, "time": "23:27:52", "kind": "SETUP", "symbol": "METH", "msg": "volume surge x3.7 (m5 $3,288)", "token": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH", "price": 7.384e-05, "liq_usd": 18559}
+{"seq": 1279, "ts": 1797118078.9, "time": "23:27:58", "kind": "SETUP", "symbol": "BEATCAT", "msg": "new pair (age 14m)", "token": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump", "price": 0.0005806, "liq_usd": 60589}
+{"seq": 1280, "ts": 1797118078.9, "time": "23:27:58", "kind": "FILTER", "symbol": "BEATCAT", "msg": "rug score 32 > 30.0", "token": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump"}
