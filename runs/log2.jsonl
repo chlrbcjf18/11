@@ -1148,3 +1148,7 @@
 {"seq": 1148, "ts": 1797095640.8, "time": "17:14:00", "kind": "SETUP", "symbol": "モエ", "msg": "volume surge x3.3 (m5 $8,029)", "token": "7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk", "price": 6.279e-05, "liq_usd": 16778}
 {"seq": 1149, "ts": 1797095697.6, "time": "17:14:57", "kind": "SETUP", "symbol": "Godball", "msg": "new pair (age 7m); volume surge x7.6 (m5 $22,582)", "token": "AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump", "price": 1.641e-05, "liq_usd": 0}
 {"seq": 1150, "ts": 1797095697.6, "time": "17:14:57", "kind": "FILTER", "symbol": "Godball", "msg": "liquidity $0 < $15,000", "token": "AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump"}
+{"seq": 1151, "ts": 1797096535.0, "time": "17:28:55", "kind": "SETUP", "symbol": "HERTZLINE", "msg": "new pair (age 15m)", "token": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump", "price": 1.995e-05, "liq_usd": 0}
+{"seq": 1152, "ts": 1797096535.0, "time": "17:28:55", "kind": "FILTER", "symbol": "HERTZLINE", "msg": "liquidity $0 < $15,000", "token": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump"}
+{"seq": 1153, "ts": 1797096657.6, "time": "17:30:57", "kind": "SETUP", "symbol": "HALF", "msg": "new pair (age 11m)", "token": "BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ", "price": 1.728e-05, "liq_usd": 0}
+{"seq": 1154, "ts": 1797096657.6, "time": "17:30:57", "kind": "FILTER", "symbol": "HALF", "msg": "liquidity $0 < $15,000", "token": "BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ"}
