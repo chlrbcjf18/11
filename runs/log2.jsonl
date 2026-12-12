@@ -1083,3 +1083,6 @@
 {"seq": 1083, "ts": 1797077316.3, "time": "12:08:36", "kind": "FILTER", "symbol": "toshi", "msg": "liquidity $0 < $15,000", "token": "28jV4nT4EcoXZe7Q2bM7eUuW7g6xBpACoRAiqwWepump"}
 {"seq": 1084, "ts": 1797078035.1, "time": "12:20:35", "kind": "SETUP", "symbol": "DOOMSDAY", "msg": "new pair (age 5m); volume surge x12.0 (m5 $32,682)", "token": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump", "price": 1.341e-05, "liq_usd": 0}
 {"seq": 1085, "ts": 1797078035.1, "time": "12:20:35", "kind": "FILTER", "symbol": "DOOMSDAY", "msg": "liquidity $0 < $15,000", "token": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump"}
+{"seq": 1086, "ts": 1797078349.2, "time": "12:25:49", "kind": "SETUP", "symbol": "BSP", "msg": "new pair (age 10m); volume surge x4.1 (m5 $12,945)", "token": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump", "price": 1.353e-05, "liq_usd": 0}
+{"seq": 1087, "ts": 1797078349.2, "time": "12:25:49", "kind": "FILTER", "symbol": "BSP", "msg": "liquidity $0 < $15,000", "token": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump"}
+{"seq": 1088, "ts": 1797078531.5, "time": "12:28:51", "kind": "SETUP", "symbol": "ADAM", "msg": "volume surge x4.9 (m5 $32,728)", "token": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH", "price": 0.0002975, "liq_usd": 49811}
