@@ -916,3 +916,7 @@
 {"seq": 916, "ts": 1797040140.6, "time": "01:49:00", "kind": "PASS", "symbol": "Glyph", "msg": "no breakout above 1h high within 30m", "token": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD"}
 {"seq": 917, "ts": 1797040826.1, "time": "02:00:26", "kind": "SETUP", "symbol": "FRIENDS", "msg": "volume surge x3.4 (m5 $4,877)", "token": "2b95VpWdCN7QsR6LfjEJB7TBQ3wWvvTCAwypEsqHpump", "price": 1.156e-05, "liq_usd": 0}
 {"seq": 918, "ts": 1797040826.1, "time": "02:00:26", "kind": "FILTER", "symbol": "FRIENDS", "msg": "liquidity $0 < $15,000", "token": "2b95VpWdCN7QsR6LfjEJB7TBQ3wWvvTCAwypEsqHpump"}
+{"seq": 919, "ts": 1797041130.9, "time": "02:05:30", "kind": "SETUP", "symbol": "CLAVICULAR", "msg": "new pair (age 17m)", "token": "B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump", "price": 0.0002209, "liq_usd": 29865}
+{"seq": 920, "ts": 1797041304.9, "time": "02:08:24", "kind": "PASS", "symbol": "Calypsius", "msg": "no breakout above 1h high within 30m", "token": "GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump"}
+{"seq": 921, "ts": 1797041315.0, "time": "02:08:35", "kind": "SETUP", "symbol": "RIPP", "msg": "new pair (age 20m)", "token": "HKchiStsfVq2nGRt2LLe7rknigjrUkZoanGmrweWpump", "price": 1.671e-05, "liq_usd": 0}
+{"seq": 922, "ts": 1797041315.0, "time": "02:08:35", "kind": "FILTER", "symbol": "RIPP", "msg": "liquidity $0 < $15,000", "token": "HKchiStsfVq2nGRt2LLe7rknigjrUkZoanGmrweWpump"}
