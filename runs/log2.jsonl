@@ -1067,3 +1067,5 @@
 {"seq": 1067, "ts": 1797069724.0, "time": "10:02:03", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
 {"seq": 1068, "ts": 1797069754.4, "time": "10:02:34", "kind": "SETUP", "symbol": "PUNCH", "msg": "new pair (age 26m); volume surge x6.3 (m5 $3,178)", "token": "Bh1rVsJ2oUcqGJRsFaiMnVgT7b1wcoQEgcqnzqSQxyQn", "price": 6.506e-06, "liq_usd": 0}
 {"seq": 1069, "ts": 1797069754.4, "time": "10:02:34", "kind": "FILTER", "symbol": "PUNCH", "msg": "liquidity $0 < $15,000", "token": "Bh1rVsJ2oUcqGJRsFaiMnVgT7b1wcoQEgcqnzqSQxyQn"}
+{"seq": 1070, "ts": 1797070310.8, "time": "10:11:50", "kind": "SETUP", "symbol": "SIPHON", "msg": "new pair (age 5m); volume surge x8.8 (m5 $6,767)", "token": "HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN", "price": 1.388e-05, "liq_usd": 6531}
+{"seq": 1071, "ts": 1797070310.8, "time": "10:11:50", "kind": "FILTER", "symbol": "SIPHON", "msg": "liquidity $6,531 < $15,000", "token": "HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN"}
