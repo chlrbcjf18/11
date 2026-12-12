@@ -1273,3 +1273,5 @@
 {"seq": 1273, "ts": 1797116582.3, "time": "23:03:02", "kind": "FILTER", "symbol": "PUMPMAS", "msg": "top10 holders 42.3% > 35%", "token": "Hqz32dU5sz671gQgFJYsBBXVVhnxL4KxpNLTa77Vpump"}
 {"seq": 1274, "ts": 1797116767.7, "time": "23:06:07", "kind": "SETUP", "symbol": "OBBY", "msg": "new pair (age 10m); volume surge x6.4 (m5 $11,107)", "token": "5FbxPPXoXHuqtP99LjzHY8aioVBbxdggyzda5Z1Tobby", "price": 6.934e-06, "liq_usd": 0}
 {"seq": 1275, "ts": 1797116767.7, "time": "23:06:07", "kind": "FILTER", "symbol": "OBBY", "msg": "liquidity $0 < $15,000", "token": "5FbxPPXoXHuqtP99LjzHY8aioVBbxdggyzda5Z1Tobby"}
+{"seq": 1276, "ts": 1797117463.8, "time": "23:17:43", "kind": "SETUP", "symbol": "CONCENTRIC", "msg": "volume surge x3.0 (m5 $124,558)", "token": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump", "price": 0.0004008, "liq_usd": 44036}
+{"seq": 1277, "ts": 1797117463.8, "time": "23:17:43", "kind": "FILTER", "symbol": "CONCENTRIC", "msg": "LP lock 76.5% < 80.0%", "token": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump"}
