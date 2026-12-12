@@ -1243,3 +1243,7 @@
 {"seq": 1243, "ts": 1797111843.1, "time": "21:44:03", "kind": "FILTER", "symbol": "SIQ", "msg": "liquidity $0 < $15,000", "token": "4YFFy2yWMFrUWvFeCVxgxyGyKDBrFs8CkgXA8PDLpump"}
 {"seq": 1244, "ts": 1797112682.9, "time": "21:58:02", "kind": "SETUP", "symbol": "SMH", "msg": "new pair (age 11m); volume surge x9.2 (m5 $13,949)", "token": "EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q", "price": 3.959e-05, "liq_usd": 13384}
 {"seq": 1245, "ts": 1797112682.9, "time": "21:58:02", "kind": "FILTER", "symbol": "SMH", "msg": "liquidity $13,384 < $15,000", "token": "EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q"}
+{"seq": 1246, "ts": 1797113092.8, "time": "22:04:52", "kind": "SETUP", "symbol": "DOGEMINER", "msg": "new pair (age 9m); volume surge x3.6 (m5 $9,848)", "token": "HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump", "price": 1.702e-05, "liq_usd": 0}
+{"seq": 1247, "ts": 1797113092.8, "time": "22:04:52", "kind": "FILTER", "symbol": "DOGEMINER", "msg": "liquidity $0 < $15,000", "token": "HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump"}
+{"seq": 1248, "ts": 1797113154.4, "time": "22:05:54", "kind": "SETUP", "symbol": "strata", "msg": "new pair (age 11m)", "token": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump", "price": 1.743e-05, "liq_usd": 0}
+{"seq": 1249, "ts": 1797113154.4, "time": "22:05:54", "kind": "FILTER", "symbol": "strata", "msg": "liquidity $0 < $15,000", "token": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump"}
