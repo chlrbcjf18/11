@@ -910,3 +910,4 @@
 {"seq": 910, "ts": 1797038956.6, "time": "01:29:16", "kind": "FILTER", "symbol": "BI", "msg": "liquidity $0 < $15,000", "token": "B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA"}
 {"seq": 911, "ts": 1797039017.5, "time": "01:30:17", "kind": "SETUP", "symbol": "mayaworld", "msg": "new pair (age 53m)", "token": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump", "price": 1.894e-05, "liq_usd": 0}
 {"seq": 912, "ts": 1797039017.5, "time": "01:30:17", "kind": "FILTER", "symbol": "mayaworld", "msg": "liquidity $0 < $15,000", "token": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump"}
+{"seq": 913, "ts": 1797039504.4, "time": "01:38:24", "kind": "SETUP", "symbol": "Calypsius", "msg": "new pair (age 33m)", "token": "GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump", "price": 0.0003334, "liq_usd": 36478}
