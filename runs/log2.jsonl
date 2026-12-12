@@ -920,3 +920,5 @@
 {"seq": 920, "ts": 1797041304.9, "time": "02:08:24", "kind": "PASS", "symbol": "Calypsius", "msg": "no breakout above 1h high within 30m", "token": "GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump"}
 {"seq": 921, "ts": 1797041315.0, "time": "02:08:35", "kind": "SETUP", "symbol": "RIPP", "msg": "new pair (age 20m)", "token": "HKchiStsfVq2nGRt2LLe7rknigjrUkZoanGmrweWpump", "price": 1.671e-05, "liq_usd": 0}
 {"seq": 922, "ts": 1797041315.0, "time": "02:08:35", "kind": "FILTER", "symbol": "RIPP", "msg": "liquidity $0 < $15,000", "token": "HKchiStsfVq2nGRt2LLe7rknigjrUkZoanGmrweWpump"}
+{"seq": 923, "ts": 1797041660.2, "time": "02:14:20", "kind": "SETUP", "symbol": "CLAVICULAR", "msg": "new pair (age 21m)", "token": "DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump", "price": 5.376e-05, "liq_usd": 14190}
+{"seq": 924, "ts": 1797041660.2, "time": "02:14:20", "kind": "FILTER", "symbol": "CLAVICULAR", "msg": "liquidity $14,190 < $15,000", "token": "DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump"}
