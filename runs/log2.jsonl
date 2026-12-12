@@ -1239,3 +1239,5 @@
 {"seq": 1239, "ts": 1797110696.3, "time": "21:24:56", "kind": "SETUP", "symbol": "SUPER", "msg": "new pair (age 18m)", "token": "8HeifLPTACYzC1CRLsQxJnN3jmhf9P3yqC8Gf3AMpump", "price": 1.348e-05, "liq_usd": 0}
 {"seq": 1240, "ts": 1797110696.3, "time": "21:24:56", "kind": "FILTER", "symbol": "SUPER", "msg": "liquidity $0 < $15,000", "token": "8HeifLPTACYzC1CRLsQxJnN3jmhf9P3yqC8Gf3AMpump"}
 {"seq": 1241, "ts": 1797111377.1, "time": "21:36:17", "kind": "PARTIAL", "symbol": "hacked", "msg": "SELL 50% @ 0.000446495 scale out (+14.0%) | recovered $5.58 of $9.85 | slip 0.02%", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "equity": 89.1}
+{"seq": 1242, "ts": 1797111843.1, "time": "21:44:03", "kind": "SETUP", "symbol": "SIQ", "msg": "new pair (age 6m); volume surge x6.2 (m5 $5,305)", "token": "4YFFy2yWMFrUWvFeCVxgxyGyKDBrFs8CkgXA8PDLpump", "price": 1.15e-05, "liq_usd": 0}
+{"seq": 1243, "ts": 1797111843.1, "time": "21:44:03", "kind": "FILTER", "symbol": "SIQ", "msg": "liquidity $0 < $15,000", "token": "4YFFy2yWMFrUWvFeCVxgxyGyKDBrFs8CkgXA8PDLpump"}
