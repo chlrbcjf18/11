@@ -1159,3 +1159,5 @@
 {"seq": 1159, "ts": 1797097919.1, "time": "17:51:59", "kind": "SETUP", "symbol": "POINTLESS", "msg": "volume surge x4.7 (m5 $7,200)", "token": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump", "price": 2.341e-05, "liq_usd": 11983}
 {"seq": 1160, "ts": 1797097919.1, "time": "17:51:59", "kind": "FILTER", "symbol": "POINTLESS", "msg": "liquidity $11,983 < $15,000", "token": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump"}
 {"seq": 1161, "ts": 1797098077.5, "time": "17:54:37", "kind": "SETUP", "symbol": "Snowball", "msg": "new pair (age 5m); volume surge x10.3 (m5 $57,420)", "token": "8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump", "price": 6.182e-05, "liq_usd": 15386}
+{"seq": 1162, "ts": 1797099051.4, "time": "18:10:51", "kind": "SETUP", "symbol": "CRAP", "msg": "new pair (age 6m); volume surge x9.4 (m5 $46,505)", "token": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump", "price": 1.571e-05, "liq_usd": 0}
+{"seq": 1163, "ts": 1797099051.4, "time": "18:10:51", "kind": "FILTER", "symbol": "CRAP", "msg": "liquidity $0 < $15,000", "token": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump"}
