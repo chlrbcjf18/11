@@ -911,3 +911,6 @@
 {"seq": 911, "ts": 1797039017.5, "time": "01:30:17", "kind": "SETUP", "symbol": "mayaworld", "msg": "new pair (age 53m)", "token": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump", "price": 1.894e-05, "liq_usd": 0}
 {"seq": 912, "ts": 1797039017.5, "time": "01:30:17", "kind": "FILTER", "symbol": "mayaworld", "msg": "liquidity $0 < $15,000", "token": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump"}
 {"seq": 913, "ts": 1797039504.4, "time": "01:38:24", "kind": "SETUP", "symbol": "Calypsius", "msg": "new pair (age 33m)", "token": "GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump", "price": 0.0003334, "liq_usd": 36478}
+{"seq": 914, "ts": 1797040115.0, "time": "01:48:34", "kind": "SETUP", "symbol": "EMZMEQ", "msg": "new pair (age 5m); volume surge x10.4 (m5 $27,270)", "token": "62xuMzLPm7nrvQ8QKecYYuuv3VwLGVzFjkWjNgdGpump", "price": 2.997e-05, "liq_usd": 10298}
+{"seq": 915, "ts": 1797040115.0, "time": "01:48:34", "kind": "FILTER", "symbol": "EMZMEQ", "msg": "liquidity $10,298 < $15,000", "token": "62xuMzLPm7nrvQ8QKecYYuuv3VwLGVzFjkWjNgdGpump"}
+{"seq": 916, "ts": 1797040140.6, "time": "01:49:00", "kind": "PASS", "symbol": "Glyph", "msg": "no breakout above 1h high within 30m", "token": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD"}
