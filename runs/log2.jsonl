@@ -891,3 +891,5 @@
 {"seq": 891, "ts": 1797035095.3, "time": "00:24:55", "kind": "FILTER", "symbol": "Qsafe", "msg": "liquidity $6,710 < $15,000", "token": "BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump"}
 {"seq": 892, "ts": 1797035248.0, "time": "00:27:28", "kind": "PASS", "symbol": "CRYPTO", "msg": "no breakout above 1h high within 30m", "token": "CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS"}
 {"seq": 893, "ts": 1797035659.6, "time": "00:34:19", "kind": "PASS", "symbol": "SATCAT", "msg": "no breakout above 1h high within 30m", "token": "7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump"}
+{"seq": 894, "ts": 1797036455.7, "time": "00:47:35", "kind": "SETUP", "symbol": "gat", "msg": "new pair (age 5m); volume surge x9.6 (m5 $55,475)", "token": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC", "price": 7.932e-06, "liq_usd": 5223}
+{"seq": 895, "ts": 1797036455.7, "time": "00:47:35", "kind": "FILTER", "symbol": "gat", "msg": "liquidity $5,223 < $15,000", "token": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC"}
