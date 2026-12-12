@@ -1129,3 +1129,5 @@
 {"seq": 1129, "ts": 1797089776.5, "time": "15:36:16", "kind": "SETUP", "symbol": "ADAM", "msg": "volume surge x3.6 (m5 $12,792)", "token": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH", "price": 0.0002024, "liq_usd": 41659}
 {"seq": 1130, "ts": 1797089807.7, "time": "15:36:47", "kind": "SETUP", "symbol": "IVY", "msg": "new pair (age 24m)", "token": "4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump", "price": 8.722e-06, "liq_usd": 0}
 {"seq": 1131, "ts": 1797089807.7, "time": "15:36:47", "kind": "FILTER", "symbol": "IVY", "msg": "liquidity $0 < $15,000", "token": "4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump"}
+{"seq": 1132, "ts": 1797090150.6, "time": "15:42:30", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 56.69h of 7.0h done"}
+{"seq": 1133, "ts": 1797090150.6, "time": "15:42:30", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
