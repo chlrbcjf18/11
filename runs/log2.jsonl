@@ -1075,3 +1075,5 @@
 {"seq": 1075, "ts": 1797072640.1, "time": "10:50:40", "kind": "SETUP", "symbol": "Imani", "msg": "new pair (age 8m); volume surge x6.3 (m5 $4,877)", "token": "28jR6yJiWtDfXLEqnqygznCCyHroUCacVqxaT5ghpump", "price": 5.419e-06, "liq_usd": 0}
 {"seq": 1076, "ts": 1797072640.1, "time": "10:50:40", "kind": "FILTER", "symbol": "Imani", "msg": "liquidity $0 < $15,000", "token": "28jR6yJiWtDfXLEqnqygznCCyHroUCacVqxaT5ghpump"}
 {"seq": 1077, "ts": 1797074331.5, "time": "11:18:51", "kind": "PASS", "symbol": "POINTLESS", "msg": "no breakout above 1h high within 30m", "token": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump"}
+{"seq": 1078, "ts": 1797076117.6, "time": "11:48:37", "kind": "SETUP", "symbol": "JACK", "msg": "new pair (age 44m)", "token": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack", "price": 1.506e-05, "liq_usd": 0}
+{"seq": 1079, "ts": 1797076117.6, "time": "11:48:37", "kind": "FILTER", "symbol": "JACK", "msg": "liquidity $0 < $15,000", "token": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack"}
