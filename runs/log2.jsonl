@@ -1116,3 +1116,5 @@
 {"seq": 1116, "ts": 1797086076.7, "time": "14:34:36", "kind": "FILTER", "symbol": "PVE", "msg": "liquidity $0 < $15,000", "token": "6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump"}
 {"seq": 1117, "ts": 1797086264.4, "time": "14:37:44", "kind": "SETUP", "symbol": "BSP", "msg": "volume surge x5.2 (m5 $10,297)", "token": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump", "price": 4.252e-05, "liq_usd": 12570}
 {"seq": 1118, "ts": 1797086264.4, "time": "14:37:44", "kind": "FILTER", "symbol": "BSP", "msg": "liquidity $12,570 < $15,000", "token": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump"}
+{"seq": 1119, "ts": 1797087014.7, "time": "14:50:14", "kind": "SETUP", "symbol": "LP", "msg": "new pair (age 5m); volume surge x12.0 (m5 $42,736)", "token": "FEEAbot25ksvqJZcT2UWaRYKDmAUzLPT7G4ocj8sbmLP", "price": 5.801e-06, "liq_usd": 0}
+{"seq": 1120, "ts": 1797087014.7, "time": "14:50:14", "kind": "FILTER", "symbol": "LP", "msg": "liquidity $0 < $15,000", "token": "FEEAbot25ksvqJZcT2UWaRYKDmAUzLPT7G4ocj8sbmLP"}
