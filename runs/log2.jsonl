@@ -968,3 +968,5 @@
 {"seq": 968, "ts": 1797048653.6, "time": "04:10:53", "kind": "ENTRY", "symbol": "HORSE", "msg": "BUY $6.00 @ 0.000327107 (breakout 0.000327 > 1h high 0.000320989 [ohlcv], slip 0.03%, 6.0% of equity)", "token": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump", "entry_price": 0.0003271070790773041, "allocated": 6.0, "slippage": 0.00033, "rationale": ["new pair (age 10m)", "volume surge x4.0 (m5 $143,182)"]}
 {"seq": 969, "ts": 1797048993.5, "time": "04:16:33", "kind": "PARTIAL", "symbol": "HORSE", "msg": "SELL 50% @ 0.000368436 scale out (+12.7%) | recovered $3.36 of $6.00 | slip 0.02%", "token": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump", "equity": 100.75}
 {"seq": 970, "ts": 1797049024.0, "time": "04:17:03", "kind": "SETUP", "symbol": "Chadmas", "msg": "volume surge x11.5 (m5 $6,950)", "token": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "price": 0.0003814, "liq_usd": 39725}
+{"seq": 971, "ts": 1797049309.7, "time": "04:21:49", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 45.36h of 7.0h done"}
+{"seq": 972, "ts": 1797049309.7, "time": "04:21:49", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
