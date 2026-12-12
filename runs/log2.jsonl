@@ -893,3 +893,5 @@
 {"seq": 893, "ts": 1797035659.6, "time": "00:34:19", "kind": "PASS", "symbol": "SATCAT", "msg": "no breakout above 1h high within 30m", "token": "7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump"}
 {"seq": 894, "ts": 1797036455.7, "time": "00:47:35", "kind": "SETUP", "symbol": "gat", "msg": "new pair (age 5m); volume surge x9.6 (m5 $55,475)", "token": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC", "price": 7.932e-06, "liq_usd": 5223}
 {"seq": 895, "ts": 1797036455.7, "time": "00:47:35", "kind": "FILTER", "symbol": "gat", "msg": "liquidity $5,223 < $15,000", "token": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC"}
+{"seq": 896, "ts": 1797037049.2, "time": "00:57:29", "kind": "SETUP", "symbol": "GIFT", "msg": "new pair (age 7m); volume surge x5.6 (m5 $16,023)", "token": "1xBnDUVvWQr5ZcZwjUdTmi7yzrR4H61yekNbtPppump", "price": 6.787e-06, "liq_usd": 0}
+{"seq": 897, "ts": 1797037049.2, "time": "00:57:29", "kind": "FILTER", "symbol": "GIFT", "msg": "liquidity $0 < $15,000", "token": "1xBnDUVvWQr5ZcZwjUdTmi7yzrR4H61yekNbtPppump"}
