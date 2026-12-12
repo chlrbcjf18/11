@@ -1271,3 +1271,5 @@
 {"seq": 1271, "ts": 1797116582.3, "time": "23:03:02", "kind": "FILTER", "symbol": "Santa", "msg": "liquidity $0 < $15,000", "token": "DoaUmUGLnubD7mTWh6N6tX4TpwAA5zfRR4NYEMMFpump"}
 {"seq": 1272, "ts": 1797116582.3, "time": "23:03:02", "kind": "SETUP", "symbol": "PUMPMAS", "msg": "new pair (age 10m); volume surge x5.8 (m5 $41,681)", "token": "Hqz32dU5sz671gQgFJYsBBXVVhnxL4KxpNLTa77Vpump", "price": 0.0001154, "liq_usd": 20863}
 {"seq": 1273, "ts": 1797116582.3, "time": "23:03:02", "kind": "FILTER", "symbol": "PUMPMAS", "msg": "top10 holders 42.3% > 35%", "token": "Hqz32dU5sz671gQgFJYsBBXVVhnxL4KxpNLTa77Vpump"}
+{"seq": 1274, "ts": 1797116767.7, "time": "23:06:07", "kind": "SETUP", "symbol": "OBBY", "msg": "new pair (age 10m); volume surge x6.4 (m5 $11,107)", "token": "5FbxPPXoXHuqtP99LjzHY8aioVBbxdggyzda5Z1Tobby", "price": 6.934e-06, "liq_usd": 0}
+{"seq": 1275, "ts": 1797116767.7, "time": "23:06:07", "kind": "FILTER", "symbol": "OBBY", "msg": "liquidity $0 < $15,000", "token": "5FbxPPXoXHuqtP99LjzHY8aioVBbxdggyzda5Z1Tobby"}
