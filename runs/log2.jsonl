@@ -1124,3 +1124,4 @@
 {"seq": 1124, "ts": 1797088529.7, "time": "15:15:29", "kind": "FILTER", "symbol": "HOU", "msg": "liquidity $0 < $15,000", "token": "FVuNqGm8f7xh21h7FKKeS2R6BqYLHiSmL5oAq7G6pump"}
 {"seq": 1125, "ts": 1797088809.5, "time": "15:20:09", "kind": "SETUP", "symbol": "pump64", "msg": "new pair (age 5m); volume surge x12.0 (m5 $46,943)", "token": "GmbHdQKmVMwV39CUsPQ8QCPs2eCXyokwABgMrxeepump", "price": 7.445e-06, "liq_usd": 0}
 {"seq": 1126, "ts": 1797088809.5, "time": "15:20:09", "kind": "FILTER", "symbol": "pump64", "msg": "liquidity $0 < $15,000", "token": "GmbHdQKmVMwV39CUsPQ8QCPs2eCXyokwABgMrxeepump"}
+{"seq": 1127, "ts": 1797089542.9, "time": "15:32:22", "kind": "PASS", "symbol": "Poppy", "msg": "no breakout above 1h high within 30m", "token": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"}
