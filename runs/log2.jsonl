@@ -1061,3 +1061,5 @@
 {"seq": 1061, "ts": 1797068814.0, "time": "09:46:53", "kind": "FILTER", "symbol": "SOL", "msg": "liquidity $0 < $15,000", "token": "2evTFEdWMAAGRRJH8W2UJT2pt9hitcA1hkU6VDvSpump"}
 {"seq": 1062, "ts": 1797068925.6, "time": "09:48:45", "kind": "SETUP", "symbol": "POINTLESS", "msg": "new pair (age 27m)", "token": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump", "price": 2.011e-05, "liq_usd": 0}
 {"seq": 1063, "ts": 1797068925.6, "time": "09:48:45", "kind": "FILTER", "symbol": "POINTLESS", "msg": "liquidity $0 < $15,000", "token": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump"}
+{"seq": 1064, "ts": 1797069515.6, "time": "09:58:35", "kind": "SETUP", "symbol": "Pizza", "msg": "new pair (age 9m)", "token": "GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa", "price": 4.454e-05, "liq_usd": 13549}
+{"seq": 1065, "ts": 1797069515.6, "time": "09:58:35", "kind": "FILTER", "symbol": "Pizza", "msg": "liquidity $13,549 < $15,000", "token": "GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa"}
