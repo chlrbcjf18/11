@@ -904,3 +904,9 @@
 {"seq": 904, "ts": 1797038336.9, "time": "01:18:56", "kind": "SETUP", "symbol": "Glyph", "msg": "new pair (age 12m)", "token": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD", "price": 6.498e-05, "liq_usd": 22142}
 {"seq": 905, "ts": 1797038428.9, "time": "01:20:28", "kind": "SETUP", "symbol": "TINU", "msg": "new pair (age 12m)", "token": "3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump", "price": 0.0002885, "liq_usd": 34106}
 {"seq": 906, "ts": 1797038428.9, "time": "01:20:28", "kind": "FILTER", "symbol": "TINU", "msg": "danger: Creator history of rugged tokens; rug score 80 > 30.0", "token": "3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump"}
+{"seq": 907, "ts": 1797038682.9, "time": "01:24:42", "kind": "SETUP", "symbol": "niggly", "msg": "new pair (age 5m); volume surge x8.1 (m5 $5,599)", "token": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump", "price": 2.049e-05, "liq_usd": 8145}
+{"seq": 908, "ts": 1797038682.9, "time": "01:24:42", "kind": "FILTER", "symbol": "niggly", "msg": "liquidity $8,145 < $15,000", "token": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump"}
+{"seq": 909, "ts": 1797038956.6, "time": "01:29:16", "kind": "SETUP", "symbol": "BI", "msg": "new pair (age 7m); volume surge x8.5 (m5 $33,311)", "token": "B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA", "price": 4.684e-06, "liq_usd": 0}
+{"seq": 910, "ts": 1797038956.6, "time": "01:29:16", "kind": "FILTER", "symbol": "BI", "msg": "liquidity $0 < $15,000", "token": "B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA"}
+{"seq": 911, "ts": 1797039017.5, "time": "01:30:17", "kind": "SETUP", "symbol": "mayaworld", "msg": "new pair (age 53m)", "token": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump", "price": 1.894e-05, "liq_usd": 0}
+{"seq": 912, "ts": 1797039017.5, "time": "01:30:17", "kind": "FILTER", "symbol": "mayaworld", "msg": "liquidity $0 < $15,000", "token": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump"}
