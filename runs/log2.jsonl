@@ -1133,3 +1133,4 @@
 {"seq": 1133, "ts": 1797090150.6, "time": "15:42:30", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
 {"seq": 1134, "ts": 1797090704.5, "time": "15:51:44", "kind": "SETUP", "symbol": "BLOX", "msg": "new pair (age 8m); volume surge x8.6 (m5 $26,999)", "token": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox", "price": 1.599e-05, "liq_usd": 0}
 {"seq": 1135, "ts": 1797090704.5, "time": "15:51:44", "kind": "FILTER", "symbol": "BLOX", "msg": "liquidity $0 < $15,000", "token": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox"}
+{"seq": 1136, "ts": 1797090879.1, "time": "15:54:39", "kind": "ENTRY", "symbol": "ADAM", "msg": "BUY $5.72 @ 0.000334171 (breakout 0.0003341 > 1h high 0.000277527 [ohlcv], slip 0.02%, 6.0% of equity)", "token": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH", "entry_price": 0.00033417062870232616, "allocated": 5.72, "slippage": 0.00021, "rationale": ["volume surge x3.6 (m5 $12,792)"]}
