@@ -1131,3 +1131,5 @@
 {"seq": 1131, "ts": 1797089807.7, "time": "15:36:47", "kind": "FILTER", "symbol": "IVY", "msg": "liquidity $0 < $15,000", "token": "4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump"}
 {"seq": 1132, "ts": 1797090150.6, "time": "15:42:30", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 56.69h of 7.0h done"}
 {"seq": 1133, "ts": 1797090150.6, "time": "15:42:30", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 1134, "ts": 1797090704.5, "time": "15:51:44", "kind": "SETUP", "symbol": "BLOX", "msg": "new pair (age 8m); volume surge x8.6 (m5 $26,999)", "token": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox", "price": 1.599e-05, "liq_usd": 0}
+{"seq": 1135, "ts": 1797090704.5, "time": "15:51:44", "kind": "FILTER", "symbol": "BLOX", "msg": "liquidity $0 < $15,000", "token": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox"}
