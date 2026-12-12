@@ -1063,3 +1063,7 @@
 {"seq": 1063, "ts": 1797068925.6, "time": "09:48:45", "kind": "FILTER", "symbol": "POINTLESS", "msg": "liquidity $0 < $15,000", "token": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump"}
 {"seq": 1064, "ts": 1797069515.6, "time": "09:58:35", "kind": "SETUP", "symbol": "Pizza", "msg": "new pair (age 9m)", "token": "GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa", "price": 4.454e-05, "liq_usd": 13549}
 {"seq": 1065, "ts": 1797069515.6, "time": "09:58:35", "kind": "FILTER", "symbol": "Pizza", "msg": "liquidity $13,549 < $15,000", "token": "GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa"}
+{"seq": 1066, "ts": 1797069724.0, "time": "10:02:03", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 51.02h of 7.0h done"}
+{"seq": 1067, "ts": 1797069724.0, "time": "10:02:03", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 1068, "ts": 1797069754.4, "time": "10:02:34", "kind": "SETUP", "symbol": "PUNCH", "msg": "new pair (age 26m); volume surge x6.3 (m5 $3,178)", "token": "Bh1rVsJ2oUcqGJRsFaiMnVgT7b1wcoQEgcqnzqSQxyQn", "price": 6.506e-06, "liq_usd": 0}
+{"seq": 1069, "ts": 1797069754.4, "time": "10:02:34", "kind": "FILTER", "symbol": "PUNCH", "msg": "liquidity $0 < $15,000", "token": "Bh1rVsJ2oUcqGJRsFaiMnVgT7b1wcoQEgcqnzqSQxyQn"}
