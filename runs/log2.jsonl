@@ -1364,3 +1364,7 @@
 {"seq": 1364, "ts": 1797130422.0, "time": "02:53:42", "kind": "EXIT", "symbol": "BEPE", "msg": "SELL @ 0.00043489 pnl $-1.26 (-18.8%) | stop loss (-18.3%) | slip 0.03% | equity $85.96", "token": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump", "entry_price": 0.0005323487480839689, "exit_price": 0.000434890240613752, "allocated": 6.72, "pnl": -1.26, "slippage": 0.00025, "equity": 85.96}
 {"seq": 1365, "ts": 1797130602.4, "time": "02:56:42", "kind": "SETUP", "symbol": "entropy", "msg": "new pair (age 5m); volume surge x12.0 (m5 $34,842)", "token": "G8HyD7QeNUdfbzcZWPG3jCJBF6MPLcfKZ3ULdJoTdead", "price": 8.432e-06, "liq_usd": 0}
 {"seq": 1366, "ts": 1797130602.4, "time": "02:56:42", "kind": "FILTER", "symbol": "entropy", "msg": "liquidity $0 < $15,000", "token": "G8HyD7QeNUdfbzcZWPG3jCJBF6MPLcfKZ3ULdJoTdead"}
+{"seq": 1367, "ts": 1797130985.9, "time": "03:03:05", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 68.03h of 7.0h done"}
+{"seq": 1368, "ts": 1797130985.9, "time": "03:03:05", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 1369, "ts": 1797130985.9, "time": "03:03:05", "kind": "SETUP", "symbol": "BITPENGU", "msg": "new pair (age 12m); volume surge x3.0 (m5 $61,035)", "token": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump", "price": 0.000369, "liq_usd": 38357}
+{"seq": 1370, "ts": 1797130985.9, "time": "03:03:05", "kind": "FILTER", "symbol": "BITPENGU", "msg": "danger: Single holder ownership; rug score 43 > 30.0", "token": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump"}
