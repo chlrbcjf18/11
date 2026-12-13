@@ -1513,3 +1513,8 @@
 {"seq": 1513, "ts": 1797168685.3, "time": "13:31:25", "kind": "FILTER", "symbol": "CAMEL", "msg": "liquidity $0 < $15,000", "token": "ABnJFrTLbSPfxwAwFQD7fM39FnYZLpwzyZvQE4MxV9Xp"}
 {"seq": 1514, "ts": 1797169400.2, "time": "13:43:20", "kind": "SETUP", "symbol": "Sylvain", "msg": "volume surge x8.5 (m5 $5,641)", "token": "3nTy3NxPKwsup6jL86sUdSXfxUYBt9ji7vbUS4fupump", "price": 8.328e-06, "liq_usd": 0}
 {"seq": 1515, "ts": 1797169400.2, "time": "13:43:20", "kind": "FILTER", "symbol": "Sylvain", "msg": "liquidity $0 < $15,000", "token": "3nTy3NxPKwsup6jL86sUdSXfxUYBt9ji7vbUS4fupump"}
+{"seq": 1516, "ts": 1797169650.4, "time": "13:47:30", "kind": "SETUP", "symbol": "BURN", "msg": "new pair (age 5m); volume surge x12.0 (m5 $32,225)", "token": "ynkwQ7b22c2rghgx4ew85ob3TCtrJGLdTWxzbVnpump", "price": 1.599e-05, "liq_usd": 0}
+{"seq": 1517, "ts": 1797169650.4, "time": "13:47:30", "kind": "FILTER", "symbol": "BURN", "msg": "liquidity $0 < $15,000", "token": "ynkwQ7b22c2rghgx4ew85ob3TCtrJGLdTWxzbVnpump"}
+{"seq": 1518, "ts": 1797169798.3, "time": "13:49:58", "kind": "SETUP", "symbol": "VAGUEPOST", "msg": "new pair (age 8m); volume surge x6.5 (m5 $3,073)", "token": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump", "price": 7.598e-06, "liq_usd": 4570}
+{"seq": 1519, "ts": 1797169798.3, "time": "13:49:58", "kind": "FILTER", "symbol": "VAGUEPOST", "msg": "liquidity $4,570 < $15,000", "token": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump"}
+{"seq": 1520, "ts": 1797169900.4, "time": "13:51:40", "kind": "SETUP", "symbol": "FUCKOFF", "msg": "new pair (age 52m)", "token": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo", "price": 9.012e-05, "liq_usd": 18914}
