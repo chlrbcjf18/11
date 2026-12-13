@@ -1330,3 +1330,9 @@
 {"seq": 1330, "ts": 1797123479.3, "time": "00:57:59", "kind": "SETUP", "symbol": "BTC", "msg": "new pair (age 39m)", "token": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump", "price": 0.0002141, "liq_usd": 29111}
 {"seq": 1331, "ts": 1797124268.5, "time": "01:11:08", "kind": "SETUP", "symbol": "Catemas", "msg": "new pair (age 10m); volume surge x6.2 (m5 $12,878)", "token": "BbDpeco82944tEwZ613dcr43LCKMSEDvnN8A91Yrpump", "price": 1.349e-05, "liq_usd": 0}
 {"seq": 1332, "ts": 1797124268.5, "time": "01:11:08", "kind": "FILTER", "symbol": "Catemas", "msg": "liquidity $0 < $15,000", "token": "BbDpeco82944tEwZ613dcr43LCKMSEDvnN8A91Yrpump"}
+{"seq": 1333, "ts": 1797125254.2, "time": "01:27:34", "kind": "SETUP", "symbol": "Anticipate", "msg": "new pair (age 5m); volume surge x12.0 (m5 $23,860)", "token": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump", "price": 5.464e-06, "liq_usd": 3773}
+{"seq": 1334, "ts": 1797125254.2, "time": "01:27:34", "kind": "FILTER", "symbol": "Anticipate", "msg": "liquidity $3,773 < $15,000", "token": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump"}
+{"seq": 1335, "ts": 1797125280.1, "time": "01:28:00", "kind": "PASS", "symbol": "BTC", "msg": "no breakout above 1h high within 30m", "token": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump"}
+{"seq": 1336, "ts": 1797125471.4, "time": "01:31:11", "kind": "SETUP", "symbol": "TRUMPMAS", "msg": "new pair (age 8m)", "token": "C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump", "price": 0.0001432, "liq_usd": 23701}
+{"seq": 1337, "ts": 1797125628.2, "time": "01:33:48", "kind": "SETUP", "symbol": "FLOOR", "msg": "new pair (age 5m); volume surge x12.0 (m5 $26,556)", "token": "Hxo4Wv19fcGTQN5YbEDS5a9ghEBDNwcSXMfoCcYypump", "price": 6.438e-06, "liq_usd": 0}
+{"seq": 1338, "ts": 1797125628.2, "time": "01:33:48", "kind": "FILTER", "symbol": "FLOOR", "msg": "liquidity $0 < $15,000", "token": "Hxo4Wv19fcGTQN5YbEDS5a9ghEBDNwcSXMfoCcYypump"}
