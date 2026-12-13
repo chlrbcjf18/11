@@ -1421,3 +1421,5 @@
 {"seq": 1421, "ts": 1797140216.3, "time": "05:36:56", "kind": "SETUP", "symbol": "Poppy", "msg": "volume surge x8.2 (m5 $5,871)", "token": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "price": 0.000243, "liq_usd": 40910}
 {"seq": 1422, "ts": 1797140704.2, "time": "05:45:04", "kind": "SETUP", "symbol": "-‿-", "msg": "new pair (age 29m)", "token": "2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump", "price": 1.294e-05, "liq_usd": 0}
 {"seq": 1423, "ts": 1797140704.2, "time": "05:45:04", "kind": "FILTER", "symbol": "-‿-", "msg": "liquidity $0 < $15,000", "token": "2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump"}
+{"seq": 1424, "ts": 1797141622.0, "time": "06:00:22", "kind": "SETUP", "symbol": "MEAT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $22,735)", "token": "G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump", "price": 6.233e-06, "liq_usd": 0}
+{"seq": 1425, "ts": 1797141622.0, "time": "06:00:22", "kind": "FILTER", "symbol": "MEAT", "msg": "liquidity $0 < $15,000", "token": "G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump"}
