@@ -1444,3 +1444,6 @@
 {"seq": 1444, "ts": 1797145574.2, "time": "07:06:14", "kind": "FILTER", "symbol": "zk256", "msg": "danger: Top 10 holders high ownership; danger: Single holder ownership; rug score 59 > 30.0", "token": "Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump"}
 {"seq": 1445, "ts": 1797145878.9, "time": "07:11:18", "kind": "SETUP", "symbol": "ZKCOIN", "msg": "new pair (age 6m); volume surge x8.7 (m5 $9,936)", "token": "Ai9BSvdMFLC3zyezeoGFiNWYBXYCKTYonx3KX9x2pump", "price": 5.529e-06, "liq_usd": 0}
 {"seq": 1446, "ts": 1797145878.9, "time": "07:11:18", "kind": "FILTER", "symbol": "ZKCOIN", "msg": "liquidity $0 < $15,000", "token": "Ai9BSvdMFLC3zyezeoGFiNWYBXYCKTYonx3KX9x2pump"}
+{"seq": 1447, "ts": 1797147943.2, "time": "07:45:43", "kind": "SETUP", "symbol": "GMBL", "msg": "new pair (age 5m); volume surge x10.7 (m5 $4,701)", "token": "63SgonPnRpqkuQntcKkXP4qFTMvQ2tBLNp9C8gRsDgkL", "price": 1.675e-05, "liq_usd": 8402}
+{"seq": 1448, "ts": 1797147943.2, "time": "07:45:43", "kind": "FILTER", "symbol": "GMBL", "msg": "liquidity $8,402 < $15,000", "token": "63SgonPnRpqkuQntcKkXP4qFTMvQ2tBLNp9C8gRsDgkL"}
+{"seq": 1449, "ts": 1797148150.9, "time": "07:49:10", "kind": "SETUP", "symbol": "PULSE", "msg": "new pair (age 16m); volume surge x3.7 (m5 $74,129)", "token": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump", "price": 0.0001151, "liq_usd": 21369}
