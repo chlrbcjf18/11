@@ -1511,3 +1511,5 @@
 {"seq": 1511, "ts": 1797167684.0, "time": "13:14:44", "kind": "FILTER", "symbol": "hacked", "msg": "rug check unavailable (TimeoutError)", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump"}
 {"seq": 1512, "ts": 1797168685.3, "time": "13:31:25", "kind": "SETUP", "symbol": "CAMEL", "msg": "new pair (age 25m)", "token": "ABnJFrTLbSPfxwAwFQD7fM39FnYZLpwzyZvQE4MxV9Xp", "price": 4.265e-06, "liq_usd": 0}
 {"seq": 1513, "ts": 1797168685.3, "time": "13:31:25", "kind": "FILTER", "symbol": "CAMEL", "msg": "liquidity $0 < $15,000", "token": "ABnJFrTLbSPfxwAwFQD7fM39FnYZLpwzyZvQE4MxV9Xp"}
+{"seq": 1514, "ts": 1797169400.2, "time": "13:43:20", "kind": "SETUP", "symbol": "Sylvain", "msg": "volume surge x8.5 (m5 $5,641)", "token": "3nTy3NxPKwsup6jL86sUdSXfxUYBt9ji7vbUS4fupump", "price": 8.328e-06, "liq_usd": 0}
+{"seq": 1515, "ts": 1797169400.2, "time": "13:43:20", "kind": "FILTER", "symbol": "Sylvain", "msg": "liquidity $0 < $15,000", "token": "3nTy3NxPKwsup6jL86sUdSXfxUYBt9ji7vbUS4fupump"}
