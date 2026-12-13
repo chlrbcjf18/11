@@ -1350,3 +1350,7 @@
 {"seq": 1350, "ts": 1797126486.8, "time": "01:48:06", "kind": "FILTER", "symbol": "MORPH", "msg": "liquidity $12,605 < $15,000", "token": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe"}
 {"seq": 1351, "ts": 1797126703.4, "time": "01:51:43", "kind": "SETUP", "symbol": "ABTC", "msg": "volume surge x7.9 (m5 $3,191)", "token": "6siMmnfxnQzWGg5CKzKc6jpdGjr2NwVNJjCaVzEjETCH", "price": 5.673e-06, "liq_usd": 0}
 {"seq": 1352, "ts": 1797126703.4, "time": "01:51:43", "kind": "FILTER", "symbol": "ABTC", "msg": "liquidity $0 < $15,000", "token": "6siMmnfxnQzWGg5CKzKc6jpdGjr2NwVNJjCaVzEjETCH"}
+{"seq": 1353, "ts": 1797128209.8, "time": "02:16:49", "kind": "SETUP", "symbol": "Cryptillio", "msg": "new pair (age 5m); volume surge x9.6 (m5 $38,260)", "token": "HKe3kKmoUe6UoNC8J2JMjMTodBT6zwbLhkpLMWfDpump", "price": 1.356e-05, "liq_usd": 6628}
+{"seq": 1354, "ts": 1797128209.8, "time": "02:16:49", "kind": "FILTER", "symbol": "Cryptillio", "msg": "liquidity $6,628 < $15,000", "token": "HKe3kKmoUe6UoNC8J2JMjMTodBT6zwbLhkpLMWfDpump"}
+{"seq": 1355, "ts": 1797128297.0, "time": "02:18:17", "kind": "SETUP", "symbol": "JEWDOLPH", "msg": "new pair (age 28m)", "token": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump", "price": 3.079e-05, "liq_usd": 10694}
+{"seq": 1356, "ts": 1797128297.0, "time": "02:18:17", "kind": "FILTER", "symbol": "JEWDOLPH", "msg": "liquidity $10,694 < $15,000", "token": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump"}
