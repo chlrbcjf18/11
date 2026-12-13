@@ -1509,3 +1509,5 @@
 {"seq": 1509, "ts": 1797166295.8, "time": "12:51:35", "kind": "FILTER", "symbol": "FUCKOFF", "msg": "liquidity $0 < $15,000", "token": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo"}
 {"seq": 1510, "ts": 1797167684.0, "time": "13:14:44", "kind": "SETUP", "symbol": "hacked", "msg": "volume surge x5.0 (m5 $3,665)", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "price": 0.0001579, "liq_usd": 28533}
 {"seq": 1511, "ts": 1797167684.0, "time": "13:14:44", "kind": "FILTER", "symbol": "hacked", "msg": "rug check unavailable (TimeoutError)", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump"}
+{"seq": 1512, "ts": 1797168685.3, "time": "13:31:25", "kind": "SETUP", "symbol": "CAMEL", "msg": "new pair (age 25m)", "token": "ABnJFrTLbSPfxwAwFQD7fM39FnYZLpwzyZvQE4MxV9Xp", "price": 4.265e-06, "liq_usd": 0}
+{"seq": 1513, "ts": 1797168685.3, "time": "13:31:25", "kind": "FILTER", "symbol": "CAMEL", "msg": "liquidity $0 < $15,000", "token": "ABnJFrTLbSPfxwAwFQD7fM39FnYZLpwzyZvQE4MxV9Xp"}
