@@ -1529,3 +1529,5 @@
 {"seq": 1529, "ts": 1797171816.4, "time": "14:23:36", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 79.36h of 7.0h done"}
 {"seq": 1530, "ts": 1797171816.4, "time": "14:23:36", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
 {"seq": 1531, "ts": 1797171816.4, "time": "14:23:36", "kind": "EXIT", "symbol": "BRUME", "msg": "SELL @ 0.000136072 pnl $+0.10 (+1.8%) | breakeven stop (peak +13.5%) | slip 0.02% | equity $94.37", "token": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump", "entry_price": 0.00014896398431279634, "exit_price": 0.00013607192780120452, "allocated": 5.66, "pnl": 0.1, "slippage": 0.00021, "equity": 94.37}
+{"seq": 1532, "ts": 1797172041.6, "time": "14:27:21", "kind": "SETUP", "symbol": "Mymo", "msg": "new pair (age 10m)", "token": "H9ZHT79mQW4kj6hqGYZe1QJ63zUDAuJ6tA326xxnpump", "price": 8.505e-06, "liq_usd": 0}
+{"seq": 1533, "ts": 1797172041.6, "time": "14:27:21", "kind": "FILTER", "symbol": "Mymo", "msg": "liquidity $0 < $15,000", "token": "H9ZHT79mQW4kj6hqGYZe1QJ63zUDAuJ6tA326xxnpump"}
