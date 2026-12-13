@@ -1455,3 +1455,4 @@
 {"seq": 1455, "ts": 1797149291.1, "time": "08:08:11", "kind": "SETUP", "symbol": "Poppy", "msg": "volume surge x7.0 (m5 $3,049)", "token": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "price": 0.0002329, "liq_usd": 39958}
 {"seq": 1456, "ts": 1797149353.0, "time": "08:09:13", "kind": "SETUP", "symbol": "VOID", "msg": "new pair (age 19m)", "token": "8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump", "price": 1.986e-05, "liq_usd": 0}
 {"seq": 1457, "ts": 1797149353.0, "time": "08:09:13", "kind": "FILTER", "symbol": "VOID", "msg": "liquidity $0 < $15,000", "token": "8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump"}
+{"seq": 1458, "ts": 1797149952.7, "time": "08:19:12", "kind": "PASS", "symbol": "PULSE", "msg": "no breakout above 1h high within 30m", "token": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump"}
