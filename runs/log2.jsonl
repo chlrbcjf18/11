@@ -1465,3 +1465,5 @@
 {"seq": 1465, "ts": 1797151100.1, "time": "08:38:20", "kind": "FILTER", "symbol": "zk256", "msg": "danger: Creator history of rugged tokens; danger: Top 10 holders high ownership; danger: Single holder ownership; danger: High ownership; rug score 79 > 30.0", "token": "7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump"}
 {"seq": 1466, "ts": 1797151402.4, "time": "08:43:22", "kind": "RESUME", "symbol": "", "msg": "resumed after 0m pause; 73.69h of 7.0h done"}
 {"seq": 1467, "ts": 1797151402.4, "time": "08:43:22", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
+{"seq": 1468, "ts": 1797153081.3, "time": "09:11:21", "kind": "SETUP", "symbol": "Uni", "msg": "new pair (age 5m); volume surge x9.0 (m5 $39,846)", "token": "79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump", "price": 2.904e-05, "liq_usd": 10251}
+{"seq": 1469, "ts": 1797153081.3, "time": "09:11:21", "kind": "FILTER", "symbol": "Uni", "msg": "liquidity $10,251 < $15,000", "token": "79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump"}
