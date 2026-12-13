@@ -1428,3 +1428,7 @@
 {"seq": 1428, "ts": 1797142043.2, "time": "06:07:23", "kind": "FILTER", "symbol": "ZKCOIN", "msg": "liquidity $9,657 < $15,000", "token": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd"}
 {"seq": 1429, "ts": 1797142134.4, "time": "06:08:54", "kind": "SETUP", "symbol": "MORPH", "msg": "volume surge x6.2 (m5 $3,036)", "token": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe", "price": 5.262e-05, "liq_usd": 13893}
 {"seq": 1430, "ts": 1797142134.4, "time": "06:08:54", "kind": "FILTER", "symbol": "MORPH", "msg": "liquidity $13,893 < $15,000", "token": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe"}
+{"seq": 1431, "ts": 1797142722.7, "time": "06:18:42", "kind": "SETUP", "symbol": "CTO", "msg": "volume surge x11.9 (m5 $4,275)", "token": "Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d", "price": 4.085e-06, "liq_usd": 3276}
+{"seq": 1432, "ts": 1797142722.7, "time": "06:18:42", "kind": "FILTER", "symbol": "CTO", "msg": "liquidity $3,276 < $15,000", "token": "Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d"}
+{"seq": 1433, "ts": 1797142935.6, "time": "06:22:15", "kind": "SETUP", "symbol": "Fatcoin", "msg": "volume surge x3.2 (m5 $5,959)", "token": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK", "price": 4.641e-05, "liq_usd": 14531}
+{"seq": 1434, "ts": 1797142935.6, "time": "06:22:15", "kind": "FILTER", "symbol": "Fatcoin", "msg": "liquidity $14,531 < $15,000", "token": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK"}
