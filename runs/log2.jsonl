@@ -1377,3 +1377,7 @@
 {"seq": 1377, "ts": 1797131564.7, "time": "03:12:44", "kind": "PASS", "symbol": "hacked", "msg": "no breakout above 1h high within 30m", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump"}
 {"seq": 1378, "ts": 1797132042.5, "time": "03:20:42", "kind": "SETUP", "symbol": "AMM", "msg": "new pair (age 5m); volume surge x11.3 (m5 $72,958)", "token": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump", "price": 4.797e-05, "liq_usd": 13149}
 {"seq": 1379, "ts": 1797132042.5, "time": "03:20:42", "kind": "FILTER", "symbol": "AMM", "msg": "liquidity $13,149 < $15,000", "token": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump"}
+{"seq": 1380, "ts": 1797132708.1, "time": "03:31:48", "kind": "SETUP", "symbol": "Fatcoin", "msg": "new pair (age 57m)", "token": "59uvJjAacYAY7MzzrvBeMt3mviXQq55v3ch4VbEvpump", "price": 1.043e-05, "liq_usd": 0}
+{"seq": 1381, "ts": 1797132708.1, "time": "03:31:48", "kind": "FILTER", "symbol": "Fatcoin", "msg": "liquidity $0 < $15,000", "token": "59uvJjAacYAY7MzzrvBeMt3mviXQq55v3ch4VbEvpump"}
+{"seq": 1382, "ts": 1797132769.1, "time": "03:32:49", "kind": "SETUP", "symbol": "TB", "msg": "new pair (age 5m); volume surge x12.0 (m5 $69,266)", "token": "7EP9isysHWtVJBAE1yN8kWwekXdk3qcnSyh9o7Vmpump", "price": 1.133e-05, "liq_usd": 0}
+{"seq": 1383, "ts": 1797132769.1, "time": "03:32:49", "kind": "FILTER", "symbol": "TB", "msg": "liquidity $0 < $15,000", "token": "7EP9isysHWtVJBAE1yN8kWwekXdk3qcnSyh9o7Vmpump"}
