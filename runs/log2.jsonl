@@ -1346,3 +1346,7 @@
 {"seq": 1346, "ts": 1797126176.8, "time": "01:42:56", "kind": "FILTER", "symbol": "xQc", "msg": "danger: Creator history of rugged tokens; rug score 75 > 30.0", "token": "7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump"}
 {"seq": 1347, "ts": 1797126239.0, "time": "01:43:58", "kind": "SETUP", "symbol": "RAGEPROMPT", "msg": "new pair (age 19m)", "token": "3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump", "price": 4.08e-05, "liq_usd": 12356}
 {"seq": 1348, "ts": 1797126239.0, "time": "01:43:58", "kind": "FILTER", "symbol": "RAGEPROMPT", "msg": "liquidity $12,356 < $15,000", "token": "3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump"}
+{"seq": 1349, "ts": 1797126486.8, "time": "01:48:06", "kind": "SETUP", "symbol": "MORPH", "msg": "volume surge x3.8 (m5 $7,218)", "token": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe", "price": 4.476e-05, "liq_usd": 12605}
+{"seq": 1350, "ts": 1797126486.8, "time": "01:48:06", "kind": "FILTER", "symbol": "MORPH", "msg": "liquidity $12,605 < $15,000", "token": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe"}
+{"seq": 1351, "ts": 1797126703.4, "time": "01:51:43", "kind": "SETUP", "symbol": "ABTC", "msg": "volume surge x7.9 (m5 $3,191)", "token": "6siMmnfxnQzWGg5CKzKc6jpdGjr2NwVNJjCaVzEjETCH", "price": 5.673e-06, "liq_usd": 0}
+{"seq": 1352, "ts": 1797126703.4, "time": "01:51:43", "kind": "FILTER", "symbol": "ABTC", "msg": "liquidity $0 < $15,000", "token": "6siMmnfxnQzWGg5CKzKc6jpdGjr2NwVNJjCaVzEjETCH"}
