@@ -1456,3 +1456,7 @@
 {"seq": 1456, "ts": 1797149353.0, "time": "08:09:13", "kind": "SETUP", "symbol": "VOID", "msg": "new pair (age 19m)", "token": "8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump", "price": 1.986e-05, "liq_usd": 0}
 {"seq": 1457, "ts": 1797149353.0, "time": "08:09:13", "kind": "FILTER", "symbol": "VOID", "msg": "liquidity $0 < $15,000", "token": "8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump"}
 {"seq": 1458, "ts": 1797149952.7, "time": "08:19:12", "kind": "PASS", "symbol": "PULSE", "msg": "no breakout above 1h high within 30m", "token": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump"}
+{"seq": 1459, "ts": 1797150551.3, "time": "08:29:11", "kind": "SETUP", "symbol": "Tuzki", "msg": "new pair (age 6m); volume surge x7.8 (m5 $21,906)", "token": "seGFgVbBErLR8Cz9AQ4J9EuFJ8ZsVsGQTb8HGVypump", "price": 1.111e-05, "liq_usd": 0}
+{"seq": 1460, "ts": 1797150551.3, "time": "08:29:11", "kind": "FILTER", "symbol": "Tuzki", "msg": "liquidity $0 < $15,000", "token": "seGFgVbBErLR8Cz9AQ4J9EuFJ8ZsVsGQTb8HGVypump"}
+{"seq": 1461, "ts": 1797150734.0, "time": "08:32:13", "kind": "SETUP", "symbol": "PULSE", "msg": "new pair (age 9m); volume surge x8.3 (m5 $7,343)", "token": "3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump", "price": 8.78e-05, "liq_usd": 17915}
+{"seq": 1462, "ts": 1797150734.0, "time": "08:32:13", "kind": "FILTER", "symbol": "PULSE", "msg": "danger: Creator history of rugged tokens; danger: Top 10 holders high ownership; danger: High ownership; rug score 81 > 30.0", "token": "3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump"}
