@@ -1418,3 +1418,4 @@
 {"seq": 1418, "ts": 1797138856.6, "time": "05:14:16", "kind": "FILTER", "symbol": "BTC", "msg": "liquidity $1,421 < $15,000", "token": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump"}
 {"seq": 1419, "ts": 1797139079.8, "time": "05:17:59", "kind": "SETUP", "symbol": "CTO", "msg": "volume surge x3.5 (m5 $11,905)", "token": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump", "price": 1.129e-06, "liq_usd": 1199}
 {"seq": 1420, "ts": 1797139079.8, "time": "05:17:59", "kind": "FILTER", "symbol": "CTO", "msg": "liquidity $1,199 < $15,000", "token": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump"}
+{"seq": 1421, "ts": 1797140216.3, "time": "05:36:56", "kind": "SETUP", "symbol": "Poppy", "msg": "volume surge x8.2 (m5 $5,871)", "token": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "price": 0.000243, "liq_usd": 40910}
