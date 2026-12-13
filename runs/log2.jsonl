@@ -1507,3 +1507,5 @@
 {"seq": 1507, "ts": 1797166224.3, "time": "12:50:24", "kind": "FILTER", "symbol": "DAEMON", "msg": "liquidity $0 < $15,000", "token": "7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH"}
 {"seq": 1508, "ts": 1797166295.8, "time": "12:51:35", "kind": "SETUP", "symbol": "FUCKOFF", "msg": "new pair (age 16m); volume surge x3.3 (m5 $4,115)", "token": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo", "price": 7.952e-06, "liq_usd": 0}
 {"seq": 1509, "ts": 1797166295.8, "time": "12:51:35", "kind": "FILTER", "symbol": "FUCKOFF", "msg": "liquidity $0 < $15,000", "token": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo"}
+{"seq": 1510, "ts": 1797167684.0, "time": "13:14:44", "kind": "SETUP", "symbol": "hacked", "msg": "volume surge x5.0 (m5 $3,665)", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "price": 0.0001579, "liq_usd": 28533}
+{"seq": 1511, "ts": 1797167684.0, "time": "13:14:44", "kind": "FILTER", "symbol": "hacked", "msg": "rug check unavailable (TimeoutError)", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump"}
