@@ -1473,3 +1473,5 @@
 {"seq": 1473, "ts": 1797154479.7, "time": "09:34:39", "kind": "FILTER", "symbol": "Crocothy", "msg": "liquidity $0 < $15,000", "token": "29D5jpQgwhyDKj8FtABjj56b96P5rAtQ8f4J6pxBpump"}
 {"seq": 1474, "ts": 1797155591.5, "time": "09:53:11", "kind": "SETUP", "symbol": "きなこ", "msg": "new pair (age 6m); volume surge x5.1 (m5 $35,278)", "token": "A9a1VrFTCKHeU2savexH1ywHaS4NSTtGbZ5PMNkCpump", "price": 2.112e-05, "liq_usd": 8436}
 {"seq": 1475, "ts": 1797155591.5, "time": "09:53:11", "kind": "FILTER", "symbol": "きなこ", "msg": "liquidity $8,436 < $15,000", "token": "A9a1VrFTCKHeU2savexH1ywHaS4NSTtGbZ5PMNkCpump"}
+{"seq": 1476, "ts": 1797156025.4, "time": "10:00:25", "kind": "SETUP", "symbol": "QCAT", "msg": "new pair (age 5m); volume surge x8.7 (m5 $10,001)", "token": "Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump", "price": 2.102e-05, "liq_usd": 8316}
+{"seq": 1477, "ts": 1797156025.4, "time": "10:00:25", "kind": "FILTER", "symbol": "QCAT", "msg": "liquidity $8,316 < $15,000", "token": "Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump"}
