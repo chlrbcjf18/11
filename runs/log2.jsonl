@@ -1328,3 +1328,5 @@
 {"seq": 1328, "ts": 1797123252.6, "time": "00:54:12", "kind": "SETUP", "symbol": "BURNT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $44,925)", "token": "9Yhb7KbLmQhwK7Z9K11DUtqWiLu49uo888zhCTr2pump", "price": 1.259e-05, "liq_usd": 0}
 {"seq": 1329, "ts": 1797123252.6, "time": "00:54:12", "kind": "FILTER", "symbol": "BURNT", "msg": "liquidity $0 < $15,000", "token": "9Yhb7KbLmQhwK7Z9K11DUtqWiLu49uo888zhCTr2pump"}
 {"seq": 1330, "ts": 1797123479.3, "time": "00:57:59", "kind": "SETUP", "symbol": "BTC", "msg": "new pair (age 39m)", "token": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump", "price": 0.0002141, "liq_usd": 29111}
+{"seq": 1331, "ts": 1797124268.5, "time": "01:11:08", "kind": "SETUP", "symbol": "Catemas", "msg": "new pair (age 10m); volume surge x6.2 (m5 $12,878)", "token": "BbDpeco82944tEwZ613dcr43LCKMSEDvnN8A91Yrpump", "price": 1.349e-05, "liq_usd": 0}
+{"seq": 1332, "ts": 1797124268.5, "time": "01:11:08", "kind": "FILTER", "symbol": "Catemas", "msg": "liquidity $0 < $15,000", "token": "BbDpeco82944tEwZ613dcr43LCKMSEDvnN8A91Yrpump"}
