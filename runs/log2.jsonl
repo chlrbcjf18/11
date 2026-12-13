@@ -1368,3 +1368,10 @@
 {"seq": 1368, "ts": 1797130985.9, "time": "03:03:05", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
 {"seq": 1369, "ts": 1797130985.9, "time": "03:03:05", "kind": "SETUP", "symbol": "BITPENGU", "msg": "new pair (age 12m); volume surge x3.0 (m5 $61,035)", "token": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump", "price": 0.000369, "liq_usd": 38357}
 {"seq": 1370, "ts": 1797130985.9, "time": "03:03:05", "kind": "FILTER", "symbol": "BITPENGU", "msg": "danger: Single holder ownership; rug score 43 > 30.0", "token": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump"}
+{"seq": 1371, "ts": 1797131323.7, "time": "03:08:43", "kind": "SETUP", "symbol": "FEAT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $31,786)", "token": "8y8TstZfPBNpjjvjUhR9UjrohfPYpnFcHasqfb6ZrVfJ", "price": 1.636e-05, "liq_usd": 0}
+{"seq": 1372, "ts": 1797131323.7, "time": "03:08:43", "kind": "FILTER", "symbol": "FEAT", "msg": "liquidity $0 < $15,000", "token": "8y8TstZfPBNpjjvjUhR9UjrohfPYpnFcHasqfb6ZrVfJ"}
+{"seq": 1373, "ts": 1797131476.4, "time": "03:11:16", "kind": "SETUP", "symbol": "CTO", "msg": "new pair (age 12m); volume surge x5.6 (m5 $39,594)", "token": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump", "price": 0.0001042, "liq_usd": 19730}
+{"seq": 1374, "ts": 1797131476.4, "time": "03:11:16", "kind": "FILTER", "symbol": "CTO", "msg": "top10 holders 46.7% > 35%", "token": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump"}
+{"seq": 1375, "ts": 1797131538.2, "time": "03:12:18", "kind": "SETUP", "symbol": "CHEWNALD", "msg": "new pair (age 32m)", "token": "AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump", "price": 0.0001242, "liq_usd": 21719}
+{"seq": 1376, "ts": 1797131538.2, "time": "03:12:18", "kind": "FILTER", "symbol": "CHEWNALD", "msg": "danger: Creator history of rugged tokens; rug score 80 > 30.0", "token": "AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump"}
+{"seq": 1377, "ts": 1797131564.7, "time": "03:12:44", "kind": "PASS", "symbol": "hacked", "msg": "no breakout above 1h high within 30m", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump"}
