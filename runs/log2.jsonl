@@ -1423,3 +1423,8 @@
 {"seq": 1423, "ts": 1797140704.2, "time": "05:45:04", "kind": "FILTER", "symbol": "-‿-", "msg": "liquidity $0 < $15,000", "token": "2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump"}
 {"seq": 1424, "ts": 1797141622.0, "time": "06:00:22", "kind": "SETUP", "symbol": "MEAT", "msg": "new pair (age 5m); volume surge x12.0 (m5 $22,735)", "token": "G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump", "price": 6.233e-06, "liq_usd": 0}
 {"seq": 1425, "ts": 1797141622.0, "time": "06:00:22", "kind": "FILTER", "symbol": "MEAT", "msg": "liquidity $0 < $15,000", "token": "G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump"}
+{"seq": 1426, "ts": 1797142017.8, "time": "06:06:57", "kind": "PASS", "symbol": "Poppy", "msg": "no breakout above 1h high within 30m", "token": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"}
+{"seq": 1427, "ts": 1797142043.2, "time": "06:07:23", "kind": "SETUP", "symbol": "ZKCOIN", "msg": "new pair (age 35m)", "token": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd", "price": 2.612e-05, "liq_usd": 9657}
+{"seq": 1428, "ts": 1797142043.2, "time": "06:07:23", "kind": "FILTER", "symbol": "ZKCOIN", "msg": "liquidity $9,657 < $15,000", "token": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd"}
+{"seq": 1429, "ts": 1797142134.4, "time": "06:08:54", "kind": "SETUP", "symbol": "MORPH", "msg": "volume surge x6.2 (m5 $3,036)", "token": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe", "price": 5.262e-05, "liq_usd": 13893}
+{"seq": 1430, "ts": 1797142134.4, "time": "06:08:54", "kind": "FILTER", "symbol": "MORPH", "msg": "liquidity $13,893 < $15,000", "token": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe"}
