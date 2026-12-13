@@ -1375,3 +1375,5 @@
 {"seq": 1375, "ts": 1797131538.2, "time": "03:12:18", "kind": "SETUP", "symbol": "CHEWNALD", "msg": "new pair (age 32m)", "token": "AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump", "price": 0.0001242, "liq_usd": 21719}
 {"seq": 1376, "ts": 1797131538.2, "time": "03:12:18", "kind": "FILTER", "symbol": "CHEWNALD", "msg": "danger: Creator history of rugged tokens; rug score 80 > 30.0", "token": "AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump"}
 {"seq": 1377, "ts": 1797131564.7, "time": "03:12:44", "kind": "PASS", "symbol": "hacked", "msg": "no breakout above 1h high within 30m", "token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump"}
+{"seq": 1378, "ts": 1797132042.5, "time": "03:20:42", "kind": "SETUP", "symbol": "AMM", "msg": "new pair (age 5m); volume surge x11.3 (m5 $72,958)", "token": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump", "price": 4.797e-05, "liq_usd": 13149}
+{"seq": 1379, "ts": 1797132042.5, "time": "03:20:42", "kind": "FILTER", "symbol": "AMM", "msg": "liquidity $13,149 < $15,000", "token": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump"}
