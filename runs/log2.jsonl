@@ -1467,3 +1467,7 @@
 {"seq": 1467, "ts": 1797151402.4, "time": "08:43:22", "kind": "PLAN", "symbol": "", "msg": "run until 2026-12-13 23:59"}
 {"seq": 1468, "ts": 1797153081.3, "time": "09:11:21", "kind": "SETUP", "symbol": "Uni", "msg": "new pair (age 5m); volume surge x9.0 (m5 $39,846)", "token": "79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump", "price": 2.904e-05, "liq_usd": 10251}
 {"seq": 1469, "ts": 1797153081.3, "time": "09:11:21", "kind": "FILTER", "symbol": "Uni", "msg": "liquidity $10,251 < $15,000", "token": "79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump"}
+{"seq": 1470, "ts": 1797154423.6, "time": "09:33:43", "kind": "SETUP", "symbol": "WAHA", "msg": "new pair (age 5m); volume surge x12.0 (m5 $21,502)", "token": "7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump", "price": 8.549e-06, "liq_usd": 0}
+{"seq": 1471, "ts": 1797154423.6, "time": "09:33:43", "kind": "FILTER", "symbol": "WAHA", "msg": "liquidity $0 < $15,000", "token": "7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump"}
+{"seq": 1472, "ts": 1797154479.7, "time": "09:34:39", "kind": "SETUP", "symbol": "Crocothy", "msg": "new pair (age 5m); volume surge x12.0 (m5 $31,578)", "token": "29D5jpQgwhyDKj8FtABjj56b96P5rAtQ8f4J6pxBpump", "price": 1.218e-05, "liq_usd": 0}
+{"seq": 1473, "ts": 1797154479.7, "time": "09:34:39", "kind": "FILTER", "symbol": "Crocothy", "msg": "liquidity $0 < $15,000", "token": "29D5jpQgwhyDKj8FtABjj56b96P5rAtQ8f4J6pxBpump"}
