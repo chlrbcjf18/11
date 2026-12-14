@@ -105,6 +105,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .sheet h2{margin:0 0 12px;font-size:26px;display:flex;align-items:center;gap:10px}
 .sheet h2 span{flex:1}
 .sheet h3{margin:18px 0 8px;font-size:18px;color:var(--blue)}
+.sheet h3 small{font-size:13px;color:var(--mute);font-weight:700}
+.kidset{margin-top:14px;padding:4px 14px 14px;border-radius:16px;background:#fbf9f0;border:2px solid var(--line)}
 .f{display:grid;grid-template-columns:130px 1fr;gap:8px 10px;align-items:center;font-weight:700}
 .f.two{grid-template-columns:130px 1fr 150px}
 input[type=text],input[type=time],input[type=number],textarea{font:inherit;font-size:18px;padding:10px 12px;border:2px solid var(--line);border-radius:12px;width:100%;-webkit-user-select:text;user-select:text;background:#fff;color:var(--ink)}
@@ -179,10 +181,11 @@ const KEY='morningMission.v1';
 const DOW=['일','월','화','수','목','금','토'];
 const DEFAULT={
   cfg:{
-    kids:[{name:'첫째',depart:'08:20'},{name:'둘째',depart:'08:20'}],
+    kids:[
+      {name:'건후',depart:'08:20',routine:['🚽 화장실 다녀오기','🧼 세수하고 로션 바르기','🍚 아침밥 먹기','🪥 양치하기','👕 옷 갈아입기','🎒 가방 챙기기','👟 양말·신발 신기'],supplies:{0:'',1:'태권도가방',2:'태권도가방',3:'',4:'',5:'태권도가방',6:''}},
+      {name:'윤후',depart:'08:20',routine:['🚽 화장실 다녀오기','🧼 세수하고 로션 바르기','🍚 아침밥 먹기','🪥 양치하기','👕 옷 갈아입기','🎒 가방 챙기기','👟 양말·신발 신기'],supplies:{0:'',1:'',2:'',3:'',4:'',5:'',6:''}}
+    ],
     start:'07:30',
-    routine:['🚽 화장실 다녀오기','🧼 세수하고 로션 바르기','🍚 아침밥 먹기','🪥 양치하기','👕 옷 갈아입기','🎒 가방 챙기기','👟 양말·신발 신기'],
-    supplies:{0:'',1:'태권도가방',2:'태권도가방',3:'',4:'',5:'태권도가방',6:''},
     wake:true,sound:true,autoMusic:true,vol:0.6,
     loc:{name:'안양시 동안구 비산동',lat:37.3975,lon:126.9450},
     custom:[]
@@ -211,9 +214,22 @@ let S=load();
 function load(){
   try{
     const s=JSON.parse(localStorage.getItem(KEY));
-    if(s&&s.cfg){s.cfg=Object.assign({},DEFAULT.cfg,s.cfg);s.days=s.days||{};return s}
+    if(s&&s.cfg){s.cfg=Object.assign({},DEFAULT.cfg,s.cfg);s.days=s.days||{};migrate(s.cfg);return s}
   }catch(e){}
   return JSON.parse(JSON.stringify(DEFAULT));
+}
+// 예전 버전(두 아이 공통 미션·준비물) → 아이별 항목으로 옮기기
+function migrate(c){
+  c.kids.forEach((k,i)=>{
+    if(k.name==='첫째')k.name='건후';
+    if(k.name==='둘째')k.name='윤후';
+    if(!Array.isArray(k.routine))k.routine=(c.routine||DEFAULT.cfg.kids[i].routine).slice();
+    if(!k.supplies){
+      k.supplies=Object.assign({},c.supplies||DEFAULT.cfg.kids[i].supplies);
+      if(k.name==='윤후')for(const d in k.supplies)   // 윤후는 태권도 안 감
+        k.supplies[d]=k.supplies[d].split(',').map(x=>x.trim()).filter(x=>x&&x!=='태권도가방').join(', ');
+    }
+  });
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 
@@ -227,8 +243,8 @@ function splitItem(line){ // "🧼 세수하기" → {em,lb}
   const m=line.trim().match(/^(\p{Extended_Pictographic}[️‍\p{Extended_Pictographic}]*)\s*(.+)$/u);
   return m?{em:m[1],lb:m[2]}:{em:'✅',lb:line.trim()};
 }
-function routine(){return S.cfg.routine.map(l=>l.trim()).filter(Boolean)}
-function supplies(dow){return (S.cfg.supplies[dow]||'').split(',').map(s=>s.trim()).filter(Boolean)}
+function routine(i){return (S.cfg.kids[i].routine||[]).map(l=>l.trim()).filter(Boolean)}
+function supplies(i,dow){return ((S.cfg.kids[i].supplies||{})[dow]||'').split(',').map(s=>s.trim()).filter(Boolean)}
 function dayRec(key,k){S.days[key]=S.days[key]||{};S.days[key][k]=S.days[key][k]||{c:{}};return S.days[key][k]}
 function stickerPool(){return STICKERS.map(([e,c])=>({e,c})).concat(S.cfg.custom.map(img=>({img})))}
 function stkHTML(st){
@@ -349,15 +365,15 @@ function renderAffirm(){
   const d=new Date(),n=Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2024,0,1))/864e5);
   $('affirm').textContent='“'+AFFIRM[((n%AFFIRM.length)+AFFIRM.length)%AFFIRM.length]+'”';
 }
-function tasksFor(){
+function tasksFor(i){
   const dow=new Date().getDay();
-  return {r:routine(),s:supplies(dow)};
+  return {r:routine(i),s:supplies(i,dow)};
 }
 function isDone(rec,t){return t.r.every(x=>rec.c['r:'+x])&&t.s.every(x=>rec.c['s:'+x])&&(t.r.length+t.s.length>0)}
 function renderKids(){
-  const key=dkey(new Date()),t=tasksFor(),dow=new Date().getDay();
+  const key=dkey(new Date()),dow=new Date().getDay();
   $('kids').innerHTML=S.cfg.kids.map((k,i)=>{
-    const rec=dayRec(key,i),total=t.r.length+t.s.length;
+    const t=tasksFor(i),rec=dayRec(key,i),total=t.r.length+t.s.length;
     const n=t.r.filter(x=>rec.c['r:'+x]).length+t.s.filter(x=>rec.c['s:'+x]).length;
     const done=isDone(rec,t);
     const item=(pre,x,sup)=>{const p=splitItem(x),on=rec.c[pre+x];
@@ -389,7 +405,7 @@ $('kids').addEventListener('click',e=>{
   const b=e.target.closest('[data-board]');
   if(b){openBoard(+b.dataset.board);return}
   const it=e.target.closest('.item');if(!it)return;
-  const i=+it.dataset.k,id=it.dataset.id,key=dkey(new Date()),rec=dayRec(key,i),t=tasksFor();
+  const i=+it.dataset.k,id=it.dataset.id,key=dkey(new Date()),rec=dayRec(key,i),t=tasksFor(i);
   const was=isDone(rec,t);
   if(rec.c[id])delete rec.c[id];else rec.c[id]=1;
   const now=isDone(rec,t);
@@ -521,11 +537,12 @@ function openSettings(){
     <div class="f two">${c.kids.map((k,i)=>`<span>${i+1}번 트레이너</span><input type="text" id="sName${i}" value="${esc(k.name)}" maxlength="10"><input type="time" id="sDep${i}" value="${k.depart}">`).join('')}
       <span>미션 시작 시간</span><input type="time" id="sStart" value="${c.start}"><span></span></div>
 
-    <h3>아침 준비 미션 (한 줄에 하나, 맨 앞에 이모지)</h3>
-    <textarea id="sRoutine">${esc(c.routine.join('\n'))}</textarea>
-
-    <h3>요일별 방과후 준비물 (쉼표로 여러 개)</h3>
-    <div class="f">${[1,2,3,4,5,6,0].map(d=>`<span>${DOW[d]}요일</span><input type="text" id="sSup${d}" value="${esc(c.supplies[d]||'')}" placeholder="없음">`).join('')}</div>
+    ${c.kids.map((k,i)=>`<div class="kidset">
+      <h3>🧢 ${esc(k.name)} · 아침 준비 미션 <small>(한 줄에 하나, 맨 앞에 이모지)</small></h3>
+      <textarea id="sRoutine${i}">${esc((k.routine||[]).join('\n'))}</textarea>
+      <h3>🎒 ${esc(k.name)} · 요일별 방과후 준비물 <small>(쉼표로 여러 개, 없으면 비워 두기)</small></h3>
+      <div class="f">${[1,2,3,4,5,6,0].map(d=>`<span>${DOW[d]}요일</span><input type="text" id="sSup${i}_${d}" value="${esc((k.supplies||{})[d]||'')}" placeholder="없음">`).join('')}</div>
+    </div>`).join('')}
 
     <h3>날씨 위치</h3>
     <div class="f"><span>표시 이름</span><input type="text" id="sLoc" value="${esc(c.loc.name)}">
@@ -559,15 +576,17 @@ function openSettings(){
     c.start=$('sStart').value||c.start;
     c.sound=$('sSound').checked;c.autoMusic=$('sAuto').checked;c.vol=parseFloat($('sVol').value)||.6;
     if(music.gain)music.gain.gain.value=.55*c.vol;if(c.autoMusic)autoStopKey='';
-    const r=$('sRoutine').value.split('\n').map(s=>s.trim()).filter(Boolean);if(r.length)c.routine=r;
-    for(let d=0;d<7;d++)c.supplies[d]=$('sSup'+d).value.trim();
+    c.kids.forEach((k,i)=>{
+      const r=$('sRoutine'+i).value.split('\n').map(s=>s.trim()).filter(Boolean);if(r.length)k.routine=r;
+      k.supplies=k.supplies||{};for(let d=0;d<7;d++)k.supplies[d]=$('sSup'+i+'_'+d).value.trim();
+    });
     const lat=parseFloat($('sLat').value),lon=parseFloat($('sLon').value);
     const moved=lat!==c.loc.lat||lon!==c.loc.lon;
     c.loc.name=$('sLoc').value.trim()||c.loc.name;if(isFinite(lat)&&isFinite(lon)){c.loc.lat=lat;c.loc.lon=lon}
     c.custom=custom;
     // 설정 변경 후 완료 상태 재계산
-    const key=dkey(new Date()),t=tasksFor();
-    c.kids.forEach((k,i)=>{const rec=dayRec(key,i);if(!isDone(rec,t))delete rec.st});
+    const key=dkey(new Date());
+    c.kids.forEach((k,i)=>{const rec=dayRec(key,i);if(!isDone(rec,tasksFor(i)))delete rec.st});
     save();$('setModal').classList.remove('show');renderAll();renderWeather();if(moved)loadWeather(true);
   };
   $('setModal').classList.add('show');
