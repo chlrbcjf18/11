@@ -133,6 +133,39 @@ textarea{min-height:170px;resize:vertical}
 .cele.show{display:flex}
 .cele .bigstk{width:200px;height:200px;--s:200px}
 .cele h1{font-size:40px;margin:0}.cele p{font-size:22px;margin:0;font-weight:700}
+.boardbtn.dex{background:var(--red)}
+/* 몬스터 잡기 */
+.catch{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:2vmin;background:rgba(20,24,50,.75);z-index:19;color:#fff;text-align:center}
+.catch.show{display:flex}
+.cstage{position:relative;width:46vmin;height:46vmin;display:grid;place-items:center}
+.ball{position:absolute;width:26vmin;height:26vmin;border-radius:50%;border:1.4vmin solid #1d2c5e;overflow:hidden;
+  background:linear-gradient(#e3350d 0 46%,#1d2c5e 46% 54%,#fff 54%);box-shadow:0 2vmin 0 rgba(0,0,0,.25)}
+.ball:after{content:"";position:absolute;left:50%;top:50%;width:7vmin;height:7vmin;margin:-3.5vmin;border-radius:50%;background:#fff;border:1.3vmin solid #1d2c5e;box-sizing:border-box}
+.ball.go{animation:bdrop .55s cubic-bezier(.3,1.6,.5,1) both,bshake .9s .6s ease-in-out both}
+.ball.pop{animation:bpop .35s ease-in forwards}
+@keyframes bdrop{0%{transform:translateY(-70vh) rotate(-540deg)}100%{transform:none}}
+@keyframes bshake{0%,100%{transform:rotate(0)}15%{transform:rotate(-22deg)}30%{transform:rotate(18deg)}45%{transform:rotate(-14deg)}60%{transform:rotate(10deg)}75%{transform:rotate(-5deg)}}
+@keyframes bpop{to{transform:scale(1.6);opacity:0}}
+.flash{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fff 0 20%,rgba(255,240,150,.8) 40%,transparent 70%);opacity:0}
+.flash.on{animation:flash .6s ease-out}
+@keyframes flash{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(1.6)}}
+.mon{position:absolute;width:34vmin;height:34vmin;border-radius:50%;display:grid;place-items:center;font-size:20vmin;line-height:1;
+  background:radial-gradient(circle at 50% 40%,#fff 0 30%,var(--mc,#ffcb05) 75%);border:1.2vmin solid #fff;box-shadow:0 0 6vmin var(--mc,#ffcb05);opacity:0;overflow:hidden}
+.mon img{width:100%;height:100%;object-fit:cover}
+.mon.on{animation:mon .6s cubic-bezier(.2,1.8,.4,1) forwards}
+@keyframes mon{0%{opacity:0;transform:scale(.2) translateY(10vmin)}100%{opacity:1;transform:none}}
+.ctxt{opacity:0;transition:opacity .3s}.ctxt.on{opacity:1}
+.ctxt h2{margin:0;font-size:max(28px,5.5vmin)}.ctxt p{margin:.6vmin 0 0;font-size:max(17px,3vmin);font-weight:800}
+.rar{display:inline-block;margin-top:1vmin;padding:.5vmin 2vmin;border-radius:99px;font-size:max(14px,2.4vmin);font-weight:900;background:#fff;color:var(--navy)}
+.rar.r2{background:#bfe3ff;color:#0b4a8a}.rar.r3{background:linear-gradient(90deg,#ffe066,#ff9ad5,#9ad0ff);color:#4a2a00}
+.dexgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.dexc{border-radius:16px;background:#f6f4ea;padding:8px 4px;text-align:center;font-weight:800;font-size:14px;position:relative}
+.dexc .mi{width:64px;height:64px;margin:0 auto 4px;border-radius:50%;display:grid;place-items:center;font-size:38px;background:radial-gradient(circle at 50% 40%,#fff 0 30%,var(--mc) 80%);overflow:hidden}
+.dexc .mi img{width:100%;height:100%;object-fit:cover}
+.dexc.no .mi{background:#ddd8c4;filter:brightness(0);opacity:.25}
+.dexc.no{color:#b3ad96}
+.dexc .cnt{position:absolute;right:6px;top:4px;font-size:12px;color:var(--red)}
+.dexc .st{font-size:11px;color:var(--mute)}
 .conf{position:fixed;top:-20px;font-size:28px;animation:fall linear forwards;z-index:21;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
 
@@ -174,6 +207,7 @@ textarea{min-height:170px;resize:vertical}
 <div class="modal" id="boardModal"><div class="sheet" id="boardSheet"></div></div>
 <div class="modal" id="setModal"><div class="sheet" id="setSheet"></div></div>
 <div class="cele" id="cele"></div>
+<div class="catch" id="catch"></div>
 
 <script>
 'use strict';
@@ -393,7 +427,7 @@ function renderKids(){
       <div class="sect">아침 준비 미션</div>
       <div class="items main">${t.r.map(x=>item('r:',x,false)).join('')}</div>
       ${t.s.length?`<div class="sect">🎒 ${DOW[dow]}요일 방과후 준비물</div><div class="items">${t.s.map(x=>item('s:',x,true)).join('')}</div>`:''}
-      <div class="week">${week}<button class="boardbtn" data-board="${i}">도장판<br>${countStickers(i)}개</button></div>
+      <div class="week">${week}<button class="boardbtn dex" data-dex="${i}">도감<br>${Object.keys(dexOf(i)).length}종</button><button class="boardbtn" data-board="${i}">도장판<br>${countStickers(i)}개</button></div>
     </div>`;
   }).join('');
   save();tickSoon();fit();
@@ -404,20 +438,91 @@ function countStickers(i){return Object.values(S.days).filter(d=>d[i]&&d[i].st).
 $('kids').addEventListener('click',e=>{
   const b=e.target.closest('[data-board]');
   if(b){openBoard(+b.dataset.board);return}
+  const dx=e.target.closest('[data-dex]');
+  if(dx){openDex(+dx.dataset.dex);return}
   const it=e.target.closest('.item');if(!it)return;
   const i=+it.dataset.k,id=it.dataset.id,key=dkey(new Date()),rec=dayRec(key,i),t=tasksFor(i);
   const was=isDone(rec,t);
   if(rec.c[id])delete rec.c[id];else rec.c[id]=1;
   const now=isDone(rec,t);
+  // 처음 체크한 미션이면 몬스터 한 마리 (같은 날 같은 미션은 한 번만 → 껐다 켜기 반복 방지)
+  let caught=null;
+  if(rec.c[id]){
+    rec.m=rec.m||{};
+    if(!rec.m[id]){
+      const m=pickMon(i),d=dexOf(i),isNew=!d[m.id];
+      d[m.id]=(d[m.id]||0)+1;rec.m[id]=m.id;caught=catchFX(i,m,isNew);
+    }else beep([[880,0,.12]]);
+  }
   if(now&&!was){
     const pool=stickerPool();rec.st=pool[Math.floor(Math.random()*pool.length)];
-    renderKids();celebrate(i,rec.st);
+    renderKids();(caught||Promise.resolve()).then(()=>celebrate(i,rec.st));
   }else{
     if(!now)delete rec.st;
-    if(rec.c[id])beep([[880,0,.12]]);
     renderKids();
   }
 });
+
+/* ---------- 몬스터 잡기 ----------
+   미션 하나 체크할 때마다 볼이 날아와 흔들리다가 몬스터 한 마리를 잡는다.
+   몬스터는 이 앱에서 새로 만든 친구들(공식 캐릭터 아님). 설정의 '내 도장 그림'도 특별 몬스터로 등장. */
+const MONS=[ // [id, 이름, 그림, 색, 등급 1보통 2희귀 3전설]
+ ['m01','찌릿토','🐹','#ffd84a',1],['m02','불꽁이','🦎','#ff7a45',1],['m03','방울콩','🐸','#5fc9a0',1],['m04','새싹뿡','🌱','#7ed957',1],
+ ['m05','솜솜이','🐑','#e9e2ff',1],['m06','깡총몽','🐰','#ffc2d8',1],['m07','꿀벌봉','🐝','#ffcf3d',1],['m08','도토링','🐿️','#d9a066',1],
+ ['m09','부엉구','🦉','#c9a27a',1],['m10','펭글이','🐧','#8cc4ff',1],['m11','달팽쓰','🐌','#e7c88f',1],['m12','꽥꽥이','🦆','#9de0b0',1],
+ ['m13','뭉치곰','🐻','#c98f5b',1],['m14','냥냥코','🐱','#ffb7a0',1],['m15','멍뭉스','🐶','#f0cf9a',1],['m16','고슴톡','🦔','#c8b090',1],
+ ['m17','해파링','🪼','#c6a8ff',2],['m18','꼬마용','🐲','#6fd08c',2],['m19','여우별','🦊','#ff9a4d',2],['m20','나비샤','🦋','#9ab8ff',2],
+ ['m21','문어팡','🐙','#ff8fb1',2],['m22','거북돌','🐢','#5cc2b3',2],['m23','유령퐁','👻','#d8dcff',2],['m24','공룡쿵','🦖','#79c85a',2],
+ ['m25','상어칼','🦈','#7fb2e5',2],['m26','부엉달','🌙','#8f86e8',2],
+ ['m27','유니콘','🦄','#ffb3e6',3],['m28','불사조','🐦‍🔥','#ff6a3d',3],['m29','은하룡','🐉','#5a7cff',3],['m30','무지개','🌈','#ffd166',3]
+];
+const RARE=['','보통','희귀','✨전설✨'];
+function monList(){
+  return MONS.map(([id,n,e,c,r])=>({id,n,e,c,r})).concat(S.cfg.custom.map((img,k)=>({id:'c'+k,n:'특별 친구 '+(k+1),img,c:'#ffd166',r:2})));
+}
+function monById(id){return monList().find(m=>m.id===id)}
+function monFace(m){return m.img?`<img src="${m.img}" alt="">`:m.e}
+function dexOf(i){S.dex=S.dex||{};return S.dex[i]=S.dex[i]||{}}
+function pickMon(i){
+  const all=monList(),d=dexOf(i),roll=Math.random();
+  const r=roll<.05?3:roll<.30?2:1;
+  let pool=all.filter(m=>m.r===r);if(!pool.length)pool=all;
+  const fresh=pool.filter(m=>!d[m.id]);           // 아직 못 잡은 친구가 더 잘 나옴
+  if(fresh.length&&Math.random()<.7)pool=fresh;
+  return pool[Math.floor(Math.random()*pool.length)];
+}
+let catchQ=Promise.resolve();
+function catchFX(i,m,isNew){
+  catchQ=catchQ.then(()=>new Promise(done=>{
+    const c=$('catch');
+    c.innerHTML=`<div class="cstage"><div class="flash"></div><div class="mon" style="--mc:${m.c}">${monFace(m)}</div><div class="ball go"></div></div>
+      <div class="ctxt"><h2>${esc(m.n)}${m.n.match(/[가-힣]$/)&&((m.n.charCodeAt(m.n.length-1)-0xAC00)%28)?'을':'를'} 잡았다!</h2>
+      <p>${esc(S.cfg.kids[i].name)}의 도감 ${isNew?'<b style="color:#ffd84a">NEW!</b>':'+1'}</p><span class="rar r${m.r}">${RARE[m.r]}</span></div>`;
+    c.classList.add('show');
+    beep([[300,.6,.05],[300,.9,.05],[300,1.2,.05]]);
+    let closed=false;
+    const close=()=>{if(closed)return;closed=true;c.classList.remove('show');c.onclick=null;setTimeout(done,150)};
+    setTimeout(()=>{
+      c.querySelector('.ball').className='ball pop';c.querySelector('.flash').classList.add('on');
+      c.querySelector('.mon').classList.add('on');c.querySelector('.ctxt').classList.add('on');
+      beep(m.r===3?[[784,0,.12],[988,.1,.12],[1175,.2,.12],[1568,.3,.5]]:[[659,0,.1],[880,.1,.1],[1319,.2,.3]]);
+      c.onclick=close;setTimeout(close,m.r===3?2600:1700);
+    },1550);
+  }));
+  return catchQ;
+}
+
+/* ---------- 도감 ---------- */
+function openDex(i){
+  const d=dexOf(i),all=monList(),got=all.filter(m=>d[m.id]).length;
+  $('boardSheet').innerHTML=`<h2><span>📕 ${esc(S.cfg.kids[i].name)}의 도감 · ${got}/${all.length}</span><button class="btn gray" data-close>닫기</button></h2>
+    <p class="hint" style="margin:0 0 12px">미션을 하나 끝낼 때마다 한 마리씩 잡아요. 희귀는 25%, 전설은 5% 확률!</p>
+    <div class="dexgrid">${all.map(m=>{const n=d[m.id]||0;
+      return `<div class="dexc ${n?'':'no'}"><div class="mi" style="--mc:${m.c}">${monFace(m)}</div>${n?esc(m.n):'???'}
+        <div class="st">${RARE[m.r]}</div>${n>1?`<span class="cnt">×${n}</span>`:''}</div>`}).join('')}</div>`;
+  $('boardSheet').onclick=e=>{if(e.target.closest('[data-close]'))$('boardModal').classList.remove('show')};
+  $('boardModal').classList.add('show');
+}
 
 /* ---------- 축하 ---------- */
 function celebrate(i,st){
@@ -555,7 +660,7 @@ function openSettings(){
 
     <div class="acts">
       <button class="btn line" id="sResetToday">오늘 체크 초기화</button>
-      <button class="btn line" id="sResetAll">도장 기록 전체 삭제</button>
+      <button class="btn line" id="sResetAll">도장·도감 기록 전체 삭제</button>
       <span style="flex:1"></span>
       <button class="btn gray" id="sCancel">취소</button><button class="btn" id="sSave">저장</button>
     </div>`;
@@ -570,7 +675,7 @@ function openSettings(){
   $('sWake').onchange=e=>{S.cfg.wake=e.target.checked;save();S.cfg.wake?acquireWake():releaseWake()};
   $('sCancel').onclick=()=>$('setModal').classList.remove('show');
   $('sResetToday').onclick=()=>{if(confirm('오늘 체크와 오늘 도장을 지울까요?')){delete S.days[dkey(new Date())];save();renderKids()}};
-  $('sResetAll').onclick=()=>{if(confirm('지금까지 모은 도장 기록을 모두 지울까요? 되돌릴 수 없어요.')){S.days={};save();renderKids()}};
+  $('sResetAll').onclick=()=>{if(confirm('지금까지 모은 도장과 도감 기록을 모두 지울까요? 되돌릴 수 없어요.')){S.days={};S.dex={};save();renderKids()}};
   $('sSave').onclick=()=>{
     c.kids.forEach((k,i)=>{k.name=$('sName'+i).value.trim()||k.name;k.depart=$('sDep'+i).value||k.depart});
     c.start=$('sStart').value||c.start;
