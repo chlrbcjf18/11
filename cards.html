@@ -47,7 +47,7 @@
   .badge { width: 24mm; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 3mm; flex: none; }
   .badge b { font-size: 6mm; -webkit-text-stroke-width: 0.6mm; white-space: nowrap; }
   .name { flex: 1; min-width: 0; height: 100%; display: flex; align-items: center; padding: 0 3mm; font-size: 11mm; white-space: nowrap; overflow: hidden; }
-  .name .ex { font-style: italic; font-size: 14mm; margin-left: 1.5mm; letter-spacing: 0; }
+  .name .ex { font-style: italic; font-size: 1.27em; margin-left: 1.5mm; letter-spacing: 0; }
   .hp { display: flex; align-items: baseline; gap: 1.5mm; flex: none; }
   .hp small { font-size: 4.5mm; font-weight: 900; }
   .hp .num { font-size: 12mm; min-width: 14mm; text-align: right; }
@@ -170,7 +170,10 @@ const CARDS = [
     weak: 'W', weakX: '×2', retreat: 3, rule: '' },
   { id: 'yveltal', label: '이벨타르 EX', badge: ['기본', ''], name: '이벨타르', suffix: 'EX', hp: '170', type: 'D',
     moves: [{ cost: 'DC', name: '이블볼', dmg: '20+' }, { cost: 'DCC', name: 'Y사이클론', dmg: '90' }],
-    weak: 'L', weakX: '×2', retreat: 2, rule: 'EX 룰' }
+    weak: 'L', weakX: '×2', retreat: 2, rule: 'EX 룰' },
+  { id: 'palkia', label: '오리진 펄기아 VSTAR', badge: ['V진화', ''], name: '오리진 펄기아', suffix: 'VSTAR', hp: '280', type: 'W',
+    moves: [{ cost: 'WW', name: '공간의너울', dmg: '60+' }, { ability: true, pill: 'VSTAR 파워 · 특성', name: '스타포털' }],
+    weak: 'L', weakX: '×2', retreat: 2, rule: 'VSTAR 룰' }
 ];
 
 const ed = (cls, text, ph) => `<div class="${cls}" contenteditable data-ph="${ph}">${text || ''}</div>`;
@@ -198,7 +201,7 @@ function render(c) {
       </div>` + signRow();
   } else {
     const moves = c.moves.map(m => m.ability
-      ? `<div><div class="arow"><span class="pill">특성</span>${ed('aname outline', m.name, '특성 이름')}</div>${ed('txt', '', '여기를 눌러 특성 설명을 쓰세요')}</div>`
+      ? `<div><div class="arow"><span class="pill" contenteditable>${m.pill || '특성'}</span>${ed('aname outline', m.name, '특성 이름')}</div>${ed('txt', '', '여기를 눌러 특성 설명을 쓰세요')}</div>`
       : `<div><div class="arow">${[...m.cost].map(circ).join('')}${ed('aname outline', m.name, '기술 이름')}${ed('dmg outline', m.dmg, '데미지')}</div>${ed('txt', '', '여기를 눌러 기술 설명을 쓰세요')}</div>`).join('');
     h = `<div class="head">
         <div class="box badge"><b class="outline" contenteditable data-ph="단계">${c.badge[0]}</b><span contenteditable>${c.badge[1]}</span></div>
