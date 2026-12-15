@@ -173,7 +173,10 @@ const CARDS = [
     weak: 'L', weakX: '×2', retreat: 2, rule: 'EX 룰' },
   { id: 'palkia', label: '오리진 펄기아 VSTAR', badge: ['V진화', ''], name: '오리진 펄기아', suffix: 'VSTAR', hp: '280', type: 'W',
     moves: [{ cost: 'WW', name: '공간의너울', dmg: '60+' }, { ability: true, pill: 'VSTAR 파워 · 특성', name: '스타포털' }],
-    weak: 'L', weakX: '×2', retreat: 2, rule: 'VSTAR 룰' }
+    weak: 'L', weakX: '×2', retreat: 2, rule: 'VSTAR 룰' },
+  { id: 'sharpedo', label: '메가샤크니아 ex', badge: ['1진화', ''], name: '메가샤크니아', suffix: 'ex', hp: '330', type: 'D',
+    moves: [{ cost: 'D', name: '욕심내기엄니', dmg: '70' }, { cost: 'DD', name: '헝그리조', dmg: '120+' }],
+    weak: 'G', weakX: '×2', retreat: 0, rule: '메가진화 ex 룰' }
 ];
 
 const ed = (cls, text, ph) => `<div class="${cls}" contenteditable data-ph="${ph}">${text || ''}</div>`;
