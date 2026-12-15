@@ -164,7 +164,13 @@ const CARDS = [
     weak: 'D', weakX: '×2', retreat: 2, rule: 'ex 룰' },
   { id: 'charizard', label: '리자몽 ex', badge: ['2진화', ''], name: '리자몽', suffix: 'ex', hp: '330', type: 'R',
     moves: [{ cost: 'R', name: '브레이브윙', dmg: '60+' }, { cost: 'RRRR', name: '익스플로전볼텍스', dmg: '330' }],
-    weak: 'W', weakX: '×2', retreat: 2, rule: 'ex 룰' }
+    weak: 'W', weakX: '×2', retreat: 2, rule: 'ex 룰' },
+  { id: 'charizard0', label: '리자몽', badge: ['2진화', ''], name: '리자몽', suffix: '', hp: '120', type: 'R',
+    moves: [{ ability: true, name: '에너지번' }, { cost: 'RRRR', name: '회오리불꽃', dmg: '100' }],
+    weak: 'W', weakX: '×2', retreat: 3, rule: '' },
+  { id: 'yveltal', label: '이벨타르 EX', badge: ['기본', ''], name: '이벨타르', suffix: 'EX', hp: '170', type: 'D',
+    moves: [{ cost: 'DC', name: '이블볼', dmg: '20+' }, { cost: 'DCC', name: 'Y사이클론', dmg: '90' }],
+    weak: 'L', weakX: '×2', retreat: 2, rule: 'EX 룰' }
 ];
 
 const ed = (cls, text, ph) => `<div class="${cls}" contenteditable data-ph="${ph}">${text || ''}</div>`;
@@ -207,7 +213,7 @@ function render(c) {
           <div class="row">약점 ${circ(c.weak)}<span class="x outline" contenteditable data-ph="×2">${c.weakX}</span> 저항력 <span class="x outline" contenteditable data-ph="-"></span></div>
           <div class="row">후퇴 ${'C'.repeat(c.retreat).split('').map(circ).join('')}</div>
         </div>
-        <div class="box rule">${ed('tab outline', c.rule, '룰 이름')}${ed('txt', '', '여기를 눌러 설명 글을 쓰세요')}</div>
+        ${c.rule ? `<div class="box rule">${ed('tab outline', c.rule, '룰 이름')}${ed('txt', '', '여기를 눌러 설명 글을 쓰세요')}</div>` : ''}
       </div>` + signRow();
   }
   $('card').innerHTML = h;
