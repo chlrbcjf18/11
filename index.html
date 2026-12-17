@@ -125,7 +125,9 @@ textarea{min-height:170px;resize:vertical}
 .cal .d .n{position:absolute;left:5px;top:3px;font-size:11px}
 .cal .d .stk{width:78%;height:78%}
 .custom{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.custom .c{width:64px;height:64px;position:relative}
+.custom .c{width:64px;height:64px;position:relative;margin:0 auto}
+.custom .cm{width:96px;text-align:center}
+.custom .cm input{margin-top:6px;font-size:14px;padding:6px;text-align:center}
 .custom .c button{position:absolute;right:-6px;top:-6px;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;font-weight:900}
 
 /* 축하 */
@@ -267,6 +269,7 @@ function migrateDex(s){
   }
 }
 function migrate(c){
+  c.custom=(c.custom||[]).map((o,k)=>typeof o==='string'?{id:'c'+k,img:o,name:''}:o);
   c.kids.forEach((k,i)=>{
     if(k.name==='첫째')k.name='건후';
     if(k.name==='둘째')k.name='윤후';
@@ -293,7 +296,7 @@ function splitItem(line){ // "🧼 세수하기" → {em,lb}
 function routine(i){return (S.cfg.kids[i].routine||[]).map(l=>l.trim()).filter(Boolean)}
 function supplies(i,dow){return ((S.cfg.kids[i].supplies||{})[dow]||'').split(',').map(s=>s.trim()).filter(Boolean)}
 function dayRec(key,k){S.days[key]=S.days[key]||{};S.days[key][k]=S.days[key][k]||{c:{}};return S.days[key][k]}
-function stickerPool(){return STICKERS.map(([e,c])=>({e,c})).concat(S.cfg.custom.map(img=>({img})))}
+function stickerPool(){return STICKERS.map(([e,c])=>({e,c})).concat(S.cfg.custom.map(o=>({img:o.img})))}
 function stkHTML(st){
   if(!st)return '';
   return st.img?`<div class="stk"><img src="${st.img}" alt=""></div>`:`<div class="stk" style="--c:${st.c}">${st.e}</div>`;
@@ -484,7 +487,7 @@ const TYPES={ // 타입: [이름, 몸 색, 포인트 색]
  ice:['얼음','#8fdcf2','#ffffff'],dragon:['드래곤','#6b7bff','#ffcf5a'],ghost:['고스트','#8a6ad8','#e4d8ff'],fairy:['요정','#ff9ad5','#fff3a8'],
  rock:['바위','#b8a07a','#ece0c4'],ground:['땅','#d9a05b','#f4d9a8'],fly:['비행','#8fd3ff','#ffffff'],psy:['에스퍼','#ff6fa8','#c6a8ff'],
  steel:['강철','#a9b4c2','#ffd23f'],poison:['독','#a35fd0','#9be86a'],bug:['벌레','#9acd32','#ffb000'],fight:['격투','#e8584a','#ffe0c0'],
- dark:['악','#5a4c78','#ff4a6a'],normal:['노말','#f2d7b0','#ffb7a0'],legend:['전설','#ffd166','#ff9ad5']
+ dark:['악','#5a4c78','#ff4a6a'],normal:['노말','#f2d7b0','#ffb7a0'],legend:['전설','#ffd166','#ff9ad5'],mine:['내 몬스터','#ffd166','#ff9ad5']
 };
 const LINES=[ // 진화 3단계 × 33계열 (이 앱에서 새로 만든 몬스터)
  ['fire','불씨콩','불꽃냥','화르르킹'],['fire','모닥뭉','화덕곰','용암가르'],['fire','성냥뿔','횃불록','태양불새'],
@@ -506,7 +509,8 @@ const MONS=(()=>{const a=[];
   LINES.forEach(([t,...ns],L)=>ns.forEach((n,s)=>{const no=L*3+s+1;a.push({id:'p'+String(no).padStart(3,'0'),no,n,type:t,line:L,stage:s+1,r:s+1,c:TYPES[t][1]})}));
   a.push({id:'p100',no:100,n:'오로라피닉스',type:'legend',line:33,stage:3,r:4,c:'#ffd166'});return a})();
 function monList(){
-  return MONS.concat(S.cfg.custom.map((img,k)=>({id:'c'+k,no:0,n:'특별 친구 '+(k+1),img,type:'legend',c:'#ffd166',r:2})));
+  const set=S.cfg.monSet||'all',mine=S.cfg.custom.map((o,k)=>({id:o.id,no:0,n:o.name||'내 친구 '+(k+1),img:o.img,type:'mine',c:'#ffd166',r:[1,1,2,1,3][k%5]}));
+  return set==='mine'&&mine.length?mine:set==='base'||!mine.length?MONS:MONS.concat(mine);
 }
 function monById(id){return monList().find(m=>m.id===id)}
 
@@ -842,8 +846,12 @@ function openSettings(){
     <div class="f"><span>표시 이름</span><input type="text" id="sLoc" value="${esc(c.loc.name)}">
       <span>위도 / 경도</span><div style="display:flex;gap:8px"><input type="number" step="0.0001" id="sLat" value="${c.loc.lat}"><input type="number" step="0.0001" id="sLon" value="${c.loc.lon}"></div></div>
 
-    <h3>내 도장 그림 추가</h3>
-    <p class="hint">좋아하는 캐릭터 사진을 넣으면 도장으로 나와요. (기기에만 저장, 최대 12장)</p>
+    <h3>내 몬스터 그림 추가</h3>
+    <p class="hint">좋아하는 캐릭터 그림을 넣고 이름을 써 주면, 볼에서 그 캐릭터가 나오고 도감에도 들어가요. 도장으로도 쓰여요. (이 기기에만 저장, 최대 100장)</p>
+    <div class="f"><span>나오는 몬스터</span><select id="sMonSet" style="font:inherit;font-size:18px;padding:10px;border:2px solid var(--line);border-radius:12px;background:#fff">
+      <option value="all" ${(c.monSet||'all')==='all'?'selected':''}>기본 100종 + 내 몬스터</option>
+      <option value="mine" ${c.monSet==='mine'?'selected':''}>내 몬스터만</option>
+      <option value="base" ${c.monSet==='base'?'selected':''}>기본 100종만</option></select></div>
     <div class="custom" id="sCustom"></div>
     <input type="file" id="sFile" accept="image/*" multiple style="margin-top:10px">
 
@@ -854,11 +862,13 @@ function openSettings(){
       <button class="btn gray" id="sCancel">취소</button><button class="btn" id="sSave">저장</button>
     </div>`;
   let custom=c.custom.slice();
-  const drawCustom=()=>{$('sCustom').innerHTML=custom.map((img,i)=>`<div class="c" style="--s:64px">${stkHTML({img})}<button data-rm="${i}">×</button></div>`).join('')};
+  custom=custom.map(o=>({...o}));
+  const drawCustom=()=>{$('sCustom').innerHTML=custom.map((o,i)=>`<div class="cm"><div class="c" style="--s:64px">${stkHTML({img:o.img})}<button data-rm="${i}">×</button></div><input type="text" data-cn="${i}" value="${esc(o.name)}" placeholder="이름" maxlength="12"></div>`).join('')+(custom.length?`<p class="hint" style="width:100%">${custom.length} / 100장</p>`:'')};
   drawCustom();
   $('sCustom').onclick=e=>{const b=e.target.closest('[data-rm]');if(b){custom.splice(+b.dataset.rm,1);drawCustom()}};
+  $('sCustom').oninput=e=>{const t=e.target.closest('[data-cn]');if(t)custom[+t.dataset.cn].name=t.value.trim()};
   $('sFile').onchange=async e=>{
-    for(const f of e.target.files){if(custom.length>=12)break;try{custom.push(await shrink(f))}catch(err){}}
+    for(const f of e.target.files){if(custom.length>=100)break;try{custom.push({id:'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),img:await shrink(f),name:f.name.replace(/\.[^.]+$/,'').slice(0,12)})}catch(err){}}
     e.target.value='';drawCustom();
   };
   $('sWake').onchange=e=>{S.cfg.wake=e.target.checked;save();S.cfg.wake?acquireWake():releaseWake()};
@@ -877,7 +887,7 @@ function openSettings(){
     const lat=parseFloat($('sLat').value),lon=parseFloat($('sLon').value);
     const moved=lat!==c.loc.lat||lon!==c.loc.lon;
     c.loc.name=$('sLoc').value.trim()||c.loc.name;if(isFinite(lat)&&isFinite(lon)){c.loc.lat=lat;c.loc.lon=lon}
-    c.custom=custom;
+    c.custom=custom;c.monSet=$('sMonSet').value;
     // 설정 변경 후 완료 상태 재계산
     const key=dkey(new Date());
     c.kids.forEach((k,i)=>{const rec=dayRec(key,i);if(!isDone(rec,tasksFor(i)))delete rec.st});
