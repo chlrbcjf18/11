@@ -134,6 +134,7 @@ const ICON = {
   L: svg('<path d="M11.5 2L4.5 11h4.5l-1.5 7 7.5-10h-4.5z"/>'),
   P: svg('<path d="M2 10c3-5 13-5 16 0-3 5-13 5-16 0z"/><circle cx="10" cy="10" r="2.5"/>'),
   R: svg('<path d="M10 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>'),
+  N: svg('<path d="M4 4c1 5 2 8 2 12M9 3c1 5 2 9 2 14M14 4c1 5 2 8 2 12"/><path d="M3 9c5-2 10-2 14 0"/>'),
   '': ''
 };
 const circ = k => `<div class="circle">${ICON[k] || ''}</div>`;
@@ -176,7 +177,10 @@ const CARDS = [
     weak: 'L', weakX: '×2', retreat: 2, rule: 'VSTAR 룰' },
   { id: 'sharpedo', label: '메가샤크니아 ex', badge: ['1진화', ''], name: '메가샤크니아', suffix: 'ex', hp: '330', type: 'D',
     moves: [{ cost: 'D', name: '욕심내기엄니', dmg: '70' }, { cost: 'DD', name: '헝그리조', dmg: '120+' }],
-    weak: 'G', weakX: '×2', retreat: 0, rule: '메가진화 ex 룰' }
+    weak: 'G', weakX: '×2', retreat: 0, rule: '메가진화 ex 룰' },
+  { id: 'garchomp', label: '메가한카리아스Z ex', badge: ['2진화', ''], name: '메가한카리아스Z', suffix: 'ex', hp: '360', type: 'N',
+    moves: [{ cost: 'WF', name: '드라고어벤저', dmg: '30×' }, { cost: 'WFC', name: '소닉엣지', dmg: '240' }],
+    weak: '', weakX: '', retreat: 1, rule: '메가진화 ex 룰' }
 ];
 
 const ed = (cls, text, ph) => `<div class="${cls}" contenteditable data-ph="${ph}">${text || ''}</div>`;
