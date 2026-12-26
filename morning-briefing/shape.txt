@@ -1,0 +1,14 @@
+{
+  "at": "<the time of this run, ISO 8601 in UTC, such as 2026-11-15T14:52:07Z>",
+  "eventCount": <number>,
+  "events": [{
+    "time": "<text, at most 5 characters>",
+    "title": "<text, at most 30 characters>",
+    "url": "<a web address, copied from a source or built from an id, whole (over 400 bytes: keep the item, and leave this empty)>"
+  }, ... at most 3 items, [] if there are none],
+  "mails": [{
+    "from": "<text, at most 12 characters>",
+    "summary": "<text, at most 30 characters>",
+    "url": "<a web address, copied from a source or built from an id, whole (over 400 bytes: keep the item, and leave this empty)>"
+  }, ... at most 3 items, [] if there are none]
+}

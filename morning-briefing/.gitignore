@@ -1,0 +1,6 @@
+*
+!.gitignore
+!widget.js
+!widget.json
+!task.txt
+!shape.txt
