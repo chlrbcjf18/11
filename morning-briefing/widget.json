@@ -1,13 +1,56 @@
-{"harness": "2.0", "platform": "android", 
-  "name": "모닝 브리핑",
-  "prompt": "안드로이드 폰(갤럭시) 홈 화면에 둘 위젯을 만들어 줘. 이름: 모닝 브리핑. 보여 줄 것: 1. 맨 위에 오늘 날짜와 요일 2. 오늘 일정: 구글 캘린더에서 시각과 제목을 시간 순서로 3개까지 3. 중요한 메일: 지메일에서 사람이 나에게 직접 보낸 메일만 3개까지, 보낸 사람과 한 줄 요약, 광고와 자동 알림은 빼기 4. 현재위치 날씨: 지금 기온, 하늘 상태, 오늘 최고 기온(섭씨). 일정과 메일은 매일 오전 7시(한국 시간)에 예약 작업으로 새로 채우고, 날씨는 그 사이에도 새로 고쳐 줘. 캘린더와 메일은 읽기만. 일정이 없으면 \"오늘 일정 없음\". 글자는 한국어로, 한눈에 읽히게 크게.",
-  "look": {"level": 2, "style": "Morning sky", "move": "symbol", "idea": "The day, the sky, events and mails", "hero": "The date and the temperature with a flat sun or cloud", "archetype": "headline", "palette": "light sky", "type": "default, date and temperature bold"},
-  "hosts": ["ipwho.is", "get.geojs.io", "geocoding-api.open-meteo.com", "api.open-meteo.com", "www.google.com", "calendar.google.com", "mail.google.com"],
-  "connector": null,
-  "feed": true,
-  "updates": [
-    {"kind": "routine", "origin": "asked", "words": "매일 오전 7시(한국 시간)", "cron": "CRON_TZ=Asia/Seoul 15 7 * * *", "reads": ["Google Calendar", "Gmail"]},
-    {"kind": "poll", "origin": "asked", "words": "날씨는 그 사이에도 새로 고쳐 줘", "minutes": 30},
-    {"kind": "clock", "origin": "inferred", "every": 1440}
-  ]
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "모닝 브리핑",
+ "prompt": "안드로이드 폰(갤럭시) 홈 화면에 둘 위젯을 만들어 줘. 이름: 모닝 브리핑. 보여 줄 것: 1. 맨 위에 오늘 날짜와 요일 2. 오늘 일정: 구글 캘린더에서 시각과 제목을 시간 순서로 3개까지 3. 중요한 메일: 지메일에서 사람이 나에게 직접 보낸 메일만 3개까지, 보낸 사람과 한 줄 요약, 광고와 자동 알림은 빼기 4. 현재위치 날씨: 지금 기온, 하늘 상태, 오늘 최고 기온(섭씨). 일정과 메일은 매일 오전 7시(한국 시간)에 예약 작업으로 새로 채우고, 날씨는 그 사이에도 새로 고쳐 줘. 캘린더와 메일은 읽기만. 일정이 없으면 \"오늘 일정 없음\". 글자는 한국어로, 한눈에 읽히게 크게. Change: 그래프만 너무 커. 지역을 눌러서 바꿀게.",
+ "look": {
+  "level": 2,
+  "style": "Morning sky",
+  "move": "symbol",
+  "idea": "The day, the sky, events and mails",
+  "hero": "The date and the temperature with a flat sun or cloud",
+  "archetype": "headline",
+  "palette": "light sky",
+  "type": "default, date and temperature bold"
+ },
+ "hosts": [
+  "ipwho.is",
+  "get.geojs.io",
+  "geocoding-api.open-meteo.com",
+  "api.open-meteo.com",
+  "nominatim.openstreetmap.org",
+  "www.google.com",
+  "calendar.google.com",
+  "mail.google.com"
+ ],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "routine",
+   "origin": "asked",
+   "words": "매일 오전 7시(한국 시간)",
+   "cron": "CRON_TZ=Asia/Seoul 15 7 * * *",
+   "reads": [
+    "Google Calendar",
+    "Gmail"
+   ]
+  },
+  {
+   "kind": "poll",
+   "origin": "asked",
+   "words": "날씨는 그 사이에도 새로 고쳐 줘",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ],
+ "input": {
+  "action": "place",
+  "hint": "지역 이름 (예: 대구 수성구)",
+  "sample": "대구 수성구"
+ }
 }

@@ -53,10 +53,30 @@ const koreanName = async p => {
     return best ? best.name.replace(/(특별자치시|특별시|광역시)$/, "") : p.city;
   } catch (e) { return p.city; }
 };
+// 직접 입력한 지역 찾기(OpenStreetMap). 역이나 건물은 버리고 행정구역만 받는다.
+const CITIES = ["서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "제주"], MAIN = ["city", "county", "borough", "town"], AREAS = [...MAIN, "village", "municipality", "suburb", "quarter", "legal", "state", "province"];
+const shortArea = v => v.replace(/(특별자치시|특별자치도|특별시|광역시)$/, "").replace(/^(경상|전라|충청)([남북])도$/, (all, a, b) => a[0] + b).replace(/^(경기|강원)도$/, "$1");
+// 무료 검색 서버라서 요청 사이를 1초 넘게 띄우고, 거절되면 한 번만 다시 묻는다.
+const ask = async url => { try { return await get(url); } catch (e) { await sleep(1500); return get(url); } };
+const findPlace = async words => {
+  const last = words.split(" ").pop();
+  // "안동", "구리", "양구" 처럼 두 글자 이름은 시·군·구를 붙인 이름부터 찾는다.
+  const ends = CITIES.includes(words) || (last.length > 2 && /[시군구읍면동리도]$/.test(last)) ? [""] : ["시", "군", "구", ""];
+  for (const end of ends) {
+    if (end !== ends[0]) await sleep(1100);
+    const found = list(await ask("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&countrycodes=kr&accept-language=ko&q=" + encodeURIComponent(words + end)));
+    const r = found.find(x => (end ? MAIN : AREAS).includes(x.addresstype) && (end ? text(x.name) === last + end : text(x.name).startsWith(last)) && !isNaN(+x.lat) && !isNaN(+x.lon));
+    if (r) {
+      const name = shortArea(text(r.name)), above = text(r.display_name).split(", ").slice(1).filter(x => x !== "대한민국" && !/^\d+$/.test(x)), next = above.find(x => /[시군구]$/.test(x)) ?? above[above.length - 1];
+      return { lat: +r.lat, lon: +r.lon, city: name, land: "KR", name: CITIES.includes(name) || !next ? name : shortArea(next) + " " + name };
+    }
+  }
+  throw new Error("지역을 찾지 못했습니다");
+};
 const weather = async ctx => {
   const s = ctx.state;
   let p = s.spot;
-  try { const q = await whereAmI(); p = p && p.city === q.city ? { ...q, name: p.name } : { ...q, name: await koreanName(q) }; } catch (e) { if (!p) throw e; }
+  if (!s.picked) try { const q = await whereAmI(); p = p && p.city === q.city ? { ...q, name: p.name } : { ...q, name: await koreanName(q) }; } catch (e) { if (!p) throw e; }
   s.spot = p;
   const d = await get("https://api.open-meteo.com/v1/forecast?latitude=" + p.lat.toFixed(2) + "&longitude=" + p.lon.toFixed(2) + "&current=temperature_2m,weather_code,is_day&hourly=temperature_2m&daily=temperature_2m_max&forecast_days=2&timezone=auto&timeformat=unixtime");
   if (typeof d?.current?.temperature_2m !== "number" || !Array.isArray(d.daily?.time)) throw new Error("weather form");
@@ -66,7 +86,7 @@ const weather = async ctx => {
 const WAIT = DAY, OLD = 2 * WAIT + HOUR;
 
 widget = {
-  initialState: { at: 0, events: [], total: 0, mails: [], spot: null, w: null },
+  initialState: { at: 0, events: [], total: 0, mails: [], spot: null, w: null, picked: false },
   refreshMinutes: 30,
   async load(ctx) {
     const s = ctx.state, d = storage.get("data", null), at = d && typeof d.at === "string" ? Date.parse(d.at) : NaN;
@@ -76,6 +96,15 @@ widget = {
     s.mails = list(d?.mails).filter(m => text(m.from)).map(m => ({ from: text(m.from), summary: text(m.summary), url: linkOf(m.url) }));
     // 날씨를 못 가져와도 일정과 메일은 저장되어야 하므로 오류를 여기서 멈춘다. 오래된 날씨는 화면에 경과 시간이 나온다.
     try { await weather(ctx); } catch (e) { console.log("weather: " + e.message); }
+  },
+  actions: {
+    // 지역을 누르면 앱의 입력 창이 열린다. "자동"이라고 쓰면 인터넷 주소 추정으로 돌아간다.
+    async place(ctx, a) {
+      const words = text(a.text).replace(/\s+/g, " ").slice(0, 40);
+      ctx.state.picked = words !== "자동";
+      ctx.state.spot = ctx.state.picked ? await findPlace(words) : null;
+      await weather(ctx);
+    },
   },
   timeline(ctx) {
     const s = ctx.state, at = midnights(ctx.now, 2).map(x => x.at), today = at[0] - 1000 - DAY;
@@ -98,7 +127,8 @@ widget = {
     // 날씨
     const waited = w ? now - w.at : 0, lateWeather = w && waited >= 3 * HOUR ? (waited < DAY ? Math.floor(waited / HOUR) + "시간 전" : Math.floor(waited / DAY) + "일 전") : "";
     const high = w ? (w.highs.filter(h => h[0] <= now).pop() ?? w.highs[0])?.[1] : null;
-    const highWord = typeof high === "number" ? "최고 " + deg(high) + "C" : "", spot = s.spot ? s.spot.name + " 부근" : "";
+    const highWord = typeof high === "number" ? "최고 " + deg(high) + "C" : "", spot = s.spot ? s.spot.name + (s.picked ? "" : " 부근") : "지역 입력";
+    const tap = m => m.clickable(action("place")), pin = (node, m = M) => Row(m, { verticalAlignment: mid, horizontalArrangement: Arrangement.spacedBy(4) }, Icon("mapPin", M.size(14), { tint: K.accent, contentDescription: "지역 바꾸기" }), node);
     const temp = (z, m) => say(w ? deg(w.temp) + "C" : "날씨 준비 중", w ? z : 15, Bold, K.ink, m, w ? {} : { maxLines: 2 });
     const tempSize = (room, R, most) => [34, 28, 20].find(z => z <= most && whole(w ? deg(w.temp) + "C" : "", z, room - R - 8)) ?? 17;
     const sky = R => (w ? skyPic(R, w.code, w.day) : null);
@@ -159,43 +189,47 @@ widget = {
     if (wide) {
       const lw = Math.round(W * (W < 330 ? 0.48 : 0.45)), left = lw - E - 4, right = W - lw - E - 8, R = flat ? 0 : W < 330 || H < 190 ? 28 : 56, roomy = H >= 190;
       const zd = roomy && whole("12월 25일", 20, left) ? 20 : 15, day = flat ? (whole(dateShort, 15, left) ? dateShort : p.n + "일 " + week + "요일") : whole(dateLong, zd, left) ? dateLong : dateLong.replace("일 ", "일\n");
-      const short = w ? skyWord(w.code) + " " + deg(high ?? w.temp) : "", words = flat ? (whole(highWord, 13, left) ? highWord : short) : skyLine;
+      const short = w ? skyWord(w.code) + " " + deg(high ?? w.temp) : "", words = flat ? (whole(highWord, 13, left - 18) ? highWord : short) : skyLine;
       const lead = Column(M.width(lw).fillMaxHeight().padding({ start: E, end: 4, top: flat ? 12 : E, bottom: flat ? 12 : E }),
         say(day, zd, Bold, K.ink, M, { maxLines: flat ? 1 : 2 }), Spacer(M.weight(1)),
-        Row({ verticalAlignment: mid, horizontalArrangement: Arrangement.spacedBy(8) }, flat ? null : sky(R), temp(flat ? 20 : tempSize(left, R, 28), M.weight(1))),
-        w ? say(words, flat || !roomy ? 13 : 15, SemiBold, K.ink, M.padding({ top: 2 }), { maxLines: flat ? 1 : 2 }) : null,
-        roomy && placeLine ? say(placeLine, 13, Normal, K.soft, M.padding({ top: 4 }), { maxLines: 2 }) : null);
+        Column(tap(M.fillMaxWidth()),
+          Row({ verticalAlignment: mid, horizontalArrangement: Arrangement.spacedBy(8) }, flat ? null : sky(R), temp(flat ? 20 : tempSize(left, R, 28), M.weight(1))),
+          w ? (roomy ? say(words, 15, SemiBold, K.ink, M.padding({ top: 2 }), { maxLines: 2 }) : pin(say(words, 13, SemiBold, K.ink, M.weight(1), { maxLines: flat ? 1 : 2 }), M.padding({ top: 2 }))) : null,
+          roomy || !w ? pin(say(placeLine, 13, Normal, K.soft, M.weight(1), { maxLines: 2 }), M.padding({ top: 4 })) : null));
       const pad = flat ? 10 : E - 6;
       return root(Row(M.fillMaxSize(), lead, listOf(rowsAt(right < 140 || flat ? 13 : 15, right), H - 2 * pad, M.weight(1).fillMaxHeight().padding({ start: 8, end: E, top: pad, bottom: pad }))));
     }
 
     const I = W - 2 * E, zd = large ? (whole(dateLong, 28, I) ? 28 : 20) : 17, zm = large ? 15 : 13;
     const dateWords = whole(dateLong, zd, I) ? dateLong : dateShort, zd2 = [zd, 17, 15, 13].find(q => whole(dateWords, q, I)) ?? 13;
-    const beside = large && I >= 300 * fs, R = large ? 56 : I < 128 ? 28 : 36, zt = beside ? 34 : tempSize(I, R + (large ? 4 : 0), large ? 34 : 28);
-    const metaH = beside || !w ? 0 : lh(zm) * (lines(skyLine, zm, I, 2) + (small || !placeLine ? 0 : lines(placeLine, zm, I, 2))) + 4;
-    const row = Row(M.fillMaxWidth(), { verticalAlignment: mid, horizontalArrangement: Arrangement.spacedBy(large ? 12 : 8) },
+    const beside = large && I >= 300 * fs, R = large ? 56 : I < 128 ? 28 : 36, topZ = large ? 34 : I < 110 ? 20 : 28, zt = beside ? 34 : tempSize(I, R + (large ? 4 : 0), topZ);
+    // 가장 작은 칸에서는 하늘 그림이 상태를 보여 주므로 최고 기온만 쓴다.
+    const smallSky = highWord && !whole(skyLine, zm, I - 18) ? highWord : skyLine;
+    const metaH = beside ? 0 : !w ? lh(zm) : lh(zm) * (lines(small ? smallSky : skyLine, zm, small ? I - 18 : I, 2) + (small ? 0 : lines(placeLine, zm, I - 18, 2))) + 4;
+    const rowH = Math.max(R, lh(topZ)), row = Row(M.fillMaxWidth().height(rowH), { verticalAlignment: mid, horizontalArrangement: Arrangement.spacedBy(large ? 12 : 8) },
       large ? sky(R) : null, temp(zt, beside ? M : M.weight(1)),
-      beside && w ? Column(M.weight(1), { horizontalAlignment: Alignment.End, verticalArrangement: Arrangement.spacedBy(4) }, say(skyLine, 17, SemiBold, K.ink), placeLine ? say(placeLine, 15, Normal, K.soft) : null) : null,
+      beside && w ? Column(M.weight(1), { horizontalAlignment: Alignment.End, verticalArrangement: Arrangement.spacedBy(4) }, say(skyLine, 17, SemiBold, K.ink), pin(say(placeLine, 15, Normal, K.soft))) : null,
       large ? null : sky(R));
-    const meta = beside || !w ? null : [say(skyLine, zm, SemiBold, K.ink, M, { maxLines: 2 }), small || !placeLine ? null : say(placeLine, zm, Normal, K.soft, M.padding({ top: 4 }), { maxLines: 2 })];
-    const headH = one(zd2) + 6 + Math.max(R, lh(zt)) + metaH + 10, room = H - headH - E - 10, sumOf = r => r.reduce((sum, x) => sum + x.h, 0);
+    const meta = beside ? null : !w ? pin(say(spot, zm, Normal, K.soft, M.weight(1))) : small ? pin(say(smallSky, zm, SemiBold, K.ink, M.weight(1), { maxLines: 2 }))
+      : [say(skyLine, zm, SemiBold, K.ink, M, { maxLines: 2 }), pin(say(placeLine, zm, Normal, K.soft, M.weight(1), { maxLines: 2 }), M.padding({ top: 4 }))];
+    const headH = one(zd2) + 6 + rowH + metaH + 10, room = H - headH - E - 10, sumOf = r => r.reduce((sum, x) => sum + x.h, 0);
     // 큰 칸에서는 6개가 모두 들어가면 17, 아니면 15 크기로 쓴다.
     const rows = large ? [17, 15].map(z => rowsAt(z, I)).find((r, i) => i || sumOf(r) <= room) : rowsAt(I < 128 ? 13 : 15, I), need = sumOf(rows);
     const chart = !small && ahead.length > 9 && room - need >= 140 * Math.max(1, fs * 0.9);
     // 일정과 메일이 적은 날: 남는 자리는 그래프가 아니라 날짜, 날씨, 일정 글자를 키우는 데 쓴다.
-    const chartH = Math.max(140 * Math.max(1, fs), H * 0.3);
+    const chartH = Math.max(130 * Math.max(1, fs), H * 0.3);
     if (chart && beside) {
-      const bigRows = rowsAt(20, I), bigNeed = sumOf(bigRows), RB = 72, zb = 46, side = I - RB - 24 - wOf(deg(w.temp) + "C") * zb * fs * 1.06;
-      const facts = [[skyWord(w.code), SemiBold, K.ink, 17], [highWord, SemiBold, K.ink, 17], [placeLine, Normal, K.soft, 15]].filter(x => x[0]);
-      const factsH = facts.reduce((sum, x) => sum + lh(x[3]) * lines(x[0], x[3], side, 2) + 4, 0), topH = one(34) + 8 + Math.max(RB, lh(zb), factsH) + 12;
-      if (side >= 76 * fs && whole(dateLong, 34, I) && topH + bigNeed + 10 + chartH + 2 * E <= H)
-        return root(Column(M.fillMaxSize().padding(E), say(dateLong, 34, Bold, K.ink), Spacer(M.height(8)),
-          Row(M.fillMaxWidth(), { verticalAlignment: mid, horizontalArrangement: Arrangement.spacedBy(12) }, sky(RB), temp(zb, M),
-            Column(M.weight(1), { horizontalAlignment: Alignment.End, verticalArrangement: Arrangement.spacedBy(4) }, facts.map(x => say(x[0], x[3], x[1], x[2], M, { maxLines: 2, textAlign: TextAlign.End })))),
-          Spacer(M.height(12)), listOf(bigRows, bigNeed, M.weight(1).fillMaxWidth()), Spacer(M.height(10)), chartBox(I, chartH)));
+      const bigRows = rowsAt(20, I), bigNeed = sumOf(bigRows), RB = 64, zb = 42, side = I - RB - 20 - wOf("-14°C") * zb * fs * 1.06;
+      // 지역 이름이 길어져도 누르는 자리가 움직이지 않도록 날씨 줄의 높이를 고정한다.
+      const skyH = Math.max(RB, lh(zb), 2 * lh(15) + 2 * lh(13) + 8), end = { maxLines: 2, textAlign: TextAlign.End };
+      if (side >= 80 * fs && whole(dateLong, 30, I) && one(30) + 24 + skyH + bigNeed + chartH + 2 * E <= H)
+        return root(Column(M.fillMaxSize().padding(E), say(dateLong, 30, Bold, K.ink), Spacer(M.height(6)),
+          Row(tap(M.fillMaxWidth().height(skyH)), { verticalAlignment: mid, horizontalArrangement: Arrangement.spacedBy(10) }, sky(RB), temp(zb, M),
+            Column(M.weight(1), { horizontalAlignment: Alignment.End, verticalArrangement: Arrangement.spacedBy(4) }, say(skyWord(w.code), 15, SemiBold, K.ink, M, end), highWord ? say(highWord, 15, SemiBold, K.ink, M, end) : null, pin(say(placeLine, 13, Normal, K.soft, M, end)))),
+          Spacer(M.height(10)), listOf(bigRows, bigNeed, M.weight(1).fillMaxWidth()), Spacer(M.height(8)), chartBox(I, chartH)));
     }
     return root(Column(M.fillMaxSize().padding({ horizontal: E, top: E, bottom: chart ? E : 10 }),
-      say(dateWords, zd2, Bold, K.ink), Spacer(M.height(6)), row, meta, Spacer(M.height(10)),
+      say(dateWords, zd2, Bold, K.ink), Spacer(M.height(6)), Column(tap(M.fillMaxWidth()), row, meta), Spacer(M.height(10)),
       chart ? [listOf(rows, need, M.weight(1).fillMaxWidth()), Spacer(M.height(8)), chartBox(I, Math.min(room - need - 18, chartH))] : listOf(rows, room, M.weight(1).fillMaxWidth())));
   },
 };
