@@ -1,0 +1,17 @@
+{
+  "watch": [
+    {"symbol": "005930.KS", "name": "삼성전자"},
+    {"symbol": "000660.KS", "name": "SK하이닉스"},
+    {"symbol": "229200.KS", "name": "KODEX 코스닥150"},
+    {"symbol": "NVDA", "name": "엔비디아"},
+    {"symbol": "GOOGL", "name": "알파벳 Class A"},
+    {"symbol": "AAPL", "name": "애플"},
+    {"symbol": "TSLA", "name": "테슬라"},
+    {"symbol": "NKE", "name": "나이키"},
+    {"symbol": "SPCX", "name": "스페이스X"},
+    {"symbol": "ANT", "name": "앤트로픽"},
+    {"symbol": "BTC-USD", "name": "비트코인"},
+    {"symbol": "ETH-USD", "name": "이더리움"}
+  ],
+  "market": ["^KS11", "^KQ11", "^IXIC", "^GSPC", "^DJI", "QQQ", "^VIX", "^VXN", "DX-Y.NYB", "^TNX", "BTC-USD", "KRW=X"]
+}

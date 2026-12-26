@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>매매 판단 대시보드</title>
+<meta name="claude:search" content="주식과 코인의 매수·매도 기준을 한 화면에서 보는 어두운 모바일 대시보드. 종목을 고르면 3초 판단, 시장 환경, 캔들 차트, 진입 계획, 공포탐욕 지수와 과거 신호 검증 결과가 나온다. 주식 신호판, 트레이딩 대시보드.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>매매 판단 대시보드</h1><span id="mode">불러오는 중</span></header>
+<p id="error" role="alert" hidden></p>
+<main>
+  <div class="col">
+    <section id="verdict" class="card verdict"></section>
+    <section id="quote" class="card"></section>
+    <section class="card">
+      <div id="watch" class="chips"></div>
+      <form id="find" hidden><input id="find-text" placeholder="종목 추가: 이름(영문) 또는 코드" aria-label="종목 검색" autocomplete="off"><button class="chip on">검색</button></form>
+      <div id="found" class="chips"></div>
+    </section>
+    <section class="card" id="chart-card">
+      <div id="tf" class="seg"></div>
+      <div class="row"><span class="lab">전략</span><div id="strategy" class="chips"></div></div>
+      <p id="regime" class="note"></p>
+      <div class="row"><span class="lab">기간</span><div id="span" class="chips"></div></div>
+      <div class="row"><span class="lab">표시</span><div id="show" class="chips"></div></div>
+      <div id="tip" class="tip"></div>
+      <canvas id="chart" role="img" aria-label="가격 캔들 차트와 RSI"></canvas>
+      <div class="chips"><button class="chip" data-move="-1">◀ 과거</button><button class="chip" data-move="1">최근 ▶</button><button class="chip" data-zoom="0.7" aria-label="확대">+</button><button class="chip" data-zoom="1.4" aria-label="축소">−</button></div>
+      <p id="legend" class="legend"></p>
+      <p id="range" class="note"></p>
+    </section>
+    <section id="plan" class="card"></section>
+    <section id="rules" class="card"></section>
+  </div>
+  <div class="col">
+    <section id="proof" class="card"></section>
+    <section id="market" class="card"></section>
+    <section id="score" class="card"></section>
+    <section class="card">
+      <h2>포지션 크기 계산</h2>
+      <div class="grid2">
+        <label>총 투자금 <span id="cap-unit"></span><input id="cap" type="number" inputmode="decimal" min="0" value="10000"></label>
+        <label>1회 손실 한도 (%)<input id="risk" type="number" inputmode="decimal" min="0.1" max="100" step="0.1" value="1"></label>
+      </div>
+      <div id="size"></div>
+    </section>
+    <section id="fear" class="card"></section>
+    <section id="recent" class="card"></section>
+    <section class="card note">
+      <h2>읽는 법과 한계</h2>
+      <p>지연될 수 있는 야후 파이낸스 시세를 씁니다. 역추세 규칙과 진입·손절·비중 산식은 참고한 화면과 수치를 맞췄고, 나머지 세 전략과 종합 점수·지수환경·공포탐욕 산식은 직접 정한 가정입니다.</p>
+      <p>신호 검증은 수수료·세금·환율을 빼지 않았고, 지금 살아남아 유명한 종목만 골라 계산했으므로 실제보다 좋게 나옵니다. 투자 권유가 아니라 참고용입니다.</p>
+    </section>
+  </div>
+</main>
+<footer id="bar"></footer>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
