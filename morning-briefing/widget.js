@@ -147,9 +147,9 @@ widget = {
 
     // 남는 자리에는 앞으로 12시간 기온
     const ahead = w ? w.hours.filter(h => h[0] > now - HOUR).slice(0, 13) : [];
-    const chartBox = room => {
+    const chartBox = (room, tallness) => {
       const zc = room < 130 ? 13 : 15, picks = room < 200 ? [0, ahead.length - 1] : [0, 4, 8, ahead.length - 1], hour = ms => +clock(ms, zone).slice(0, 2) + "시";
-      return Column(M.weight(1).fillMaxWidth().background(K.box, RoundedCornerShape(16)).padding({ horizontal: room < 130 ? 10 : 14, vertical: 12 }), say(room < 130 ? "기온 변화" : room < 200 ? "12시간 기온" : "앞으로 12시간 기온", zc, SemiBold, K.ink),
+      return Column(M.height(tallness).fillMaxWidth().background(K.box, RoundedCornerShape(16)).padding({ horizontal: room < 130 ? 10 : 14, vertical: 12 }), say(room < 130 ? "기온 변화" : room < 200 ? "12시간 기온" : "앞으로 12시간 기온", zc, SemiBold, K.ink),
         Spacer(M.height(8)), Chart(M.weight(1).fillMaxWidth(), { type: "line", data: ahead.map(h => h[1]), color: K.accent, smooth: true, xAxis: false, yAxis: false, lineWidth: 3, mark: { at: 0, dot: 8 } }), Spacer(M.height(8)),
         Row(M.fillMaxWidth(), { horizontalArrangement: Arrangement.SpaceBetween }, picks.map(i => Column({ horizontalAlignment: i === 0 ? Alignment.Start : i === ahead.length - 1 ? Alignment.End : Alignment.CenterHorizontally, verticalArrangement: Arrangement.spacedBy(4) }, say(hour(ahead[i][0]), zc, Normal, K.soft), say(deg(ahead[i][1]), zc, SemiBold, K.ink)))));
     };
@@ -182,8 +182,20 @@ widget = {
     // 큰 칸에서는 6개가 모두 들어가면 17, 아니면 15 크기로 쓴다.
     const rows = large ? [17, 15].map(z => rowsAt(z, I)).find((r, i) => i || sumOf(r) <= room) : rowsAt(I < 128 ? 13 : 15, I), need = sumOf(rows);
     const chart = !small && ahead.length > 9 && room - need >= 140 * Math.max(1, fs * 0.9);
+    // 일정과 메일이 적은 날: 남는 자리는 그래프가 아니라 날짜, 날씨, 일정 글자를 키우는 데 쓴다.
+    const chartH = Math.max(140 * Math.max(1, fs), H * 0.3);
+    if (chart && beside) {
+      const bigRows = rowsAt(20, I), bigNeed = sumOf(bigRows), RB = 72, zb = 46, side = I - RB - 24 - wOf(deg(w.temp) + "C") * zb * fs * 1.06;
+      const facts = [[skyWord(w.code), SemiBold, K.ink, 17], [highWord, SemiBold, K.ink, 17], [placeLine, Normal, K.soft, 15]].filter(x => x[0]);
+      const factsH = facts.reduce((sum, x) => sum + lh(x[3]) * lines(x[0], x[3], side, 2) + 4, 0), topH = one(34) + 8 + Math.max(RB, lh(zb), factsH) + 12;
+      if (side >= 76 * fs && whole(dateLong, 34, I) && topH + bigNeed + 10 + chartH + 2 * E <= H)
+        return root(Column(M.fillMaxSize().padding(E), say(dateLong, 34, Bold, K.ink), Spacer(M.height(8)),
+          Row(M.fillMaxWidth(), { verticalAlignment: mid, horizontalArrangement: Arrangement.spacedBy(12) }, sky(RB), temp(zb, M),
+            Column(M.weight(1), { horizontalAlignment: Alignment.End, verticalArrangement: Arrangement.spacedBy(4) }, facts.map(x => say(x[0], x[3], x[1], x[2], M, { maxLines: 2, textAlign: TextAlign.End })))),
+          Spacer(M.height(12)), listOf(bigRows, bigNeed, M.weight(1).fillMaxWidth()), Spacer(M.height(10)), chartBox(I, chartH)));
+    }
     return root(Column(M.fillMaxSize().padding({ horizontal: E, top: E, bottom: chart ? E : 10 }),
       say(dateWords, zd2, Bold, K.ink), Spacer(M.height(6)), row, meta, Spacer(M.height(10)),
-      chart ? [listOf(rows, need, M.fillMaxWidth().height(need)), Spacer(M.height(8)), chartBox(I)] : listOf(rows, room, M.weight(1).fillMaxWidth())));
+      chart ? [listOf(rows, need, M.weight(1).fillMaxWidth()), Spacer(M.height(8)), chartBox(I, Math.min(room - need - 18, chartH))] : listOf(rows, room, M.weight(1).fillMaxWidth())));
   },
 };

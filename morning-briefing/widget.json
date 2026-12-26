@@ -6,7 +6,7 @@
   "connector": null,
   "feed": true,
   "updates": [
-    {"kind": "routine", "origin": "asked", "words": "매일 오전 7시(한국 시간)", "cron": "CRON_TZ=Asia/Seoul 38 6 * * *", "reads": ["Google Calendar", "Gmail"]},
+    {"kind": "routine", "origin": "asked", "words": "매일 오전 7시(한국 시간)", "cron": "CRON_TZ=Asia/Seoul 15 7 * * *", "reads": ["Google Calendar", "Gmail"]},
     {"kind": "poll", "origin": "asked", "words": "날씨는 그 사이에도 새로 고쳐 줘", "minutes": 30},
     {"kind": "clock", "origin": "inferred", "every": 1440}
   ]
