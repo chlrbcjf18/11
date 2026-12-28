@@ -7,6 +7,7 @@
     {"symbol": "GOOGL", "name": "알파벳 Class A"},
     {"symbol": "AAPL", "name": "애플"},
     {"symbol": "TSLA", "name": "테슬라"},
+    {"symbol": "TSLL", "name": "TSLL (테슬라 2배)"},
     {"symbol": "NKE", "name": "나이키"},
     {"symbol": "SPCX", "name": "스페이스X"},
     {"symbol": "ANT", "name": "앤트로픽"},
