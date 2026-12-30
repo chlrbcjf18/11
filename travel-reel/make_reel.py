@@ -136,7 +136,7 @@ def mosaic(z, lat0, lat1, lon0, lon1, cache):
 SAFE = (110, 440, W - 150, 1490)            # keep the action clear of title and footer
 
 
-def fit(points, min_span_km=230):
+def fit(points, min_span_km=120):
     xs, ys = [p[0] for p in points], [p[1] for p in points]
     cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
     lat = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * cy))))
@@ -230,6 +230,7 @@ class Reel:
             self.steps.append((t, d))
             t += d
         self.end, self.total = t, t + self.outro
+        self.domestic = any(p["kind"] == "kr" for p in places)
         # Overseas trips are framed only while they are being flown, so Korea stays readable.
         self.views, seen = [fit([self.hm])], [self.hm]
         for p in places:
@@ -301,7 +302,7 @@ class Reel:
                 if blur:
                     paint.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, blur))
                 c.drawPath(path, paint)
-            keep = 1 if p["kind"] == "kr" else 0.45 + 0.55 * heat   # overseas lines step back afterwards
+            keep = 1 if p["kind"] == "kr" or not self.domestic else heat   # overseas lines would cross Korea and the captions
             stroke(9 + 9 * heat, p["color"], (0.28 + 0.42 * heat) * keep, 7 + 6 * heat)
             stroke(3.4 + 3.4 * heat, p["color"], 0.92 * keep)
             if heat > 0:
@@ -385,8 +386,9 @@ class Reel:
                             skia.Paint(AntiAlias=True, Color=color(col, a)))
         if fin > 0:
             far = max(self.places, key=lambda p: p["km"])
-            top = [p for p in sorted(self.places, key=lambda p: -p["visits"]) if p["visits"] > 1][:3]
-            tail = " / ".join(f"{p['label']} {p['visits']}일" for p in top)
+            ranks = sorted({p["visits"] for p in self.places if p["visits"] > 1}, reverse=True)[:3]
+            ties = [(v, [p["label"] for p in self.places if p["visits"] == v]) for v in ranks]
+            tail = " / ".join(f"{'·'.join(names)} {v}일" for v, names in ties if len(names) <= 2)
             if not tail:
                 abroad = sum(p["kind"] == "world" for p in self.places)
                 tail = f"국내 {n - abroad}곳" + (f" / 해외 {abroad}곳" if abroad else "")
@@ -402,8 +404,8 @@ def cover(reel, text, path):
     reel.draw(reel.total, c)
     size, white = 58, skia.Paint(AntiAlias=True, Color=color("#FFFFFF", 0.96))
     w = reel.pen.width(text, size) + 60
-    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB((W - w) / 2, 560, (W + w) / 2, 664), 20, 20), white)
-    c.drawString(text, (W - w) / 2 + 30, 633, reel.pen.font(size), skia.Paint(AntiAlias=True, Color=color("#0B0D10")))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB((W - w) / 2, 1190, (W + w) / 2, 1294), 20, 20), white)
+    c.drawString(text, (W - w) / 2 + 30, 1263, reel.pen.font(size), skia.Paint(AntiAlias=True, Color=color("#0B0D10")))
     surf.makeImageSnapshot().save(path, skia.kPNG)
 
 
@@ -453,6 +455,11 @@ def main():
             p["pos"] = r["pos"]
         p["kind"] = r["kind"] if r else ("kr" if 32.5 < p["pos"][0] < 39 and 124 < p["pos"][1] < 132 else "world")
         p["label"] = p["name"]
+    short = collections.Counter(p["name"].split("(")[0] for p in places)
+    for p in places:
+        base = p["name"].split("(")[0]
+        if short[base] == 1:
+            p["label"] = base                      # 고성(강원) only needs the suffix next to 고성(경남)
     if not places:
         sys.exit("no places found")
     home = dict(by_name[a.home], label=a.home)
