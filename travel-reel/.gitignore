@@ -4,3 +4,5 @@
 places*.csv
 Timeline*.json
 __pycache__/
+records*.csv
+*zone*.geojson
