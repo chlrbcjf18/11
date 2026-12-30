@@ -1,0 +1,6 @@
+.tiles/
+*.mp4
+*.png
+places*.csv
+Timeline*.json
+__pycache__/
